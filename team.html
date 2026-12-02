@@ -1,8 +1,6 @@
 <!doctype html>
 <html lang="en">
   <head>
-
-
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Our Team - PeopleNTech Software | Leadership &amp; Engineering Experts</title>
@@ -54,12 +52,9 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
-
-  
-  
   </head>
   <body class="bg-white text-pt-text font-sans antialiased min-h-screen">
-<header class="pt-header" id="ptHeader">
+    <header class="pt-header" id="ptHeader">
       <!-- Top Information Bar (Modern Crisp Light Theme) -->
       <div
         class="hidden sm:block h-[42px] bg-gradient-to-r from-[#f4f8fb] via-[#ebf4fa] to-[#f4f8fb] text-xs border-b border-[#e2edf6]"
@@ -530,7 +525,7 @@
       </nav>
     </header>
 
-<!-- =====================================================
+    <!-- =====================================================
        MOBILE DRAWER & BACKDROP (< 992px)
        ===================================================== -->
     <div
@@ -848,17 +843,6 @@
       </div>
     </div>
 
-
-    <!-- =====================================================
-         MAIN CONTENT: DEDICATED CONTACT US PAGE
-         ===================================================== -->
-    
-
-    <!-- =====================================================
-         MAIN CONTENT: ABOUT US PAGE
-         ===================================================== -->
-    
-
     <!-- =====================================================
          MAIN CONTENT: OUR TEAM PAGE
          ===================================================== -->
@@ -914,11 +898,11 @@
 
 
       <!-- =====================================================
-           2. EXECUTIVE LEADERSHIP SPOTLIGHT
+           2. EXECUTIVE LEADERSHIP SPOTLIGHT (Minimal Portrait Cards)
            ===================================================== -->
-      <section class="py-12 sm:py-16 bg-white">
+      <section class="py-12 sm:py-16 lg:py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-center max-w-2xl mx-auto mb-10">
+          <div class="text-center max-w-2xl mx-auto mb-12">
             <div class="inline-flex items-center gap-2.5 mb-3">
               <span class="px-3 py-1 rounded-md bg-[#04a9ff] text-white text-sm font-bold leading-none shadow-xs shadow-[#04a9ff]/30">
                 Executive
@@ -932,56 +916,127 @@
             </h2>
           </div>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-            <!-- Executive 1 -->
-            <div class="bg-gradient-to-br from-[#eaf6ff] via-white to-[#f8fafc] rounded-3xl p-6 sm:p-7 border border-[#bae6fd]/80 shadow-sm flex flex-col sm:flex-row items-center sm:items-start gap-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 max-w-6xl mx-auto">
+            <!-- Executive 1: Engr. Abubokor Hanip -->
+            <div class="group relative aspect-[4/5] rounded-3xl overflow-hidden bg-slate-900 border border-slate-200/80 shadow-lg hover:shadow-2xl hover:shadow-[#04a9ff]/15 hover:-translate-y-1.5 transition-all duration-500">
               <img
-                src="assets/Image/Abubokor-Hanip-ceo.jpg"
+                src="assets/Image/Team/hanip.webp"
                 alt="Engr. Abubokor Hanip - Founder &amp; CEO"
-                class="w-32 h-32 rounded-2xl object-cover object-top border border-slate-200 shadow-md shrink-0"
+                class="w-full h-full object-cover object-[50%_15%] group-hover:scale-105 transition-transform duration-700"
               />
-              <div class="text-center sm:text-left">
-                <span class="inline-block text-[11px] font-bold text-[#04a9ff] bg-[#04a9ff]/10 px-2.5 py-0.5 rounded-full mb-1.5">
-                  Founder &amp; Chief Executive Officer
-                </span>
-                <h3 class="text-xl font-extrabold text-slate-900">Engr. Abubokor Hanip</h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2">
-                  Technology entrepreneur and global educator driving PeopleNTech’s strategic expansion across North America and South Asia since 2005.
+              <div class="absolute inset-0 bg-gradient-to-t from-[#070e1b]/85 via-[#070e1b]/10 to-transparent pointer-events-none"></div>
+
+              <!-- Top-Right Glass Social Links -->
+              <div class="absolute top-4 right-4 z-10 flex items-center gap-2">
+                <a
+                  href="https://www.linkedin.com/company/peoplentech-softwarepoint/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Engr. Abubokor Hanip LinkedIn"
+                  class="w-9 h-9 rounded-full bg-[#070e1b]/45 backdrop-blur-md border border-white/25 text-white hover:bg-[#0a66c2] hover:border-[#0a66c2] flex items-center justify-center text-xs transition-all"
+                >
+                  <i class="bi bi-linkedin"></i>
+                </a>
+                <a
+                  href="mailto:info@peoplentech.net"
+                  aria-label="Email Engr. Abubokor Hanip"
+                  class="w-9 h-9 rounded-full bg-[#070e1b]/45 backdrop-blur-md border border-white/25 text-white hover:bg-[#04a9ff] hover:border-[#04a9ff] flex items-center justify-center text-xs transition-all"
+                >
+                  <i class="bi bi-envelope"></i>
+                </a>
+              </div>
+
+              <!-- Bottom Floating Glass Nameplate -->
+              <div class="absolute inset-x-3.5 bottom-3.5 z-10 p-4 rounded-2xl bg-[#070e1b]/65 backdrop-blur-md border border-white/15">
+                <p class="text-[11px] font-bold uppercase tracking-widest text-[#38bdf8]">
+                  Founder &amp; CEO
                 </p>
-                <div class="mt-3 flex items-center justify-center sm:justify-start gap-2">
-                  <a href="https://www.linkedin.com/company/peoplentech-softwarepoint/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-8 h-8 rounded-lg bg-white border border-slate-200 text-slate-600 hover:bg-[#0a66c2] hover:text-white hover:border-[#0a66c2] flex items-center justify-center text-xs transition-all">
-                    <i class="bi bi-linkedin"></i>
-                  </a>
-                  <a href="mailto:info@peoplentech.net" aria-label="Email" class="w-8 h-8 rounded-lg bg-white border border-slate-200 text-slate-600 hover:bg-[#04a9ff] hover:text-white hover:border-[#04a9ff] flex items-center justify-center text-xs transition-all">
-                    <i class="bi bi-envelope"></i>
-                  </a>
-                </div>
+                <h3 class="text-lg sm:text-xl font-extrabold text-white tracking-tight mt-0.5 flex items-center gap-1.5">
+                  <span>Engr. Abubokor Hanip</span>
+                  <i class="bi bi-patch-check-fill text-[#04a9ff] text-sm"></i>
+                </h3>
               </div>
             </div>
 
-            <!-- Executive 2 -->
-            <div class="bg-gradient-to-br from-[#fff5f0] via-white to-[#f8fafc] rounded-3xl p-6 sm:p-7 border border-orange-200/80 shadow-sm flex flex-col sm:flex-row items-center sm:items-start gap-6">
+            <!-- Executive 2: Farhana Hanip -->
+            <div class="group relative aspect-[4/5] rounded-3xl overflow-hidden bg-slate-900 border border-slate-200/80 shadow-lg hover:shadow-2xl hover:shadow-[#ff6b35]/15 hover:-translate-y-1.5 transition-all duration-500">
               <img
-                src="assets/Image/Farhana-Hanip.webp"
-                alt="Farhana Hanip - Co-Founder &amp; Director"
-                class="w-32 h-32 rounded-2xl object-cover object-top border border-slate-200 shadow-md shrink-0"
+                src="assets/Image/Team/farhana.webp"
+                alt="Farhana Hanip - Co-Founder &amp; Managing Director"
+                class="w-full h-full object-cover object-[50%_12%] group-hover:scale-105 transition-transform duration-700"
               />
-              <div class="text-center sm:text-left">
-                <span class="inline-block text-[11px] font-bold text-[#ff6b35] bg-orange-50 px-2.5 py-0.5 rounded-full mb-1.5">
+              <div class="absolute inset-0 bg-gradient-to-t from-[#070e1b]/85 via-[#070e1b]/10 to-transparent pointer-events-none"></div>
+
+              <!-- Top-Right Glass Social Links -->
+              <div class="absolute top-4 right-4 z-10 flex items-center gap-2">
+                <a
+                  href="https://www.linkedin.com/company/peoplentech-softwarepoint/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Farhana Hanip LinkedIn"
+                  class="w-9 h-9 rounded-full bg-[#070e1b]/45 backdrop-blur-md border border-white/25 text-white hover:bg-[#0a66c2] hover:border-[#0a66c2] flex items-center justify-center text-xs transition-all"
+                >
+                  <i class="bi bi-linkedin"></i>
+                </a>
+                <a
+                  href="mailto:info@peoplentech.net"
+                  aria-label="Email Farhana Hanip"
+                  class="w-9 h-9 rounded-full bg-[#070e1b]/45 backdrop-blur-md border border-white/25 text-white hover:bg-[#ff6b35] hover:border-[#ff6b35] flex items-center justify-center text-xs transition-all"
+                >
+                  <i class="bi bi-envelope"></i>
+                </a>
+              </div>
+
+              <!-- Bottom Floating Glass Nameplate -->
+              <div class="absolute inset-x-3.5 bottom-3.5 z-10 p-4 rounded-2xl bg-[#070e1b]/65 backdrop-blur-md border border-white/15">
+                <p class="text-[11px] font-bold uppercase tracking-widest text-[#ff8a5b]">
                   Co-Founder &amp; Managing Director
-                </span>
-                <h3 class="text-xl font-extrabold text-slate-900">Farhana Hanip</h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2">
-                  Leading corporate governance, institutional partnerships, and delivery operations across our international campuses and software centers.
                 </p>
-                <div class="mt-3 flex items-center justify-center sm:justify-start gap-2">
-                  <a href="https://www.linkedin.com/company/peoplentech-softwarepoint/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="w-8 h-8 rounded-lg bg-white border border-slate-200 text-slate-600 hover:bg-[#0a66c2] hover:text-white hover:border-[#0a66c2] flex items-center justify-center text-xs transition-all">
-                    <i class="bi bi-linkedin"></i>
-                  </a>
-                  <a href="mailto:info@peoplentech.net" aria-label="Email" class="w-8 h-8 rounded-lg bg-white border border-slate-200 text-slate-600 hover:bg-[#ff6b35] hover:text-white hover:border-[#ff6b35] flex items-center justify-center text-xs transition-all">
-                    <i class="bi bi-envelope"></i>
-                  </a>
-                </div>
+                <h3 class="text-lg sm:text-xl font-extrabold text-white tracking-tight mt-0.5 flex items-center gap-1.5">
+                  <span>Farhana Hanip</span>
+                  <i class="bi bi-patch-check-fill text-[#ff6b35] text-sm"></i>
+                </h3>
+              </div>
+            </div>
+
+            <!-- Executive 3: Mashrul Hossain Khan Leon -->
+            <div class="group relative aspect-[4/5] rounded-3xl overflow-hidden bg-slate-900 border border-slate-200/80 shadow-lg hover:shadow-2xl hover:shadow-[#04a9ff]/15 hover:-translate-y-1.5 transition-all duration-500 sm:col-span-2 sm:w-full sm:max-w-[calc(50%-0.875rem)] sm:mx-auto lg:col-span-1 lg:max-w-none">
+              <img
+                src="assets/Image/Team/Leon.jpg"
+                alt="Mashrul Hossain Khan Leon - Vice President"
+                class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-[#070e1b]/85 via-[#070e1b]/10 to-transparent pointer-events-none"></div>
+
+              <!-- Top-Right Glass Social Links -->
+              <div class="absolute top-4 right-4 z-10 flex items-center gap-2">
+                <a
+                  href="#"
+                  aria-label="Mashrul Hossain Khan Leon Facebook"
+                  class="w-9 h-9 rounded-full bg-[#070e1b]/45 backdrop-blur-md border border-white/25 text-white hover:bg-[#1877f2] hover:border-[#1877f2] flex items-center justify-center text-xs transition-all"
+                >
+                  <i class="bi bi-facebook"></i>
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/peoplentech-softwarepoint/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Mashrul Hossain Khan Leon LinkedIn"
+                  class="w-9 h-9 rounded-full bg-[#070e1b]/45 backdrop-blur-md border border-white/25 text-white hover:bg-[#0a66c2] hover:border-[#0a66c2] flex items-center justify-center text-xs transition-all"
+                >
+                  <i class="bi bi-linkedin"></i>
+                </a>
+              </div>
+
+              <!-- Bottom Floating Glass Nameplate -->
+              <div class="absolute inset-x-3.5 bottom-3.5 z-10 p-4 rounded-2xl bg-[#070e1b]/65 backdrop-blur-md border border-white/15">
+                <p class="text-[11px] font-bold uppercase tracking-widest text-[#38bdf8]">
+                  Vice President
+                </p>
+                <h3 class="text-lg sm:text-xl font-extrabold text-white tracking-tight mt-0.5 flex items-center gap-1.5">
+                  <span>Mashrul Hossain Khan Leon</span>
+                  <i class="bi bi-patch-check-fill text-[#04a9ff] text-sm shrink-0"></i>
+                </h3>
               </div>
             </div>
           </div>
@@ -990,163 +1045,157 @@
 
 
       <!-- =====================================================
-           3. CORE ENGINEERING & PRODUCT TEAM (Filterable Grid)
+           3. CORE ENGINEERING & PRODUCT TEAM
            ===================================================== -->
       <section class="py-12 sm:py-16 lg:py-20 bg-[#f8fafc] border-t border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <!-- Split Header + Department Filter Bar -->
-          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
-            <div>
-              <div class="inline-flex items-center gap-2.5 mb-3">
-                <span class="px-3 py-1 rounded-md bg-[#04a9ff] text-white text-sm font-bold leading-none shadow-xs shadow-[#04a9ff]/30">
-                  Core
-                </span>
-                <span class="text-slate-600 text-base sm:text-lg font-semibold tracking-tight">
-                  Specialists
-                </span>
-              </div>
-              <h2 class="text-3xl sm:text-4xl font-extrabold text-pt-navy tracking-tight">
-                Architects, Designers &amp; <span class="pt-text-gradient">Engineers</span>
-              </h2>
+          <!-- Centered Section Header -->
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <div class="inline-flex items-center gap-2.5 mb-3">
+              <span class="px-3 py-1 rounded-md bg-[#04a9ff] text-white text-sm font-bold leading-none shadow-xs shadow-[#04a9ff]/30">
+                Expert
+              </span>
+              <span class="text-slate-600 text-base sm:text-lg font-semibold tracking-tight">
+                Team
+              </span>
             </div>
-
-            <!-- Department Filter Switcher -->
-            <div class="inline-flex flex-wrap items-center gap-1.5 p-1.5 bg-white rounded-2xl border border-slate-200/90 shadow-2xs self-start lg:self-auto" id="teamFilterBar">
-              <button
-                type="button"
-                onclick="filterTeam('all', this)"
-                class="team-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-gradient-to-r from-[#04a9ff] to-[#0088db] text-white shadow-sm shadow-[#04a9ff]/25 cursor-pointer"
-              >
-                All Members
-              </button>
-              <button
-                type="button"
-                onclick="filterTeam('engineering', this)"
-                class="team-tab px-4 py-2 rounded-xl text-xs font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-slate-50 cursor-pointer"
-              >
-                Engineering
-              </button>
-              <button
-                type="button"
-                onclick="filterTeam('design', this)"
-                class="team-tab px-4 py-2 rounded-xl text-xs font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-slate-50 cursor-pointer"
-              >
-                UI/UX &amp; Product
-              </button>
-              <button
-                type="button"
-                onclick="filterTeam('cloud', this)"
-                class="team-tab px-4 py-2 rounded-xl text-xs font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-slate-50 cursor-pointer"
-              >
-                Cloud &amp; QA
-              </button>
-            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-pt-navy tracking-tight">
+              Our Technical <span class="pt-text-gradient">Brains</span>
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2.5">
+              Our engineers, designers, and consultants building high-end digital platforms.
+            </p>
           </div>
 
-          <!-- Team Members Grid -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="teamMembersGrid">
+          <!-- Team Members Grid (Concentric Squircle Spotlight Cards) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 max-w-5xl mx-auto" id="teamMembersGrid">
 
-            <!-- Member 1 -->
-            <div class="team-card group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-2xs hover:shadow-xl hover:shadow-sky-900/5 hover:-translate-y-1 transition-all duration-300" data-dept="engineering">
-              <div class="relative h-60 overflow-hidden bg-slate-100">
-                <img src="assets/Image/daniel-rodriguez.jpg" alt="Tariqul Islam" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <!-- Member 1: Md. Hafizur Rahman -->
+            <div class="team-card group relative rounded-[26px] overflow-hidden bg-[radial-gradient(circle_at_50%_38%,_#143d8a_0%,_#081b47_48%,_#040c22_100%)] border border-sky-400/20 shadow-xl hover:shadow-2xl hover:shadow-[#04a9ff]/25 hover:border-[#04a9ff]/45 hover:-translate-y-1.5 transition-all duration-500 flex flex-col justify-between px-5 pt-8 pb-5">
+              <!-- Ambient Top Light Glow -->
+              <div class="absolute -top-20 left-1/2 -translate-x-1/2 w-60 h-40 bg-[#04a9ff]/20 rounded-full blur-3xl pointer-events-none"></div>
+
+              <!-- Center Concentric Rounded-Square Halo & Portrait (Fixed Same Height) -->
+              <div class="relative z-10 mx-auto w-[206px] h-[222px] shrink-0 flex items-center justify-center">
+                <!-- Outer Ring 3 -->
+                <div class="absolute -inset-4 rounded-[28px] border border-sky-400/15 group-hover:scale-105 transition-transform duration-700 pointer-events-none"></div>
+                <!-- Outer Ring 2 -->
+                <div class="absolute -inset-2 rounded-[24px] border border-sky-400/30 group-hover:scale-[1.03] transition-transform duration-500 pointer-events-none"></div>
+                <!-- Inner Glowing Frame -->
+                <div class="relative w-full h-full rounded-[20px] overflow-hidden border border-sky-300/40 shadow-[0_0_36px_rgba(4,169,255,0.28)] bg-[#0b2356]">
+                  <img
+                    src="assets/Image/Team/hafizur.jpeg"
+                    alt="Md. Hafizur Rahman - Team Lead"
+                    class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-[#040c22]/65 via-transparent to-transparent pointer-events-none"></div>
+                </div>
               </div>
-              <div class="p-5">
-                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-[#04a9ff] bg-[#04a9ff]/10 px-2.5 py-0.5 rounded-full mb-2">Engineering</span>
-                <h3 class="text-base font-bold text-slate-900">Tariqul Islam</h3>
-                <p class="text-xs font-medium text-slate-500 mt-0.5">Principal Solutions Architect</p>
-                <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">Distributed systems, microservices, and enterprise cloud architecture.</p>
+
+              <!-- Name & Role -->
+              <div class="relative z-10 text-center pt-6 pb-4">
+                <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-sky-300/90">
+                  Team Lead
+                </p>
+                <h3 class="text-lg sm:text-xl font-black uppercase tracking-wide text-white mt-1">
+                  Md. Hafizur Rahman
+                </h3>
+              </div>
+
+              <!-- Bottom Social Links -->
+              <div class="relative z-10 pt-3.5 border-t border-white/15 flex items-center justify-center gap-3 text-white/75">
+                <a href="#" aria-label="Md. Hafizur Rahman Facebook" class="w-8 h-8 rounded-full bg-white/[0.06] border border-white/15 hover:bg-[#1877f2] hover:border-[#1877f2] hover:text-white flex items-center justify-center transition-all text-xs">
+                  <i class="bi bi-facebook"></i>
+                </a>
+                <a href="#" aria-label="Md. Hafizur Rahman LinkedIn" class="w-8 h-8 rounded-full bg-white/[0.06] border border-white/15 hover:bg-[#0a66c2] hover:border-[#0a66c2] hover:text-white flex items-center justify-center transition-all text-xs">
+                  <i class="bi bi-linkedin"></i>
+                </a>
               </div>
             </div>
 
-            <!-- Member 2 -->
-            <div class="team-card group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-2xs hover:shadow-xl hover:shadow-sky-900/5 hover:-translate-y-1 transition-all duration-300" data-dept="engineering">
-              <div class="relative h-60 overflow-hidden bg-slate-100">
-                <img src="assets/Image/avatar-michael.jpg" alt="Mahmudul Hasan" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+            <!-- Member 2: Sajjad Hossain -->
+            <div class="team-card group relative rounded-[26px] overflow-hidden bg-[radial-gradient(circle_at_50%_38%,_#1e337a_0%,_#091742_48%,_#040c22_100%)] border border-indigo-400/20 shadow-xl hover:shadow-2xl hover:shadow-indigo-500/25 hover:border-indigo-400/45 hover:-translate-y-1.5 transition-all duration-500 flex flex-col justify-between px-5 pt-8 pb-5">
+              <!-- Ambient Top Light Glow -->
+              <div class="absolute -top-20 left-1/2 -translate-x-1/2 w-60 h-40 bg-indigo-500/20 rounded-full blur-3xl pointer-events-none"></div>
+
+              <!-- Center Concentric Rounded-Square Halo & Portrait (Fixed Same Height) -->
+              <div class="relative z-10 mx-auto w-[206px] h-[222px] shrink-0 flex items-center justify-center">
+                <!-- Outer Ring 3 -->
+                <div class="absolute -inset-4 rounded-[28px] border border-indigo-400/15 group-hover:scale-105 transition-transform duration-700 pointer-events-none"></div>
+                <!-- Outer Ring 2 -->
+                <div class="absolute -inset-2 rounded-[24px] border border-indigo-400/30 group-hover:scale-[1.03] transition-transform duration-500 pointer-events-none"></div>
+                <!-- Inner Glowing Frame -->
+                <div class="relative w-full h-full rounded-[20px] overflow-hidden border border-indigo-300/40 shadow-[0_0_36px_rgba(99,102,241,0.28)] bg-[#0b2356]">
+                  <img
+                    src="assets/Image/Team/sajjad.jpeg"
+                    alt="Sajjad Hossain - Sr. Programmer"
+                    class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-[#040c22]/65 via-transparent to-transparent pointer-events-none"></div>
+                </div>
               </div>
-              <div class="p-5">
-                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-[#04a9ff] bg-[#04a9ff]/10 px-2.5 py-0.5 rounded-full mb-2">Engineering</span>
-                <h3 class="text-base font-bold text-slate-900">Mahmudul Hasan</h3>
-                <p class="text-xs font-medium text-slate-500 mt-0.5">Lead Full-Stack Engineer</p>
-                <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">React, Next.js, Node.js, and high-throughput web applications.</p>
+
+              <!-- Name & Role -->
+              <div class="relative z-10 text-center pt-6 pb-4">
+                <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-indigo-300/90">
+                  Sr. Programmer
+                </p>
+                <h3 class="text-lg sm:text-xl font-black uppercase tracking-wide text-white mt-1">
+                  Sajjad Hossain
+                </h3>
+              </div>
+
+              <!-- Bottom Social Links -->
+              <div class="relative z-10 pt-3.5 border-t border-white/15 flex items-center justify-center gap-3 text-white/75">
+                <a href="#" aria-label="Sajjad Hossain Facebook" class="w-8 h-8 rounded-full bg-white/[0.06] border border-white/15 hover:bg-[#1877f2] hover:border-[#1877f2] hover:text-white flex items-center justify-center transition-all text-xs">
+                  <i class="bi bi-facebook"></i>
+                </a>
+                <a href="#" aria-label="Sajjad Hossain LinkedIn" class="w-8 h-8 rounded-full bg-white/[0.06] border border-white/15 hover:bg-[#0a66c2] hover:border-[#0a66c2] hover:text-white flex items-center justify-center transition-all text-xs">
+                  <i class="bi bi-linkedin"></i>
+                </a>
               </div>
             </div>
 
-            <!-- Member 3 -->
-            <div class="team-card group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-2xs hover:shadow-xl hover:shadow-sky-900/5 hover:-translate-y-1 transition-all duration-300" data-dept="design">
-              <div class="relative h-60 overflow-hidden bg-slate-100">
-                <img src="assets/Image/avatar-sophia.jpg" alt="Nusrat Jahan" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-              </div>
-              <div class="p-5">
-                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-[#ff6b35] bg-orange-50 px-2.5 py-0.5 rounded-full mb-2">UI/UX &amp; Product</span>
-                <h3 class="text-base font-bold text-slate-900">Nusrat Jahan</h3>
-                <p class="text-xs font-medium text-slate-500 mt-0.5">Head of Product Design</p>
-                <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">Design systems, enterprise UX research, and interactive prototyping.</p>
-              </div>
-            </div>
+            <!-- Member 3: Bikrom Roy -->
+            <div class="team-card group relative rounded-[26px] overflow-hidden bg-[radial-gradient(circle_at_50%_38%,_#113778_0%,_#081942_48%,_#040c22_100%)] border border-sky-400/20 shadow-xl hover:shadow-2xl hover:shadow-[#04a9ff]/25 hover:border-[#04a9ff]/45 hover:-translate-y-1.5 transition-all duration-500 flex flex-col justify-between px-5 pt-8 pb-5 sm:col-span-2 sm:w-full sm:max-w-[calc(50%-0.875rem)] sm:mx-auto lg:col-span-1 lg:max-w-none">
+              <!-- Ambient Top Light Glow -->
+              <div class="absolute -top-20 left-1/2 -translate-x-1/2 w-60 h-40 bg-[#04a9ff]/20 rounded-full blur-3xl pointer-events-none"></div>
 
-            <!-- Member 4 -->
-            <div class="team-card group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-2xs hover:shadow-xl hover:shadow-sky-900/5 hover:-translate-y-1 transition-all duration-300" data-dept="cloud">
-              <div class="relative h-60 overflow-hidden bg-slate-100">
-                <img src="assets/Image/Testimonials/Testimonials-1.jpg" alt="Rakibul Alam" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+              <!-- Center Concentric Rounded-Square Halo & Portrait (Fixed Same Height) -->
+              <div class="relative z-10 mx-auto w-[206px] h-[222px] shrink-0 flex items-center justify-center">
+                <!-- Outer Ring 3 -->
+                <div class="absolute -inset-4 rounded-[28px] border border-sky-400/15 group-hover:scale-105 transition-transform duration-700 pointer-events-none"></div>
+                <!-- Outer Ring 2 -->
+                <div class="absolute -inset-2 rounded-[24px] border border-sky-400/30 group-hover:scale-[1.03] transition-transform duration-500 pointer-events-none"></div>
+                <!-- Inner Glowing Frame -->
+                <div class="relative w-full h-full rounded-[20px] overflow-hidden border border-sky-300/40 shadow-[0_0_36px_rgba(4,169,255,0.28)] bg-[#0b2356]">
+                  <img
+                    src="assets/Image/Team/bikrom.jpeg"
+                    alt="Bikrom Roy - Frontend Developer"
+                    class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-[#040c22]/65 via-transparent to-transparent pointer-events-none"></div>
+                </div>
               </div>
-              <div class="p-5">
-                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full mb-2">Cloud &amp; QA</span>
-                <h3 class="text-base font-bold text-slate-900">Rakibul Alam</h3>
-                <p class="text-xs font-medium text-slate-500 mt-0.5">DevOps &amp; Cloud Lead</p>
-                <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">AWS, Kubernetes CI/CD pipelines, and zero-downtime infrastructure.</p>
-              </div>
-            </div>
 
-            <!-- Member 5 -->
-            <div class="team-card group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-2xs hover:shadow-xl hover:shadow-sky-900/5 hover:-translate-y-1 transition-all duration-300" data-dept="engineering">
-              <div class="relative h-60 overflow-hidden bg-slate-100">
-                <img src="assets/Image/Testimonials/Testimonials-2.jpg" alt="Sadia Afrin" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
+              <!-- Name & Role -->
+              <div class="relative z-10 text-center pt-6 pb-4">
+                <p class="text-[10px] font-bold uppercase tracking-[0.22em] text-sky-300/90">
+                  Frontend Developer
+                </p>
+                <h3 class="text-lg sm:text-xl font-black uppercase tracking-wide text-white mt-1">
+                  Bikrom Roy
+                </h3>
               </div>
-              <div class="p-5">
-                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-[#04a9ff] bg-[#04a9ff]/10 px-2.5 py-0.5 rounded-full mb-2">Engineering</span>
-                <h3 class="text-base font-bold text-slate-900">Sadia Afrin</h3>
-                <p class="text-xs font-medium text-slate-500 mt-0.5">Mobile App Lead</p>
-                <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">Cross-platform Flutter, React Native, and native iOS/Android apps.</p>
-              </div>
-            </div>
 
-            <!-- Member 6 -->
-            <div class="team-card group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-2xs hover:shadow-xl hover:shadow-sky-900/5 hover:-translate-y-1 transition-all duration-300" data-dept="design">
-              <div class="relative h-60 overflow-hidden bg-slate-100">
-                <img src="assets/Image/avatar-alina.jpg" alt="Farhana Yasmin" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-              </div>
-              <div class="p-5">
-                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-[#ff6b35] bg-orange-50 px-2.5 py-0.5 rounded-full mb-2">UI/UX &amp; Product</span>
-                <h3 class="text-base font-bold text-slate-900">Farhana Yasmin</h3>
-                <p class="text-xs font-medium text-slate-500 mt-0.5">Senior UI/UX Designer</p>
-                <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">SaaS dashboards, conversion-focused interfaces, and accessibility.</p>
-              </div>
-            </div>
-
-            <!-- Member 7 -->
-            <div class="team-card group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-2xs hover:shadow-xl hover:shadow-sky-900/5 hover:-translate-y-1 transition-all duration-300" data-dept="cloud">
-              <div class="relative h-60 overflow-hidden bg-slate-100">
-                <img src="assets/Image/avatar-emily.jpg" alt="Tasnim Chowdhury" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-              </div>
-              <div class="p-5">
-                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full mb-2">Cloud &amp; QA</span>
-                <h3 class="text-base font-bold text-slate-900">Tasnim Chowdhury</h3>
-                <p class="text-xs font-medium text-slate-500 mt-0.5">QA Automation Lead</p>
-                <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">Automated end-to-end testing, security audits, and performance QA.</p>
-              </div>
-            </div>
-
-            <!-- Member 8 -->
-            <div class="team-card group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-2xs hover:shadow-xl hover:shadow-sky-900/5 hover:-translate-y-1 transition-all duration-300" data-dept="engineering">
-              <div class="relative h-60 overflow-hidden bg-slate-100">
-                <img src="assets/Image/Testimonials/Testimonials-3.jpg" alt="Tanvir Ahmed" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" />
-              </div>
-              <div class="p-5">
-                <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-[#04a9ff] bg-[#04a9ff]/10 px-2.5 py-0.5 rounded-full mb-2">Engineering</span>
-                <h3 class="text-base font-bold text-slate-900">Tanvir Ahmed</h3>
-                <p class="text-xs font-medium text-slate-500 mt-0.5">AI &amp; Backend Engineer</p>
-                <p class="text-xs text-slate-600 mt-2.5 leading-relaxed">Python, LLM integrations, scalable APIs, and data pipelines.</p>
+              <!-- Bottom Social Links -->
+              <div class="relative z-10 pt-3.5 border-t border-white/15 flex items-center justify-center gap-3 text-white/75">
+                <a href="#" aria-label="Bikrom Roy Facebook" class="w-8 h-8 rounded-full bg-white/[0.06] border border-white/15 hover:bg-[#1877f2] hover:border-[#1877f2] hover:text-white flex items-center justify-center transition-all text-xs">
+                  <i class="bi bi-facebook"></i>
+                </a>
+                <a href="#" aria-label="Bikrom Roy LinkedIn" class="w-8 h-8 rounded-full bg-white/[0.06] border border-white/15 hover:bg-[#0a66c2] hover:border-[#0a66c2] hover:text-white flex items-center justify-center transition-all text-xs">
+                  <i class="bi bi-linkedin"></i>
+                </a>
               </div>
             </div>
 
@@ -1203,7 +1252,7 @@
     </main>
 
 
-<footer
+    <footer
       class="relative bg-[#070e1b] text-slate-300 pt-16 pb-6 overflow-hidden border-t border-slate-800/80"
     >
       <!-- Ambient Brand Glow Orbs in Background -->
@@ -1516,28 +1565,5 @@
 
     <!-- Main Site Script -->
     <script src="script.js"></script>
-
-    <!-- Team Department Filter Script -->
-    <script>
-      function filterTeam(dept, activeBtn) {
-        const tabs = document.querySelectorAll('#teamFilterBar .team-tab');
-        const cards = document.querySelectorAll('#teamMembersGrid .team-card');
-
-        const activeCls = 'team-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-gradient-to-r from-[#04a9ff] to-[#0088db] text-white shadow-sm shadow-[#04a9ff]/25 cursor-pointer';
-        const inactiveCls = 'team-tab px-4 py-2 rounded-xl text-xs font-bold transition-all text-slate-600 hover:text-slate-900 hover:bg-slate-50 cursor-pointer';
-
-        tabs.forEach(btn => { btn.className = inactiveCls; });
-        if (activeBtn) { activeBtn.className = activeCls; }
-
-        cards.forEach(card => {
-          const d = card.getAttribute('data-dept');
-          if (dept === 'all' || d === dept) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
-      }
-    </script>
   </body>
 </html>

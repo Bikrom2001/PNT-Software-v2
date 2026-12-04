@@ -1,0 +1,1361 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Article Details - PeopleNTech Software | Engineering &amp; Tech Insights
+    </title>
+    <meta
+      name="description"
+      content="Read in-depth engineering articles, cloud architecture playbooks, cybersecurity audits, and product insights from PeopleNTech Software."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/Image/favicon.png" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="assets/Image/favicon.png" />
+
+    <!-- Tailwind CSS v4 Browser CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-pt-navy: #0b1220;
+        --color-pt-blue: #04a9ff;
+        --color-pt-blue-ink: #04a9ff;
+        --color-pt-orange: #ff6b35;
+        --color-pt-orange-dark: #e9561f;
+        --color-pt-text: #0b1220;
+        --color-pt-muted: #5b667a;
+        --color-pt-line: #e4eaf2;
+        --color-pt-tint: #f0f9ff;
+        --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+      }
+    </style>
+
+    <!-- Bootstrap Icons & Plus Jakarta Sans Font -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <!-- Devicon Vector Tech Stack Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Header & Navigation Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-white text-pt-text font-sans antialiased min-h-screen">
+    <header class="pt-header" id="ptHeader">
+      <!-- Top Information Bar (Modern Crisp Light Theme) -->
+      <div
+        class="hidden sm:block h-[42px] bg-gradient-to-r from-[#f4f8fb] via-[#ebf4fa] to-[#f4f8fb] text-xs border-b border-[#e2edf6]"
+      >
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-between"
+        >
+          <div class="flex items-center gap-5">
+            <a
+              href="mailto:info@peoplentech.net"
+              class="group inline-flex items-center gap-2 text-slate-700 hover:text-pt-blue-ink transition-colors"
+            >
+              <span
+                class="w-6 h-6 rounded-md bg-white border border-slate-200/90 shadow-2xs flex items-center justify-center text-pt-blue-ink group-hover:bg-pt-blue group-hover:border-pt-blue group-hover:text-white transition-all duration-200"
+              >
+                <i class="bi bi-envelope text-[11px]"></i>
+              </span>
+              <span class="font-semibold tracking-wide"
+                >info@peoplentech.net</span
+              >
+            </a>
+            <a
+              href="tel:01611446699"
+              class="group inline-flex items-center gap-2 text-slate-700 hover:text-pt-blue-ink transition-colors"
+            >
+              <span
+                class="w-6 h-6 rounded-md bg-white border border-slate-200/90 shadow-2xs flex items-center justify-center text-pt-blue-ink group-hover:bg-pt-blue group-hover:border-pt-blue group-hover:text-white transition-all duration-200"
+              >
+                <i class="bi bi-telephone text-[11px]"></i>
+              </span>
+              <span class="font-semibold tracking-wide">01611-446699</span>
+            </a>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <a
+              href="#"
+              aria-label="Facebook"
+              title="Facebook"
+              class="w-[30px] h-[30px] rounded-lg bg-white border border-slate-200/90 text-slate-600 flex items-center justify-center text-xs shadow-2xs hover:bg-[#1877f2] hover:text-white hover:border-[#1877f2] hover:shadow-md hover:shadow-[#1877f2]/30 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+            >
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/company/peoplentech-softwarepoint/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              title="LinkedIn"
+              class="w-[30px] h-[30px] rounded-lg bg-white border border-slate-200/90 text-slate-600 flex items-center justify-center text-xs shadow-2xs hover:bg-[#0a66c2] hover:text-white hover:border-[#0a66c2] hover:shadow-md hover:shadow-[#0a66c2]/30 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+            >
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a
+              href="#"
+              aria-label="Twitter / X"
+              title="Twitter / X"
+              class="w-[30px] h-[30px] rounded-lg bg-white border border-slate-200/90 text-slate-600 flex items-center justify-center text-xs shadow-2xs hover:bg-slate-900 hover:text-white hover:border-slate-900 hover:shadow-md hover:shadow-slate-900/25 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+            >
+              <i class="bi bi-twitter-x"></i>
+            </a>
+            <a
+              href="#"
+              aria-label="YouTube"
+              title="YouTube"
+              class="w-[30px] h-[30px] rounded-lg bg-white border border-slate-200/90 text-slate-600 flex items-center justify-center text-xs shadow-2xs hover:bg-[#ff0000] hover:text-white hover:border-[#ff0000] hover:shadow-md hover:shadow-red-500/30 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+            >
+              <i class="bi bi-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Navigation Bar -->
+      <nav
+        class="bg-white border-b border-pt-line"
+        aria-label="Main navigation"
+      >
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-navbar-inner flex items-center justify-between relative"
+        >
+          <a
+            href="index.html"
+            class="flex items-center shrink-0 mr-4 lg:mr-8"
+            aria-label="People N Tech home"
+          >
+            <img
+              src="assets/Image/logo.png"
+              alt="People N Tech"
+              class="pt-brand-logo"
+            />
+          </a>
+
+          <div class="flex items-center gap-3 lg:hidden">
+            <a
+              href="contact.html"
+              class="inline-flex items-center justify-center px-3.5 py-1.5 rounded-lg bg-pt-orange hover:bg-pt-orange-dark text-white text-xs sm:text-sm font-bold shadow-sm transition-colors"
+            >
+              Get a Quote
+            </a>
+            <button
+              id="ptOpenMenu"
+              type="button"
+              aria-label="Open menu"
+              aria-controls="ptMenu"
+              aria-expanded="false"
+              class="w-10 h-10 grid place-items-center rounded-xl border border-pt-line bg-white text-pt-navy hover:bg-pt-tint hover:border-pt-blue text-xl transition-colors cursor-pointer"
+            >
+              <i class="bi bi-list"></i>
+            </button>
+          </div>
+
+          <ul
+            class="hidden lg:flex items-center h-full mx-auto list-none m-0 p-0"
+          >
+            <li class="h-full flex items-center">
+              <a href="index.html" class="pt-nav-link">Home</a>
+            </li>
+
+            <li class="pt-dropdown h-full">
+              <button
+                type="button"
+                class="pt-nav-link pt-dropdown-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                <span>Services</span>
+                <i class="bi bi-chevron-down pt-chevron"></i>
+              </button>
+              <div class="pt-menu pt-menu--wide">
+                <div>
+                  <div class="grid grid-cols-2 gap-1">
+                    <a class="pt-item" href="services.html#web-development">
+                      <div class="pt-item-icon">
+                        <i class="bi bi-code-slash"></i>
+                      </div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >Web Development</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >Fast, scalable websites and web apps</small
+                        >
+                      </div>
+                    </a>
+                    <a class="pt-item" href="services.html#mobile-apps">
+                      <div class="pt-item-icon">
+                        <i class="bi bi-phone"></i>
+                      </div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >Mobile Apps</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >Android and iOS apps</small
+                        >
+                      </div>
+                    </a>
+                    <a class="pt-item" href="services.html#ui-ux-design">
+                      <div class="pt-item-icon">
+                        <i class="bi bi-vector-pen"></i>
+                      </div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >UI/UX Design</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >Interfaces people enjoy using</small
+                        >
+                      </div>
+                    </a>
+                    <a class="pt-item" href="services.html#software-development">
+                      <div class="pt-item-icon"><i class="bi bi-cpu"></i></div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >Software Development</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >Custom software for your business</small
+                        >
+                      </div>
+                    </a>
+                    <a class="pt-item" href="services.html#education-erp">
+                      <div class="pt-item-icon">
+                        <i class="bi bi-braces-asterisk"></i>
+                      </div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >Custom Software Development</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >Tailored enterprise &amp; workflow solutions</small
+                        >
+                      </div>
+                    </a>
+                    <a class="pt-item" href="services.html#ecommerce-development">
+                      <div class="pt-item-icon">
+                        <i class="bi bi-bag-check"></i>
+                      </div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >E-commerce Development</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >High-converting stores &amp; marketplaces</small
+                        >
+                      </div>
+                    </a>
+                  </div>
+                  <a
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold text-pt-blue-ink hover:text-pt-orange-dark mt-3 ml-2.5 transition-colors group"
+                    href="services.html"
+                  >
+                    <span>View all services</span>
+                    <i
+                      class="bi bi-arrow-right transition-transform group-hover:translate-x-1"
+                    ></i>
+                  </a>
+                </div>
+                <aside
+                  class="flex flex-col gap-2 p-5 rounded-xl bg-pt-navy text-white"
+                >
+                  <h6 class="text-sm font-bold text-white mb-0.5">
+                    Talk to our team
+                  </h6>
+                  <p class="text-xs text-slate-300 leading-relaxed mb-1">
+                    Tell us about your project and we will get back to you.
+                  </p>
+                  <a
+                    href="tel:01611446699"
+                    class="inline-flex items-center gap-2 text-xs text-slate-200 hover:text-pt-blue transition-colors"
+                  >
+                    <i class="bi bi-telephone text-pt-blue"></i
+                    ><span>01611-446699</span>
+                  </a>
+                  <a
+                    href="mailto:info@peoplentech.net"
+                    class="inline-flex items-center gap-2 text-xs text-slate-200 hover:text-pt-blue transition-colors"
+                  >
+                    <i class="bi bi-envelope text-pt-blue"></i
+                    ><span>info@peoplentech.net</span>
+                  </a>
+                </aside>
+              </div>
+            </li>
+
+            <li class="pt-dropdown h-full">
+              <button
+                type="button"
+                class="pt-nav-link pt-dropdown-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                <span>Industries</span>
+                <i class="bi bi-chevron-down pt-chevron"></i>
+              </button>
+              <div class="pt-menu pt-menu--wide">
+                <div>
+                  <div class="grid grid-cols-2 gap-1">
+                    <a class="pt-item" href="industries.html#healthcare">
+                      <div class="pt-item-icon">
+                        <i class="bi bi-heart-pulse"></i>
+                      </div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >Healthcare</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >Digital health, EHR &amp; clinic systems</small
+                        >
+                      </div>
+                    </a>
+                    <a class="pt-item" href="industries.html#fintech">
+                      <div class="pt-item-icon"><i class="bi bi-bank"></i></div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >Fintech</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >Secure banking, payment &amp; financial tech</small
+                        >
+                      </div>
+                    </a>
+                    <a class="pt-item" href="industries.html#ecommerce">
+                      <div class="pt-item-icon"><i class="bi bi-bag"></i></div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >E-commerce</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >Online retail, multi-vendor &amp; POS systems</small
+                        >
+                      </div>
+                    </a>
+                    <a class="pt-item" href="industries.html#education">
+                      <div class="pt-item-icon">
+                        <i class="bi bi-mortarboard"></i>
+                      </div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >Education</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >LMS, e-learning platforms &amp; portals</small
+                        >
+                      </div>
+                    </a>
+                    <a class="pt-item" href="industries.html#logistics">
+                      <div class="pt-item-icon">
+                        <i class="bi bi-truck"></i>
+                      </div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >Logistics</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >Supply chain, fleet &amp; tracking systems</small
+                        >
+                      </div>
+                    </a>
+                    <a class="pt-item" href="industries.html#realestate">
+                      <div class="pt-item-icon">
+                        <i class="bi bi-buildings"></i>
+                      </div>
+                      <div>
+                        <strong class="block text-sm font-semibold text-pt-navy"
+                          >Real Estate</strong
+                        >
+                        <small class="block text-xs text-pt-muted mt-0.5"
+                          >Property listing &amp; asset management tools</small
+                        >
+                      </div>
+                    </a>
+                  </div>
+                  <a
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold text-pt-blue-ink hover:text-pt-orange-dark mt-3 ml-2.5 transition-colors group"
+                    href="industries.html"
+                  >
+                    <span>View all industries</span>
+                    <i
+                      class="bi bi-arrow-right transition-transform group-hover:translate-x-1"
+                    ></i>
+                  </a>
+                </div>
+                <aside
+                  class="flex flex-col gap-2 p-5 rounded-xl bg-pt-navy text-white"
+                >
+                  <h6 class="text-sm font-bold text-white mb-0.5">
+                    Industry Solutions
+                  </h6>
+                  <p class="text-xs text-slate-300 leading-relaxed mb-1">
+                    Tailored technology solutions designed for your specific
+                    industry domain.
+                  </p>
+                  <a
+                    href="tel:01611446699"
+                    class="inline-flex items-center gap-2 text-xs text-slate-200 hover:text-pt-blue transition-colors"
+                  >
+                    <i class="bi bi-telephone text-pt-blue"></i
+                    ><span>01611-446699</span>
+                  </a>
+                  <a
+                    href="mailto:info@peoplentech.net"
+                    class="inline-flex items-center gap-2 text-xs text-slate-200 hover:text-pt-blue transition-colors"
+                  >
+                    <i class="bi bi-envelope text-pt-blue"></i
+                    ><span>info@peoplentech.net</span>
+                  </a>
+                </aside>
+              </div>
+            </li>
+
+            <li class="h-full flex items-center">
+              <a href="portfolio.html" class="pt-nav-link">Portfolio</a>
+            </li>
+
+            <li class="pt-dropdown pt-dropdown--local h-full">
+              <button
+                type="button"
+                class="pt-nav-link pt-dropdown-toggle"
+                aria-expanded="false"
+                aria-haspopup="true"
+              >
+                <span>About</span>
+                <i class="bi bi-chevron-down pt-chevron"></i>
+              </button>
+              <div class="pt-menu pt-menu--small">
+                <a class="pt-item" href="about.html">
+                  <div class="pt-item-icon"><i class="bi bi-building"></i></div>
+                  <div>
+                    <strong class="block text-sm font-semibold text-pt-navy"
+                      >Our Company</strong
+                    >
+                    <small class="block text-xs text-pt-muted mt-0.5"
+                      >Who we are and what we do</small
+                    >
+                  </div>
+                </a>
+                <a class="pt-item" href="team.html">
+                  <div class="pt-item-icon"><i class="bi bi-people"></i></div>
+                  <div>
+                    <strong class="block text-sm font-semibold text-pt-navy"
+                      >Our Team</strong
+                    >
+                    <small class="block text-xs text-pt-muted mt-0.5"
+                      >The people behind the work</small
+                    >
+                  </div>
+                </a>
+              </div>
+            </li>
+
+            <li class="h-full flex items-center">
+              <a href="contact.html" class="pt-nav-link">Contact</a>
+            </li>
+          </ul>
+
+          <div class="hidden lg:flex items-center shrink-0">
+            <a
+              href="contact.html"
+              class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-pt-orange hover:bg-pt-orange-dark text-white text-sm font-bold shadow-md hover:-translate-y-0.5 transition-all"
+            >
+              Get a Quote
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- MOBILE / TABLET DRAWER -->
+    <div
+      id="ptMenu"
+      class="fixed inset-0 z-50 invisible pointer-events-none lg:hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Mobile menu"
+      aria-hidden="true"
+    >
+      <div
+        id="ptBackdrop"
+        class="pt-drawer-backdrop absolute inset-0 bg-pt-navy/60 backdrop-blur-sm opacity-0"
+      ></div>
+      <div
+        id="ptPanel"
+        class="pt-drawer-panel relative ml-auto w-[86%] max-w-[360px] h-full bg-white shadow-2xl flex flex-col p-6 overflow-y-auto translate-x-full"
+      >
+        <div
+          class="flex items-center justify-between pb-4 border-b border-pt-line"
+        >
+          <img
+            src="assets/Image/logo.png"
+            alt="People N Tech"
+            class="h-8 w-auto"
+          />
+          <button
+            id="ptCloseMenu"
+            type="button"
+            aria-label="Close menu"
+            class="w-9 h-9 grid place-items-center rounded-xl border border-pt-line bg-white text-pt-navy hover:bg-pt-tint text-lg transition-colors cursor-pointer"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
+
+        <nav class="flex flex-col divide-y divide-pt-line mt-2">
+          <div class="py-3">
+            <a
+              href="index.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >Home</a
+            >
+          </div>
+          <div class="py-3">
+            <a
+              href="services.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >Services</a
+            >
+          </div>
+          <div class="py-3">
+            <a
+              href="industries.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >Industries</a
+            >
+          </div>
+          <div class="py-3">
+            <a
+              href="portfolio.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >Portfolio</a
+            >
+          </div>
+          <div class="py-3">
+            <a
+              href="about.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >About Us</a
+            >
+          </div>
+          <div class="py-3">
+            <a
+              href="blog.html"
+              class="pt-mobile-link text-base font-semibold text-pt-blue-ink block"
+              >Blog</a
+            >
+          </div>
+          <div class="py-3">
+            <a
+              href="contact.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >Contact</a
+            >
+          </div>
+        </nav>
+
+        <a
+          href="contact.html"
+          class="mt-6 flex items-center justify-center gap-2 w-full py-3 rounded-lg bg-pt-orange hover:bg-pt-orange-dark text-white font-bold text-sm shadow-md transition-colors"
+        >
+          <span>Get a Quote</span>
+          <i class="bi bi-arrow-right"></i>
+        </a>
+
+        <div class="mt-auto pt-6 border-t border-pt-line flex flex-col gap-2.5">
+          <a
+            href="mailto:info@peoplentech.net"
+            class="inline-flex items-center gap-2 text-xs text-pt-muted hover:text-pt-blue transition-colors"
+          >
+            <i class="bi bi-envelope text-pt-blue"></i
+            ><span>info@peoplentech.net</span>
+          </a>
+          <a
+            href="tel:01611446699"
+            class="inline-flex items-center gap-2 text-xs text-pt-muted hover:text-pt-blue transition-colors"
+          >
+            <i class="bi bi-telephone text-pt-blue"></i
+            ><span>01611-446699</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================
+         MAIN CONTENT: BLOG DETAILS PAGE
+         ===================================================== -->
+    <main class="min-h-screen bg-[#f8fafc]">
+      <!-- 1. Article Hero Header -->
+      <section
+        class="relative py-12 sm:py-16 bg-gradient-to-br from-[#070e1b] via-[#0b1628] to-[#070e1b] text-white overflow-hidden border-b border-slate-800/70"
+      >
+        <div
+          class="absolute -top-24 left-1/2 -translate-x-1/2 w-[540px] h-[220px] bg-[#04a9ff]/15 rounded-full blur-3xl pointer-events-none"
+          aria-hidden="true"
+        ></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <!-- Breadcrumb -->
+          <nav
+            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs font-semibold text-slate-300 mb-5"
+            aria-label="Breadcrumb"
+          >
+            <a
+              href="index.html"
+              class="hover:text-[#04a9ff] transition-colors flex items-center gap-1.5"
+            >
+              <i class="bi bi-house-door text-[11px]"></i>
+              <span>Home</span>
+            </a>
+            <span class="text-white/30">/</span>
+            <a href="blog.html" class="hover:text-[#04a9ff] transition-colors"
+              >Blog</a
+            >
+            <span class="text-white/30">/</span>
+            <span id="articleBreadcrumb" class="text-[#04a9ff] font-bold"
+              >Article</span
+            >
+          </nav>
+
+          <!-- Category & Meta -->
+          <div class="flex flex-wrap items-center gap-3 mb-4">
+            <span
+              id="articleCategory"
+              class="px-3 py-1 rounded-md bg-[#04a9ff] text-white text-xs font-bold uppercase tracking-wider"
+            >
+              Engineering Leadership
+            </span>
+            <span
+              id="articleDate"
+              class="text-xs sm:text-sm font-medium text-slate-300"
+            >
+              December 2026 &bull; 6 min read
+            </span>
+          </div>
+
+          <!-- Title -->
+          <h1
+            id="articleTitle"
+            class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-white tracking-tight leading-tight mb-6"
+          >
+            How Dual-Continent Engineering Accelerates Enterprise Software
+            Delivery
+          </h1>
+
+          <!-- Author Strip -->
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5">
+              <img
+                id="articleAvatar"
+                src="assets/Image/Team/hanip.jpg"
+                alt="Author"
+                class="w-11 h-11 rounded-full object-cover border-2 border-[#04a9ff]/50"
+              />
+              <div>
+                <div
+                  id="articleAuthor"
+                  class="text-sm font-bold text-white"
+                >
+                  Engr. Abubokor Hanip
+                </div>
+                <div id="articleRole" class="text-xs text-slate-300">
+                  Founder &amp; CEO
+                </div>
+              </div>
+            </div>
+
+            <a
+              href="blog.html"
+              class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-white transition-colors"
+            >
+              <i class="bi bi-arrow-left"></i>
+              <span>Back to All Blogs</span>
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#04a9ff]/60 to-transparent pointer-events-none"
+          aria-hidden="true"
+        ></div>
+      </section>
+
+      <!-- 2. Article Body & Sidebar -->
+      <section class="py-12 sm:py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Cover Image -->
+          <div
+            class="rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-900 mb-10 h-[240px] sm:h-[380px]"
+          >
+            <img
+              id="articleCover"
+              src="assets/Image/Abubokor-Hanip-work.jpg"
+              alt="Article cover"
+              class="w-full h-full object-cover object-center"
+            />
+          </div>
+
+          <!-- Rich Article Content Card -->
+          <article
+            class="bg-white rounded-3xl border border-slate-200/90 p-7 sm:p-10 lg:p-12 shadow-xs"
+          >
+            <div
+              id="articleBody"
+              class="space-y-6 text-base sm:text-[17px] text-slate-700 leading-relaxed"
+            ></div>
+
+            <!-- Key Takeaways Box -->
+            <div
+              class="mt-8 p-6 rounded-2xl bg-[#f0f9ff] border border-sky-200/80"
+            >
+              <div class="flex items-center gap-2 text-[#04a9ff] font-extrabold text-sm uppercase tracking-wider mb-3">
+                <i class="bi bi-lightbulb-fill"></i>
+                <span>Key Takeaways</span>
+              </div>
+              <ul
+                id="articleTakeaways"
+                class="space-y-2 text-sm text-slate-700 list-none p-0 m-0"
+              ></ul>
+            </div>
+
+            <!-- Tags & CTA Footer -->
+            <div
+              class="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4"
+            >
+              <div id="articleTags" class="flex flex-wrap gap-2"></div>
+              <a
+                href="contact.html"
+                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-pt-orange hover:bg-pt-orange-dark text-white text-xs sm:text-sm font-bold shadow-sm transition-colors"
+              >
+                <span>Discuss This With Our Architects</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. Related Articles -->
+      <section class="pb-16 sm:pb-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex items-center justify-between mb-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-pt-navy">
+              More <span class="pt-text-gradient">Articles</span>
+            </h2>
+            <a
+              href="blog.html"
+              class="text-xs sm:text-sm font-bold text-[#04a9ff] hover:text-pt-orange transition-colors inline-flex items-center gap-1"
+            >
+              <span>View All Blogs</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+
+          <div
+            id="relatedGrid"
+            class="grid grid-cols-1 md:grid-cols-3 gap-6"
+          ></div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="relative bg-[#070e1b] text-slate-300 pt-16 pb-6 overflow-hidden border-t border-slate-800/80"
+    >
+      <div
+        class="absolute -top-40 right-1/4 w-96 h-96 bg-pt-blue/10 rounded-full blur-3xl pointer-events-none"
+      ></div>
+      <div
+        class="absolute -bottom-20 left-1/4 w-96 h-96 bg-pt-orange/10 rounded-full blur-3xl pointer-events-none"
+      ></div>
+      <div
+        class="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-pt-blue/40 to-transparent"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12"
+        >
+          <div class="lg:col-span-4 flex flex-col">
+            <a
+              href="index.html"
+              class="inline-flex items-center mb-5"
+              aria-label="People N Tech home"
+            >
+              <div
+                class="inline-flex items-center px-4 py-2 rounded-xl bg-white shadow-sm border border-slate-200/40"
+              >
+                <img
+                  src="assets/Image/logo.png"
+                  alt="People N Tech"
+                  class="h-7 w-auto"
+                />
+              </div>
+            </a>
+            <p class="text-sm text-slate-300 leading-relaxed mb-5 pr-4">
+              Get Smart Solutions to all your problems. Empowering businesses
+              through world-class technology, enterprise software, and
+              industry-leading training since 2014.
+            </p>
+            <div class="flex items-center gap-2">
+              <a
+                href="#"
+                aria-label="Facebook"
+                title="Facebook"
+                class="w-9 h-9 rounded-lg bg-slate-800/90 border border-slate-700/70 text-slate-300 flex items-center justify-center text-sm hover:bg-[#1877f2] hover:text-white hover:border-[#1877f2] hover:shadow-md hover:shadow-[#1877f2]/30 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+              >
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/company/peoplentech-softwarepoint/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+                class="w-9 h-9 rounded-lg bg-slate-800/90 border border-slate-700/70 text-slate-300 flex items-center justify-center text-sm hover:bg-[#0a66c2] hover:text-white hover:border-[#0a66c2] hover:shadow-md hover:shadow-[#0a66c2]/30 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+              >
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a
+                href="#"
+                aria-label="Twitter / X"
+                title="Twitter / X"
+                class="w-9 h-9 rounded-lg bg-slate-800/90 border border-slate-700/70 text-slate-300 flex items-center justify-center text-sm hover:bg-slate-900 hover:text-white hover:border-slate-900 hover:shadow-md hover:shadow-black/40 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+              >
+                <i class="bi bi-twitter-x"></i>
+              </a>
+              <a
+                href="#"
+                aria-label="YouTube"
+                title="YouTube"
+                class="w-9 h-9 rounded-lg bg-slate-800/90 border border-slate-700/70 text-slate-300 flex items-center justify-center text-sm hover:bg-[#ff0000] hover:text-white hover:border-[#ff0000] hover:shadow-md hover:shadow-red-500/30 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
+              >
+                <i class="bi bi-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-2 lg:col-start-5">
+            <h4
+              class="text-xs font-bold uppercase tracking-widest text-slate-100 mb-5 flex items-center gap-2"
+            >
+              <i class="bi bi-grid-fill text-pt-blue text-xs"></i>
+              <span>Other Services</span>
+            </h4>
+            <ul class="space-y-3 list-none p-0 m-0">
+              <li>
+                <a
+                  href="https://peoplentech.com.bd/"
+                  target="_blank"
+                  class="group inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white hover:translate-x-1 transition-all duration-200"
+                >
+                  <i
+                    class="bi bi-chevron-right text-[10px] text-slate-600 group-hover:text-pt-blue transition-colors"
+                  ></i>
+                  <span>IT Training</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="group inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white hover:translate-x-1 transition-all duration-200"
+                >
+                  <i
+                    class="bi bi-chevron-right text-[10px] text-slate-600 group-hover:text-pt-blue transition-colors"
+                  ></i>
+                  <span>Branding &amp; Marketing</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.pntdns.com/"
+                  target="_blank"
+                  class="group inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white hover:translate-x-1 transition-all duration-200"
+                >
+                  <i
+                    class="bi bi-chevron-right text-[10px] text-slate-600 group-hover:text-pt-blue transition-colors"
+                  ></i>
+                  <span>PNT DNS</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.wust.edu/"
+                  target="_blank"
+                  class="group inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white hover:translate-x-1 transition-all duration-200"
+                >
+                  <i
+                    class="bi bi-chevron-right text-[10px] text-slate-600 group-hover:text-pt-blue transition-colors"
+                  ></i>
+                  <span>WUST</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://piit.us/"
+                  target="_blank"
+                  class="group inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white hover:translate-x-1 transition-all duration-200"
+                >
+                  <i
+                    class="bi bi-chevron-right text-[10px] text-slate-600 group-hover:text-pt-blue transition-colors"
+                  ></i>
+                  <span>Training (USA)</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-2">
+            <h4
+              class="text-xs font-bold uppercase tracking-widest text-slate-100 mb-5 flex items-center gap-2"
+            >
+              <i class="bi bi-building-fill text-pt-orange text-xs"></i>
+              <span>Company</span>
+            </h4>
+            <ul class="space-y-3 list-none p-0 m-0">
+              <li>
+                <a
+                  href="about.html"
+                  class="group inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white hover:translate-x-1 transition-all duration-200"
+                >
+                  <i
+                    class="bi bi-chevron-right text-[10px] text-slate-600 group-hover:text-pt-orange transition-colors"
+                  ></i>
+                  <span>About Us</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="blog.html"
+                  class="group inline-flex items-center gap-2 text-sm text-white translate-x-1 transition-all duration-200"
+                >
+                  <i
+                    class="bi bi-chevron-right text-[10px] text-pt-orange transition-colors"
+                  ></i>
+                  <span>Blog</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="portfolio.html"
+                  class="group inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white hover:translate-x-1 transition-all duration-200"
+                >
+                  <i
+                    class="bi bi-chevron-right text-[10px] text-slate-600 group-hover:text-pt-orange transition-colors"
+                  ></i>
+                  <span>Portfolio</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="group inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white hover:translate-x-1 transition-all duration-200"
+                >
+                  <i
+                    class="bi bi-chevron-right text-[10px] text-slate-600 group-hover:text-pt-orange transition-colors"
+                  ></i>
+                  <span>Contact Us</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="group inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white hover:translate-x-1 transition-all duration-200"
+                >
+                  <i
+                    class="bi bi-chevron-right text-[10px] text-slate-600 group-hover:text-pt-orange transition-colors"
+                  ></i>
+                  <span>Privacy Policy</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-4">
+            <h4
+              class="text-xs font-bold uppercase tracking-widest text-slate-100 mb-5 flex items-center gap-2"
+            >
+              <i class="bi bi-geo-alt-fill text-pt-blue text-xs"></i>
+              <span>Address &amp; Contact information</span>
+            </h4>
+            <div class="space-y-3">
+              <div
+                class="flex items-start gap-3 p-3 rounded-xl bg-slate-900/60 border border-slate-800/80 hover:border-slate-700 transition-colors"
+              >
+                <span
+                  class="w-8 h-8 rounded-lg bg-pt-blue/15 border border-pt-blue/30 text-pt-blue flex items-center justify-center shrink-0 mt-0.5"
+                >
+                  <i class="bi bi-geo-alt text-sm"></i>
+                </span>
+                <p class="text-xs text-slate-300 leading-relaxed m-0">
+                  151/7, Good Luck Center (7th &amp; 8th) Floor, Green Road,
+                  Dhaka - 1205, Bangladesh
+                </p>
+              </div>
+              <div
+                class="flex items-center gap-3 p-3 rounded-xl bg-slate-900/60 border border-slate-800/80 hover:border-slate-700 transition-colors"
+              >
+                <span
+                  class="w-8 h-8 rounded-lg bg-pt-orange/15 border border-pt-orange/30 text-pt-orange flex items-center justify-center shrink-0"
+                >
+                  <i class="bi bi-telephone text-sm"></i>
+                </span>
+                <div class="text-xs text-slate-300">
+                  <span class="text-slate-400">Phone Number: </span>
+                  <a
+                    href="tel:01611446699"
+                    class="text-slate-200 font-semibold hover:text-pt-orange transition-colors"
+                    >01611-446699</a
+                  >
+                </div>
+              </div>
+              <div
+                class="flex items-center gap-3 p-3 rounded-xl bg-slate-900/60 border border-slate-800/80 hover:border-slate-700 transition-colors"
+              >
+                <span
+                  class="w-8 h-8 rounded-lg bg-sky-500/15 border border-sky-500/30 text-sky-400 flex items-center justify-center shrink-0"
+                >
+                  <i class="bi bi-envelope text-sm"></i>
+                </span>
+                <div class="text-xs text-slate-300">
+                  <span class="text-slate-400">Email: </span>
+                  <a
+                    href="mailto:info@peoplentech.net"
+                    class="text-slate-200 font-semibold hover:text-pt-blue transition-colors"
+                    >info@peoplentech.net</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-slate-800/80 pt-6 text-center text-xs font-medium text-slate-400 tracking-wider"
+        >
+          <p class="m-0 uppercase">
+            &copy; 2026
+            <span class="text-pt-blue">PEOPLENTECH Software.</span> ALL RIGHTS
+            RESERVED.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Main Site Script -->
+    <script src="script.js"></script>
+
+    <!-- Dynamic Blog Details Renderer -->
+    <script>
+      (function () {
+        const posts = {
+          "dual-continent-engineering": {
+            category: "Engineering Leadership",
+            date: "December 2026 • 6 min read",
+            title:
+              "How Dual-Continent Engineering Accelerates Enterprise Software Delivery",
+            author: "Engr. Abubokor Hanip",
+            role: "Founder & CEO",
+            avatar: "assets/Image/Team/hanip.jpg",
+            image: "assets/Image/Abubokor-Hanip-work.jpg",
+            sections: [
+              {
+                heading: "Bridging Strategy and Execution",
+                paragraphs: [
+                  "Modern enterprises rarely struggle from a lack of ideas — they struggle with predictable execution. Over two decades of operating across the United States and Bangladesh, PeopleNTech Software refined a dual-continent delivery model that pairs US-based architectural governance and client alignment with dedicated senior engineering squads in Dhaka.",
+                  "By organizing squads around clear domain ownership, automated CI/CD quality gates, and overlapping sprint rituals, organizations cut time-to-market by up to 40% without sacrificing ISO 9001 quality or security compliance.",
+                ],
+              },
+              {
+                heading: "Why Governance + Velocity Matters",
+                paragraphs: [
+                  "When business stakeholders and engineering teams operate in silos, requirements drift and rework multiplies. Our model keeps principal architects embedded with US leadership during discovery while empowering full-stack squads to ship tested increments every two weeks.",
+                ],
+              },
+            ],
+            takeaways: [
+              "Establish Architecture Decision Records (ADRs) before Sprint 1.",
+              "Automate regression and security checks inside every pull request.",
+              "Run overlapping US-Dhaka standups and weekly live stakeholder demos.",
+            ],
+            tags: ["Enterprise Delivery", "Global Teams", "Agile Governance"],
+          },
+          "multi-tenant-saas": {
+            category: "Engineering",
+            date: "November 2026 • 5 min read",
+            title:
+              "Architecting Multi-Tenant SaaS Platforms for High Concurrency",
+            author: "Md. Hafizur Rahman",
+            role: "Principal Software Architect",
+            avatar: "assets/Image/Team/hafizur.jpeg",
+            image: "assets/Image/Services/custom-software.jpg",
+            sections: [
+              {
+                heading: "Choosing the Right Tenant Isolation Model",
+                paragraphs: [
+                  "Scaling a SaaS platform from its first ten enterprise tenants to several thousand requires deliberate database partitioning, stateless API layers, and predictable caching boundaries.",
+                  "Shared-schema row-level security (RLS) in PostgreSQL maximizes resource density, while schema-per-tenant or dedicated instances satisfy strict regulatory clients.",
+                ],
+              },
+              {
+                heading: "Eliminating Noisy-Neighbor Latency",
+                paragraphs: [
+                  "By combining Redis key-prefixing, per-tenant rate limiting, and connection pooling via PgBouncer, high-volume tenants never degrade response times for smaller workspaces.",
+                ],
+              },
+            ],
+            takeaways: [
+              "Enforce tenant_id isolation at the database policy layer, not just in app code.",
+              "Use backward-compatible expand-and-contract migrations for zero downtime.",
+              "Isolate background job queues per tier so bulk exports never block live APIs.",
+            ],
+            tags: ["SaaS Architecture", "PostgreSQL", "Redis", "Scalability"],
+          },
+          "zero-trust-security": {
+            category: "Cybersecurity",
+            date: "November 2026 • 7 min read",
+            title:
+              "Zero-Trust Security Audits: Preparing Apps for ISO 9001 & SOC2",
+            author: "Sajjad Hossain",
+            role: "Lead Security & Backend Engineer",
+            avatar: "assets/Image/Team/sajjad.jpeg",
+            image: "assets/Image/Services/cybersecurity.jpg",
+            sections: [
+              {
+                heading: "Shift-Left Security in Every Sprint",
+                paragraphs: [
+                  "Security cannot be bolted on right before launch. Enterprise buyers increasingly demand verifiable VAPT reports, least-privilege IAM policies, and immutable audit trails before signing contracts.",
+                  "Embedding OWASP ASVS checks directly into CI/CD pipelines catches misconfigurations and vulnerable dependencies long before code reaches staging.",
+                ],
+              },
+              {
+                heading: "Hardening Cloud & Identity Boundaries",
+                paragraphs: [
+                  "Short-lived OAuth tokens, automated secret rotation, and network micro-segmentation ensure that even if a single service is probed, lateral movement is blocked.",
+                ],
+              },
+            ],
+            takeaways: [
+              "Run automated SAST, DAST, and dependency scans on every merge.",
+              "Enforce MFA and least-privilege IAM roles across staging and production.",
+              "Maintain tamper-evident audit logs for all administrative actions.",
+            ],
+            tags: ["Zero Trust", "VAPT", "ISO 9001", "Cloud Security"],
+          },
+          "university-cloud-erp": {
+            category: "EdTech & Product",
+            date: "October 2026 • 4 min read",
+            title:
+              "Modernizing University Campuses with Cloud ERP & Automated Grading",
+            author: "Farhana Hanip",
+            role: "Co-Founder & Managing Director",
+            avatar: "assets/Image/Team/farhana.jpg",
+            image: "assets/Image/Services/education-erp.jpg",
+            sections: [
+              {
+                heading: "Unifying Admissions, Academics, and Finance",
+                paragraphs: [
+                  "Universities across the US and South Asia are replacing fragmented spreadsheets with unified cloud campus portals. From online admissions and course scheduling to automated GPA calculation and parent alerts, integrated EdTech platforms save thousands of administrative hours every semester.",
+                ],
+              },
+              {
+                heading: "Rolling Out Without Disrupting Live Terms",
+                paragraphs: [
+                  "Drawing from our deployments at WUST and JKKNIU, phased module rollouts paired with role-based faculty training ensure smooth adoption across registrars, departments, and students.",
+                ],
+              },
+            ],
+            takeaways: [
+              "Connect admissions, attendance, grading, and fee ledgers in one database.",
+              "Provide mobile-friendly self-service portals for students and faculty.",
+              "Deploy new modules between semesters with parallel data validation.",
+            ],
+            tags: ["EdTech", "Campus ERP", "Higher Education"],
+          },
+          "offline-resilient-pos": {
+            category: "Engineering",
+            date: "October 2026 • 5 min read",
+            title:
+              "Sub-Second Checkout: Engineering Offline-Resilient Retail POS",
+            author: "Bikrom Roy",
+            role: "Senior Frontend & Product Engineer",
+            avatar: "assets/Image/Team/bikrom.jpeg",
+            image: "assets/Image/Products/pos-software.jpg",
+            sections: [
+              {
+                heading: "Why Local-First Matters at the Counter",
+                paragraphs: [
+                  "In high-volume retail stores, even a two-second checkout delay creates long queues. Worse, a brief internet drop can halt billing completely if the POS relies solely on cloud round-trips.",
+                ],
+              },
+              {
+                heading: "Syncing Inventory Safely When Back Online",
+                paragraphs: [
+                  "Our local-first IndexedDB/SQLite caching strategy keeps barcode scans under 400ms and uses idempotent transaction queues to reconcile invoices with central ERP inventory the moment connectivity returns.",
+                ],
+              },
+            ],
+            takeaways: [
+              "Keep catalog lookups and tax calculations 100% local on the terminal.",
+              "Assign deterministic UUIDs to offline receipts to prevent duplicate syncs.",
+              "Surface clear sync status indicators for store managers.",
+            ],
+            tags: ["Retail POS", "Local-First", "Performance"],
+          },
+          "cloud-modernization-checklist": {
+            category: "Cloud & DevOps",
+            date: "September 2026 • 6 min read",
+            title:
+              "Cloud Modernization Checklist: Cutting Infrastructure Spend by 30%",
+            author: "Mashrul Hossain Khan Leon",
+            role: "Director of Operations & Delivery",
+            avatar: "assets/Image/Team/Leon.jpg",
+            image: "assets/Image/Services/web-development.jpg",
+            sections: [
+              {
+                heading: "Spotting Hidden Cloud Waste",
+                paragraphs: [
+                  "Over-provisioned virtual machines and unmonitored database IOPS quietly inflate cloud bills every month. Before migrating or scaling workloads on AWS or Azure, engineering leaders should baseline actual CPU and memory utilization.",
+                ],
+              },
+              {
+                heading: "Our 30% FinOps Optimization Playbook",
+                paragraphs: [
+                  "Right-sizing compute pools, adopting container autoscaling, moving static assets behind edge CDNs, and archiving cold logs routinely trim monthly spend by 25–35% while improving response times.",
+                ],
+              },
+            ],
+            takeaways: [
+              "Audit idle staging environments and schedule off-hours shutdowns.",
+              "Offload media and static bundles to edge CDNs.",
+              "Use autoscaling policies tied to real request latency metrics.",
+            ],
+            tags: ["FinOps", "AWS", "Azure", "DevOps"],
+          },
+          "human-centered-dashboards": {
+            category: "Product Design",
+            date: "September 2026 • 4 min read",
+            title:
+              "Designing Human-Centered B2B Dashboards That Teams Actually Love",
+            author: "Bikrom Roy",
+            role: "Senior Frontend & Product Engineer",
+            avatar: "assets/Image/Team/bikrom.jpeg",
+            image: "assets/Image/Services/services-2.jpg",
+            sections: [
+              {
+                heading: "Eliminating Cognitive Overload in Enterprise UI",
+                paragraphs: [
+                  "Enterprise software often fails not because of missing features, but because of cognitive overload. When operators face cluttered tables and inconsistent navigation, adoption drops and shadow spreadsheets return.",
+                ],
+              },
+              {
+                heading: "Modular Design Tokens & Clear Hierarchy",
+                paragraphs: [
+                  "By pairing modular design tokens, keyboard-first workflows, and progressive disclosure, complex ERP and CRM tools become intuitive products that teams enjoy using every day.",
+                ],
+              },
+            ],
+            takeaways: [
+              "Prioritize the 3 primary actions on every screen; tuck edge cases into drawers.",
+              "Use consistent status colors and scannable typography across tables.",
+              "Test prototypes with real daily operators before locking UI specs.",
+            ],
+            tags: ["UI/UX Design", "Design Systems", "B2B SaaS"],
+          },
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const slug = params.get("post") || "dual-continent-engineering";
+        const post = posts[slug] || posts["dual-continent-engineering"];
+
+        document.title = post.title + " - PeopleNTech Software Blog";
+        document.getElementById("articleBreadcrumb").textContent = post.category;
+        document.getElementById("articleCategory").textContent = post.category;
+        document.getElementById("articleDate").textContent = post.date;
+        document.getElementById("articleTitle").textContent = post.title;
+        document.getElementById("articleAvatar").src = post.avatar;
+        document.getElementById("articleAvatar").alt = post.author;
+        document.getElementById("articleAuthor").textContent = post.author;
+        document.getElementById("articleRole").textContent = post.role;
+        document.getElementById("articleCover").src = post.image;
+        document.getElementById("articleCover").alt = post.title;
+
+        const bodyEl = document.getElementById("articleBody");
+        bodyEl.innerHTML = "";
+        post.sections.forEach((sec) => {
+          const h2 = document.createElement("h2");
+          h2.className = "text-xl sm:text-2xl font-extrabold text-pt-navy pt-2";
+          h2.textContent = sec.heading;
+          bodyEl.appendChild(h2);
+
+          sec.paragraphs.forEach((txt) => {
+            const p = document.createElement("p");
+            p.textContent = txt;
+            bodyEl.appendChild(p);
+          });
+        });
+
+        const takeEl = document.getElementById("articleTakeaways");
+        takeEl.innerHTML = "";
+        post.takeaways.forEach((item) => {
+          const li = document.createElement("li");
+          li.className = "flex items-start gap-2.5";
+          li.innerHTML =
+            '<i class="bi bi-check-circle-fill text-[#04a9ff] mt-0.5 shrink-0"></i><span></span>';
+          li.querySelector("span").textContent = item;
+          takeEl.appendChild(li);
+        });
+
+        const tagsEl = document.getElementById("articleTags");
+        tagsEl.innerHTML = "";
+        post.tags.forEach((t) => {
+          const span = document.createElement("span");
+          span.className =
+            "px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold";
+          span.textContent = "#" + t;
+          tagsEl.appendChild(span);
+        });
+
+        // Populate 3 related articles
+        const relatedGrid = document.getElementById("relatedGrid");
+        relatedGrid.innerHTML = "";
+        Object.entries(posts)
+          .filter(([key]) => key !== slug)
+          .slice(0, 3)
+          .forEach(([key, item]) => {
+            const card = document.createElement("a");
+            card.href = "blog-details.html?post=" + encodeURIComponent(key);
+            card.className =
+              "group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs hover:shadow-lg hover:border-[#04a9ff]/50 hover:-translate-y-1 transition-all duration-300 flex flex-col";
+            card.innerHTML = `
+              <div class="relative h-40 overflow-hidden bg-slate-900">
+                <img src="${item.image}" alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute bottom-2.5 left-2.5 px-2 py-0.5 rounded bg-[#0b1220]/85 text-[#38bdf8] text-[10px] font-bold uppercase tracking-wider">${item.category}</span>
+              </div>
+              <div class="p-5 flex flex-col flex-1">
+                <div class="text-[11px] font-semibold text-slate-400 mb-1.5">${item.date}</div>
+                <h3 class="text-base font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug line-clamp-2">${item.title}</h3>
+              </div>
+            `;
+            relatedGrid.appendChild(card);
+          });
+      })();
+    </script>
+  </body>
+</html>

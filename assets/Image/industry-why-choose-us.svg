@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="640" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eaf6ff"/>
+      <stop offset="55%" stop-color="#f7fbff"/>
+      <stop offset="100%" stop-color="#fff4ee"/>
+    </linearGradient>
+    <linearGradient id="coreGrad" x1="240" y1="150" x2="400" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b2852"/>
+      <stop offset="100%" stop-color="#021024"/>
+    </linearGradient>
+    <linearGradient id="cyanPulse" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#04a9ff"/>
+    </linearGradient>
+    <linearGradient id="orangeAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8a5c"/>
+      <stop offset="100%" stop-color="#ff6b35"/>
+    </linearGradient>
+    <filter id="nodeShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0b2545" flood-opacity="0.09"/>
+    </filter>
+    <filter id="coreGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#04a9ff" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Transparent Canvas (Blends seamlessly into section background) -->
+
+  <!-- Subtle Concentric Orbit Rings -->
+  <circle cx="320" cy="230" r="172" stroke="#04a9ff" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="320" cy="230" r="122" stroke="#0b2545" stroke-opacity="0.08" stroke-width="1.5"/>
+
+  <!-- Ambient Glow Orbs -->
+  <circle cx="110" cy="90" r="42" fill="#04a9ff" fill-opacity="0.08"/>
+  <circle cx="530" cy="375" r="50" fill="#ff6b35" fill-opacity="0.08"/>
+
+  <!-- Connection Paths From Central Core to 4 Industry Pillars -->
+  <path d="M258 190C215 162 190 142 158 128" stroke="#04a9ff" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round"/>
+  <path d="M382 190C425 162 450 142 482 128" stroke="#ff6b35" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round"/>
+  <path d="M258 270C215 298 190 318 158 332" stroke="#04a9ff" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round"/>
+  <path d="M382 270C425 298 450 318 482 332" stroke="#04a9ff" stroke-width="2.2" stroke-dasharray="5 5" stroke-linecap="round"/>
+
+  <!-- Signal Dots Along Paths -->
+  <circle cx="208" cy="156" r="4.5" fill="#04a9ff"/>
+  <circle cx="432" cy="156" r="4.5" fill="#ff6b35"/>
+  <circle cx="208" cy="304" r="4.5" fill="#04a9ff"/>
+  <circle cx="432" cy="304" r="4.5" fill="#38bdf8"/>
+
+  <!-- Node 1 (Top-Left): Healthcare / Regulated Pulse Card -->
+  <g filter="url(#nodeShadow)">
+    <rect x="64" y="56" width="154" height="106" rx="18" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+    <rect x="80" y="72" width="34" height="34" rx="10" fill="#eff6ff"/>
+    <!-- Medical Cross / Pulse -->
+    <path d="M97 81V97M89 89H105" stroke="#04a9ff" stroke-width="3" stroke-linecap="round"/>
+    <!-- Skeleton Bars -->
+    <rect x="124" y="77" width="76" height="8" rx="4" fill="#0b2545" fill-opacity="0.85"/>
+    <rect x="124" y="91" width="52" height="6" rx="3" fill="#93c5fd"/>
+    <!-- ECG Waveform -->
+    <path d="M80 132H106L114 118L124 144L134 124L142 132H200" stroke="url(#cyanPulse)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Node 2 (Top-Right): FinTech / Enterprise Growth Card -->
+  <g filter="url(#nodeShadow)">
+    <rect x="422" y="56" width="154" height="106" rx="18" fill="#ffffff" stroke="#fed7aa" stroke-width="1.5"/>
+    <rect x="438" y="72" width="34" height="34" rx="10" fill="#fff4ef"/>
+    <!-- Rising Trend Bars -->
+    <rect x="446" y="92" width="5" height="8" rx="2" fill="#ff6b35"/>
+    <rect x="453" y="87" width="5" height="13" rx="2" fill="#ff6b35"/>
+    <rect x="460" y="81" width="5" height="19" rx="2" fill="#04a9ff"/>
+    <!-- Skeleton Bars -->
+    <rect x="482" y="77" width="76" height="8" rx="4" fill="#0b2545" fill-opacity="0.85"/>
+    <rect x="482" y="91" width="48" height="6" rx="3" fill="#fdba74"/>
+    <!-- Smooth Bar Chart -->
+    <rect x="440" y="130" width="16" height="18" rx="4" fill="#e0f2fe"/>
+    <rect x="464" y="122" width="16" height="26" rx="4" fill="#7dd3fc"/>
+    <rect x="488" y="114" width="16" height="34" rx="4" fill="#04a9ff"/>
+    <rect x="512" y="120" width="16" height="28" rx="4" fill="#fed7aa"/>
+    <rect x="536" y="108" width="16" height="40" rx="4" fill="url(#orangeAccent)"/>
+  </g>
+
+  <!-- Node 3 (Bottom-Left): User-Centered UI/UX & Mobile Card -->
+  <g filter="url(#nodeShadow)">
+    <rect x="64" y="296" width="154" height="108" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <!-- Browser/Mobile Mini Frame -->
+    <rect x="80" y="312" width="54" height="76" rx="10" fill="#f8fbff" stroke="#bae6fd" stroke-width="1.4"/>
+    <rect x="88" y="322" width="38" height="24" rx="5" fill="url(#cyanPulse)"/>
+    <rect x="88" y="352" width="38" height="5" rx="2.5" fill="#0b2545" fill-opacity="0.75"/>
+    <rect x="88" y="362" width="26" height="5" rx="2.5" fill="#93c5fd"/>
+    <rect x="88" y="372" width="32" height="5" rx="2.5" fill="#cbd5e1"/>
+    <!-- Right UI Controls -->
+    <circle cx="156" cy="326" r="10" fill="#eff6ff"/>
+    <path d="M152 326L155 329L161 323" stroke="#04a9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="172" y="320" width="30" height="5" rx="2.5" fill="#0b2545" fill-opacity="0.8"/>
+    <rect x="172" y="329" width="20" height="4" rx="2" fill="#94a3b8"/>
+
+    <rect x="146" y="348" width="56" height="16" rx="8" fill="#eff6ff"/>
+    <rect x="146" y="370" width="56" height="16" rx="8" fill="url(#orangeAccent)"/>
+  </g>
+
+  <!-- Node 4 (Bottom-Right): 24/7 Cloud Uptime & SLA Card -->
+  <g filter="url(#nodeShadow)">
+    <rect x="422" y="296" width="154" height="108" rx="18" fill="#071e3d"/>
+    <!-- Ring Gauge -->
+    <g transform="translate(466, 350)">
+      <circle r="24" fill="none" stroke="#16355e" stroke-width="7"/>
+      <circle r="24" fill="none" stroke="url(#cyanPulse)" stroke-width="7" stroke-dasharray="128 151" stroke-linecap="round"/>
+      <circle r="8" fill="#04a9ff" fill-opacity="0.25"/>
+      <circle r="4" fill="#38bdf8"/>
+    </g>
+    <!-- Status Bars -->
+    <rect x="504" y="326" width="52" height="7" rx="3.5" fill="#ffffff"/>
+    <rect x="504" y="340" width="38" height="5" rx="2.5" fill="#94a3b8"/>
+    <rect x="504" y="356" width="46" height="10" rx="5" fill="#04a9ff" fill-opacity="0.25" stroke="#04a9ff" stroke-width="1"/>
+    <rect x="504" y="372" width="36" height="10" rx="5" fill="#ff6b35" fill-opacity="0.25" stroke="#ff6b35" stroke-width="1"/>
+  </g>
+
+  <!-- Central Brand Hub: Trusted Engineering Shield Core -->
+  <g filter="url(#coreGlow)">
+    <!-- Outer Soft Halo -->
+    <circle cx="320" cy="230" r="76" fill="#ffffff" fill-opacity="0.85" stroke="#bae6fd" stroke-width="2"/>
+    <!-- Deep Navy Core -->
+    <circle cx="320" cy="230" r="62" fill="url(#coreGrad)"/>
+    <!-- Inner Cyan Ring -->
+    <circle cx="320" cy="230" r="52" stroke="#04a9ff" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <!-- Glowing Brand Shield -->
+    <path d="M320 194L348 206V228C348 247 336 261 320 267C304 261 292 247 292 228V206L320 194Z" fill="url(#cyanPulse)"/>
+    <!-- Verified Checkmark Inside Shield -->
+    <path d="M308 230L316 238L333 220" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Subtle Floating Geometric Accents -->
+  <circle cx="320" cy="58" r="5" fill="#04a9ff" fill-opacity="0.4"/>
+  <circle cx="320" cy="402" r="5" fill="#ff6b35" fill-opacity="0.4"/>
+  <circle cx="52" cy="230" r="4.5" fill="#04a9ff" fill-opacity="0.35"/>
+  <circle cx="588" cy="230" r="4.5" fill="#ff6b35" fill-opacity="0.35"/>
+</svg>

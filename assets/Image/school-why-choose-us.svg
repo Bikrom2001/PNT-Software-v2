@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <defs>
+    <linearGradient id="schBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0084FF"/>
+    </linearGradient>
+    <linearGradient id="schOrange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8a5c"/>
+      <stop offset="100%" stop-color="#ff6b35"/>
+    </linearGradient>
+    <linearGradient id="schNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d2b57"/>
+      <stop offset="100%" stop-color="#031227"/>
+    </linearGradient>
+    <filter id="schShadow" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0b2545" flood-opacity="0.10"/>
+    </filter>
+    <filter id="schFloat" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0084FF" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- Subtle Ambient Glows (Transparent Canvas) -->
+  <circle cx="330" cy="230" r="180" fill="#0084FF" fill-opacity="0.05"/>
+  <circle cx="490" cy="110" r="70" fill="#ff6b35" fill-opacity="0.06"/>
+  <circle cx="145" cy="340" r="65" fill="#38bdf8" fill-opacity="0.07"/>
+
+  <!-- Main Layered Campus ERP Dashboard Window -->
+  <g filter="url(#schShadow)">
+    <rect x="116" y="64" width="414" height="306" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <!-- Dark Navy Top Bar -->
+    <path d="M116 86C116 73.8497 125.85 64 138 64H508C520.15 64 530 73.8497 530 86V102H116V86Z" fill="#071e3d"/>
+    <circle cx="144" cy="83" r="5" fill="#fb7185"/>
+    <circle cx="162" cy="83" r="5" fill="#fbbf24"/>
+    <circle cx="180" cy="83" r="5" fill="#34d399"/>
+    <rect x="255" y="75" width="140" height="16" rx="8" fill="#16355e"/>
+
+    <!-- Left Sidebar Strip Inside Dashboard -->
+    <rect x="132" y="118" width="84" height="234" rx="14" fill="#f8fbff" stroke="#e2e8f0" stroke-width="1.2"/>
+    <!-- Graduation Cap Brand Icon -->
+    <rect x="148" y="132" width="52" height="36" rx="10" fill="url(#schBlue)"/>
+    <path d="M174 142L190 149L174 156L158 149L174 142Z" fill="#ffffff"/>
+    <path d="M164 152.5V158C164 160.2 168.5 162 174 162C179.5 162 184 160.2 184 158V152.5" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Sidebar Menu Skeletons -->
+    <rect x="148" y="186" width="52" height="8" rx="4" fill="#0084FF" fill-opacity="0.25"/>
+    <rect x="148" y="206" width="44" height="7" rx="3.5" fill="#cbd5e1"/>
+    <rect x="148" y="224" width="50" height="7" rx="3.5" fill="#cbd5e1"/>
+    <rect x="148" y="242" width="38" height="7" rx="3.5" fill="#cbd5e1"/>
+    <rect x="148" y="260" width="46" height="7" rx="3.5" fill="#cbd5e1"/>
+
+    <!-- Main Dashboard Top Stat Skeletons -->
+    <rect x="234" y="118" width="132" height="68" rx="14" fill="#f8fbff" stroke="#bae6fd" stroke-width="1.2"/>
+    <circle cx="262" cy="152" r="16" fill="none" stroke="#e0f2fe" stroke-width="5"/>
+    <circle cx="262" cy="152" r="16" fill="none" stroke="#0084FF" stroke-width="5" stroke-dasharray="76 101" stroke-linecap="round"/>
+    <rect x="290" y="140" width="58" height="8" rx="4" fill="#0b2545" fill-opacity="0.85"/>
+    <rect x="290" y="155" width="40" height="6" rx="3" fill="#93c5fd"/>
+
+    <rect x="380" y="118" width="132" height="68" rx="14" fill="#fff8f4" stroke="#fed7aa" stroke-width="1.2"/>
+    <circle cx="408" cy="152" r="16" fill="none" stroke="#ffedd5" stroke-width="5"/>
+    <circle cx="408" cy="152" r="16" fill="none" stroke="#ff6b35" stroke-width="5" stroke-dasharray="68 101" stroke-linecap="round"/>
+    <rect x="436" y="140" width="58" height="8" rx="4" fill="#0b2545" fill-opacity="0.85"/>
+    <rect x="436" y="155" width="44" height="6" rx="3" fill="#fdba74"/>
+
+    <!-- Main Bar Chart Panel -->
+    <rect x="234" y="200" width="278" height="152" rx="16" fill="#f8fbff" stroke="#e2e8f0" stroke-width="1.2"/>
+    <rect x="252" y="218" width="96" height="8" rx="4" fill="#0b2545" fill-opacity="0.8"/>
+    <rect x="444" y="216" width="48" height="12" rx="6" fill="#0084FF" fill-opacity="0.15"/>
+    <!-- Vertical Analytics Bars -->
+    <rect x="256" y="294" width="22" height="40" rx="6" fill="#bae6fd"/>
+    <rect x="290" y="274" width="22" height="60" rx="6" fill="#7dd3fc"/>
+    <rect x="324" y="256" width="22" height="78" rx="6" fill="url(#schBlue)"/>
+    <rect x="358" y="280" width="22" height="54" rx="6" fill="#bae6fd"/>
+    <rect x="392" y="244" width="22" height="90" rx="6" fill="#071e3d"/>
+    <rect x="426" y="266" width="22" height="68" rx="6" fill="#fed7aa"/>
+    <rect x="460" y="248" width="22" height="86" rx="6" fill="url(#schOrange)"/>
+  </g>
+
+  <!-- Floating Card 1 (Bottom-Left): Biometric / Student ID Verification -->
+  <g filter="url(#schFloat)">
+    <rect x="46" y="236" width="168" height="156" rx="20" fill="url(#schNavy)"/>
+    <!-- Verified Check Badge -->
+    <circle cx="80" cy="270" r="14" fill="#0084FF" fill-opacity="0.22"/>
+    <path d="M74 270L78 274L87 265" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Student Avatar Silhouette -->
+    <rect x="104" y="261" width="84" height="8" rx="4" fill="#ffffff"/>
+    <rect x="104" y="275" width="56" height="6" rx="3" fill="#94a3b8"/>
+    <!-- Biometric Pulse Bars -->
+    <rect x="66" y="302" width="128" height="36" rx="10" fill="#0f294d" stroke="#1e3a5f" stroke-width="1"/>
+    <rect x="78" y="314" width="14" height="12" rx="3" fill="#38bdf8"/>
+    <rect x="100" y="315" width="78" height="5" rx="2.5" fill="#e2e8f0"/>
+    <rect x="100" y="324" width="52" height="4" rx="2" fill="#64748b"/>
+    <!-- Bottom Green Pill -->
+    <rect x="66" y="350" width="76" height="22" rx="11" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1"/>
+    <circle cx="80" cy="361" r="4" fill="#34d399"/>
+    <rect x="90" y="358" width="40" height="6" rx="3" fill="#a7f3d0"/>
+  </g>
+
+  <!-- Floating Card 2 (Top-Right): GPA & Academic Result Card -->
+  <g filter="url(#schShadow)">
+    <rect x="436" y="34" width="156" height="124" rx="20" fill="#ffffff" stroke="#fed7aa" stroke-width="1.6"/>
+    <!-- Star / Award Icon -->
+    <rect x="454" y="52" width="36" height="36" rx="11" fill="url(#schOrange)"/>
+    <path d="M472 60L475 66.5L482 67.5L477 72.3L478.2 79L472 75.8L465.8 79L467 72.3L462 67.5L469 66.5L472 60Z" fill="#ffffff"/>
+    <rect x="502" y="58" width="70" height="8" rx="4" fill="#0b2545" fill-opacity="0.85"/>
+    <rect x="502" y="72" width="46" height="6" rx="3" fill="#fdba74"/>
+    <!-- Progress Track Rows -->
+    <rect x="454" y="104" width="120" height="10" rx="5" fill="#f1f5f9"/>
+    <rect x="454" y="104" width="96" height="10" rx="5" fill="url(#schOrange)"/>
+    <rect x="454" y="124" width="120" height="10" rx="5" fill="#f1f5f9"/>
+    <rect x="454" y="124" width="82" height="10" rx="5" fill="url(#schBlue)"/>
+  </g>
+
+  <!-- Floating Card 3 (Bottom-Right): Parent Mobile Notification -->
+  <g filter="url(#schFloat)">
+    <rect x="424" y="316" width="172" height="96" rx="18" fill="#ffffff" stroke="#bae6fd" stroke-width="1.6"/>
+    <rect x="442" y="336" width="38" height="38" rx="12" fill="#eff6ff"/>
+    <!-- Bell Icon -->
+    <path d="M461 345C456.6 345 453 348.6 453 353V359L450.5 362V363.5H471.5V362L469 359V353C469 348.6 465.4 345 461 345Z" fill="#0084FF"/>
+    <circle cx="461" cy="366" r="2.2" fill="#0084FF"/>
+    <circle cx="471" cy="347" r="4" fill="#ff6b35"/>
+    <!-- Message Lines -->
+    <rect x="492" y="340" width="84" height="8" rx="4" fill="#0b2545" fill-opacity="0.85"/>
+    <rect x="492" y="354" width="66" height="6" rx="3" fill="#93c5fd"/>
+    <rect x="442" y="384" width="134" height="10" rx="5" fill="#e0f2fe"/>
+    <rect x="442" y="384" width="90" height="10" rx="5" fill="url(#schBlue)"/>
+  </g>
+
+  <!-- Subtle Floating Accents -->
+  <circle cx="88" cy="148" r="6" fill="#0084FF" fill-opacity="0.35"/>
+  <circle cx="576" cy="236" r="5.5" fill="#ff6b35" fill-opacity="0.35"/>
+  <circle cx="290" cy="408" r="5" fill="#38bdf8" fill-opacity="0.45"/>
+</svg>

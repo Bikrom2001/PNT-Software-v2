@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" fill="none">
+  <defs>
+    <linearGradient id="faqBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0084FF"/>
+    </linearGradient>
+    <linearGradient id="faqNavy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b2852"/>
+      <stop offset="100%" stop-color="#04142b"/>
+    </linearGradient>
+    <linearGradient id="faqOrange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8a5c"/>
+      <stop offset="100%" stop-color="#ff6b35"/>
+    </linearGradient>
+    <filter id="faqShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0b2545" flood-opacity="0.10"/>
+    </filter>
+    <filter id="blueGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0084FF" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Soft Ambient Rings (Transparent Canvas) -->
+  <circle cx="280" cy="220" r="175" fill="#0084FF" fill-opacity="0.04"/>
+  <circle cx="280" cy="220" r="142" stroke="#0084FF" stroke-opacity="0.14" stroke-width="1.5" stroke-dasharray="6 8"/>
+  <circle cx="110" cy="110" r="34" fill="#38bdf8" fill-opacity="0.08"/>
+  <circle cx="455" cy="340" r="40" fill="#ff6b35" fill-opacity="0.08"/>
+
+  <!-- Subtle Dashed Connection Arcs -->
+  <path d="M126 172C108 212 114 260 144 292" stroke="#0084FF" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"/>
+  <path d="M430 146C456 184 456 236 426 276" stroke="#ff6b35" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"/>
+
+  <!-- Background Answer/Knowledge Card (Bottom-Right) -->
+  <g filter="url(#faqShadow)">
+    <rect x="218" y="182" width="248" height="176" rx="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <!-- Top Header Strip -->
+    <rect x="242" y="206" width="38" height="38" rx="12" fill="#eff6ff"/>
+    <path d="M254 225L259 230L269 219" stroke="#0084FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Skeleton Lines -->
+    <rect x="292" y="212" width="144" height="10" rx="5" fill="#0b2545" fill-opacity="0.85"/>
+    <rect x="292" y="229" width="96" height="7" rx="3.5" fill="#93c5fd"/>
+    <!-- Answer Body Skeletons -->
+    <rect x="242" y="264" width="198" height="8" rx="4" fill="#e2e8f0"/>
+    <rect x="242" y="282" width="176" height="8" rx="4" fill="#e2e8f0"/>
+    <rect x="242" y="300" width="132" height="8" rx="4" fill="#f1f5f9"/>
+    <!-- Bottom Action Pills -->
+    <rect x="242" y="324" width="76" height="16" rx="8" fill="#0084FF" fill-opacity="0.12"/>
+    <rect x="326" y="324" width="54" height="16" rx="8" fill="#fff4ef"/>
+  </g>
+
+  <!-- Main Question Speech Bubble (Top-Left / Center-Left) -->
+  <g filter="url(#blueGlow)">
+    <path d="M98 118C98 99.2223 113.222 84 132 84H284C302.778 84 318 99.2223 318 118V218C318 236.778 302.778 252 284 252H172L126 286V252H132C113.222 252 98 236.778 98 218V118Z" fill="url(#faqBlue)"/>
+    <!-- Inner Subtle Gloss -->
+    <rect x="114" y="98" width="188" height="138" rx="22" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+    <!-- Crisp Vector Question Mark (?) -->
+    <path d="M188 140C188 125.641 199.641 114 214 114C228.359 114 240 125.641 240 140C240 151.5 232.5 158.8 222.5 164.2C216.5 167.4 213 171.5 213 178V184" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="213" cy="208" r="8.5" fill="#ffffff"/>
+  </g>
+
+  <!-- Secondary Dark Navy Mini Q&A Bubble (Top-Right) -->
+  <g filter="url(#faqShadow)">
+    <rect x="356" y="72" width="108" height="78" rx="18" fill="url(#faqNavy)"/>
+    <path d="M380 150L372 164L394 150Z" fill="#071e3d"/>
+    <!-- Mini Question Dots / Lines -->
+    <circle cx="384" cy="100" r="10" fill="#0084FF" fill-opacity="0.25"/>
+    <path d="M381 97.5C381 95.5 382.5 94 384.5 94C386.5 94 388 95.5 388 97.5C388 99 386.8 100 385.4 100.8C384.6 101.2 384.3 101.8 384.3 102.6" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="384.3" cy="105.5" r="1.2" fill="#38bdf8"/>
+    <rect x="402" y="95" width="44" height="6" rx="3" fill="#ffffff"/>
+    <rect x="402" y="106" width="30" height="5" rx="2.5" fill="#94a3b8"/>
+    <rect x="374" y="124" width="72" height="7" rx="3.5" fill="#1e3a5f"/>
+  </g>
+
+  <!-- Accent Orange Floating Question Badge (Bottom-Left) -->
+  <g filter="url(#faqShadow)">
+    <circle cx="152" cy="336" r="32" fill="url(#faqOrange)"/>
+    <path d="M144 328C144 323.582 147.582 320 152 320C156.418 320 160 323.582 160 328C160 331.4 157.8 333.7 154.8 335.3C153.1 336.2 152 337.4 152 339.5V341" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="152" cy="349.5" r="2.8" fill="#ffffff"/>
+  </g>
+
+  <!-- Subtle Floating Micro-Dots -->
+  <circle cx="78" cy="240" r="5" fill="#0084FF" fill-opacity="0.35"/>
+  <circle cx="486" cy="212" r="5.5" fill="#ff6b35" fill-opacity="0.35"/>
+  <circle cx="332" cy="382" r="4.5" fill="#38bdf8" fill-opacity="0.45"/>
+</svg>

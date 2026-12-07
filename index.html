@@ -59,14 +59,13 @@
        HEADER (Top Information Bar + Main Navigation)
        ===================================================== -->
     <header class="pt-header" id="ptHeader">
-      <!-- Top Information Bar (Modern Crisp Light Theme) -->
+      <!-- Top Information Bar -->
       <div
         class="hidden sm:block h-[42px] bg-gradient-to-r from-[#f4f8fb] via-[#ebf4fa] to-[#f4f8fb] text-xs border-b border-[#e2edf6]"
       >
         <div
           class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-between"
         >
-          <!-- Left: Contact Quick Links with Micro-Icons -->
           <div class="flex items-center gap-5">
             <a
               href="mailto:info@peoplentech.net"
@@ -94,7 +93,6 @@
             </a>
           </div>
 
-          <!-- Right: Sleek Modern Social Icons with Light Cards & Brand Glow -->
           <div class="flex items-center gap-2">
             <a
               href="#"
@@ -142,9 +140,8 @@
         <div
           class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-navbar-inner flex items-center justify-between relative"
         >
-          <!-- Brand Logo -->
           <a
-            href="#"
+            href="index.html"
             class="flex items-center shrink-0 mr-4 lg:mr-8"
             aria-label="People N Tech home"
           >
@@ -155,7 +152,6 @@
             />
           </a>
 
-          <!-- Tablet / Mobile Controls (< 992px) -->
           <div class="flex items-center gap-3 lg:hidden">
             <a
               href="contact.html"
@@ -175,18 +171,13 @@
             </button>
           </div>
 
-          <!-- Desktop Navigation Links (>= 992px) -->
           <ul
             class="hidden lg:flex items-center h-full mx-auto list-none m-0 p-0"
           >
-            <!-- Home -->
             <li class="h-full flex items-center">
-              <a href="#" class="pt-nav-link active" aria-current="page"
-                >Home</a
-              >
+              <a href="index.html" class="pt-nav-link active" aria-current="page">Home</a>
             </li>
 
-            <!-- Services (Wide Mega Menu) -->
             <li class="pt-dropdown h-full">
               <button
                 type="button"
@@ -200,7 +191,7 @@
               <div class="pt-menu pt-menu--wide">
                 <div>
                   <div class="grid grid-cols-2 gap-1">
-                    <a class="pt-item" href="service-details.html">
+                    <a class="pt-item" href="services.html#web-development">
                       <div class="pt-item-icon">
                         <i class="bi bi-code-slash"></i>
                       </div>
@@ -213,7 +204,7 @@
                         >
                       </div>
                     </a>
-                    <a class="pt-item" href="service-details.html">
+                    <a class="pt-item" href="services.html#mobile-apps">
                       <div class="pt-item-icon">
                         <i class="bi bi-phone"></i>
                       </div>
@@ -226,7 +217,7 @@
                         >
                       </div>
                     </a>
-                    <a class="pt-item" href="service-details.html">
+                    <a class="pt-item" href="services.html#ui-ux-design">
                       <div class="pt-item-icon">
                         <i class="bi bi-vector-pen"></i>
                       </div>
@@ -239,7 +230,10 @@
                         >
                       </div>
                     </a>
-                    <a class="pt-item" href="service-details.html">
+                    <a
+                      class="pt-item"
+                      href="services.html#software-development"
+                    >
                       <div class="pt-item-icon"><i class="bi bi-cpu"></i></div>
                       <div>
                         <strong class="block text-sm font-semibold text-pt-navy"
@@ -250,20 +244,23 @@
                         >
                       </div>
                     </a>
-                    <a class="pt-item" href="service-details.html">
+                    <a class="pt-item" href="services.html#education-erp">
                       <div class="pt-item-icon">
                         <i class="bi bi-braces-asterisk"></i>
                       </div>
                       <div>
                         <strong class="block text-sm font-semibold text-pt-navy"
-                          >Custom Software Development</strong
+                          >Education &amp; Enterprise ERP</strong
                         >
                         <small class="block text-xs text-pt-muted mt-0.5"
                           >Tailored enterprise &amp; workflow solutions</small
                         >
                       </div>
                     </a>
-                    <a class="pt-item" href="service-details.html">
+                    <a
+                      class="pt-item"
+                      href="services.html#ecommerce-development"
+                    >
                       <div class="pt-item-icon">
                         <i class="bi bi-bag-check"></i>
                       </div>
@@ -287,8 +284,6 @@
                     ></i>
                   </a>
                 </div>
-
-                <!-- Talk to our team sidebar -->
                 <aside
                   class="flex flex-col gap-2 p-5 rounded-xl bg-pt-navy text-white"
                 >
@@ -316,7 +311,6 @@
               </div>
             </li>
 
-            <!-- Industries (Wide Mega Menu) -->
             <li class="pt-dropdown h-full">
               <button
                 type="button"
@@ -330,11 +324,7 @@
               <div class="pt-menu pt-menu--wide">
                 <div>
                   <div class="grid grid-cols-2 gap-1">
-                    <a
-                      class="pt-item"
-                      href="#industries"
-                      data-select-industry="healthcare"
-                    >
+                    <a class="pt-item" href="industries.html#healthcare">
                       <div class="pt-item-icon">
                         <i class="bi bi-heart-pulse"></i>
                       </div>
@@ -347,11 +337,7 @@
                         >
                       </div>
                     </a>
-                    <a
-                      class="pt-item"
-                      href="#industries"
-                      data-select-industry="fintech"
-                    >
+                    <a class="pt-item" href="industries.html#fintech">
                       <div class="pt-item-icon"><i class="bi bi-bank"></i></div>
                       <div>
                         <strong class="block text-sm font-semibold text-pt-navy"
@@ -362,11 +348,7 @@
                         >
                       </div>
                     </a>
-                    <a
-                      class="pt-item"
-                      href="#industries"
-                      data-select-industry="ecommerce"
-                    >
+                    <a class="pt-item" href="industries.html#ecommerce">
                       <div class="pt-item-icon"><i class="bi bi-bag"></i></div>
                       <div>
                         <strong class="block text-sm font-semibold text-pt-navy"
@@ -377,11 +359,7 @@
                         >
                       </div>
                     </a>
-                    <a
-                      class="pt-item"
-                      href="#industries"
-                      data-select-industry="education"
-                    >
+                    <a class="pt-item" href="industries.html#education">
                       <div class="pt-item-icon">
                         <i class="bi bi-mortarboard"></i>
                       </div>
@@ -394,11 +372,7 @@
                         >
                       </div>
                     </a>
-                    <a
-                      class="pt-item"
-                      href="#industries"
-                      data-select-industry="logistics"
-                    >
+                    <a class="pt-item" href="industries.html#logistics">
                       <div class="pt-item-icon">
                         <i class="bi bi-truck"></i>
                       </div>
@@ -411,11 +385,7 @@
                         >
                       </div>
                     </a>
-                    <a
-                      class="pt-item"
-                      href="#industries"
-                      data-select-industry="realestate"
-                    >
+                    <a class="pt-item" href="industries.html#realestate">
                       <div class="pt-item-icon">
                         <i class="bi bi-buildings"></i>
                       </div>
@@ -439,8 +409,6 @@
                     ></i>
                   </a>
                 </div>
-
-                <!-- Industry Solutions sidebar card -->
                 <aside
                   class="flex flex-col gap-2 p-5 rounded-xl bg-pt-navy text-white"
                 >
@@ -469,12 +437,10 @@
               </div>
             </li>
 
-            <!-- Portfolio -->
             <li class="h-full flex items-center">
               <a href="portfolio.html" class="pt-nav-link">Portfolio</a>
             </li>
 
-            <!-- About (Small Dropdown) -->
             <li class="pt-dropdown pt-dropdown--local h-full">
               <button
                 type="button"
@@ -508,222 +474,94 @@
                     >
                   </div>
                 </a>
+                <a class="pt-item" href="blog.html">
+                  <div class="pt-item-icon"><i class="bi bi-journal-richtext"></i></div>
+                  <div>
+                    <strong class="block text-sm font-semibold text-pt-navy"
+                      >Our Blog</strong
+                    >
+                    <small class="block text-xs text-pt-muted mt-0.5"
+                      >Insights, engineering &amp; tech guides</small
+                    >
+                  </div>
+                </a>
               </div>
             </li>
 
-            <!-- Contact -->
             <li class="h-full flex items-center">
               <a href="contact.html" class="pt-nav-link">Contact</a>
             </li>
           </ul>
 
-          <!-- Desktop CTA Button -->
-          <a
-            href="contact.html"
-            class="hidden lg:inline-flex items-center gap-2 px-4.5 py-2 rounded-lg bg-pt-orange hover:bg-pt-orange-dark text-white text-xs sm:text-sm font-bold shadow-sm hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-200 group shrink-0"
-          >
-            <span>Get a Quote</span>
-            <i
-              class="bi bi-arrow-right transition-transform duration-200 group-hover:translate-x-1"
-            ></i>
-          </a>
+          <div class="hidden lg:flex items-center shrink-0">
+            <a
+              href="contact.html"
+              class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-pt-orange hover:bg-pt-orange-dark text-white text-sm font-bold shadow-md hover:-translate-y-0.5 transition-all"
+            >
+              Get a Quote
+            </a>
+          </div>
         </div>
       </nav>
     </header>
 
-    <!-- =====================================================
-       MOBILE DRAWER & BACKDROP (< 992px)
-       ===================================================== -->
-    <div
-      id="ptBackdrop"
-      class="fixed inset-0 bg-black/40 backdrop-blur-sm z-[55] lg:hidden"
-      aria-hidden="true"
-    ></div>
-
+    <!-- MOBILE / TABLET DRAWER -->
     <div
       id="ptMenu"
-      class="fixed inset-y-0 right-0 w-[380px] max-w-[90vw] bg-white z-[60] shadow-2xl flex flex-col lg:hidden"
-      aria-label="Mobile navigation"
+      class="fixed inset-0 z-50 invisible pointer-events-none lg:hidden"
       role="dialog"
       aria-modal="true"
+      aria-label="Mobile menu"
+      aria-hidden="true"
     >
-      <!-- Mobile Drawer Head -->
       <div
-        class="px-5 py-4 border-b border-pt-line flex items-center justify-between"
+        id="ptBackdrop"
+        class="pt-drawer-backdrop absolute inset-0 bg-pt-navy/60 backdrop-blur-sm opacity-0"
+      ></div>
+      <div
+        id="ptPanel"
+        class="pt-drawer-panel relative ml-auto w-[86%] max-w-[360px] h-full bg-white shadow-2xl flex flex-col p-6 overflow-y-auto translate-x-full"
       >
-        <img
-          src="assets/Image/logo.png"
-          alt="People N Tech"
-          class="h-7 w-auto"
-        />
-        <button
-          id="ptCloseMenu"
-          type="button"
-          aria-label="Close menu"
-          class="w-9 h-9 grid place-items-center rounded-xl border border-pt-line bg-white hover:bg-pt-tint hover:border-pt-blue text-pt-navy text-sm transition-colors cursor-pointer"
+        <div
+          class="flex items-center justify-between pb-4 border-b border-pt-line"
         >
-          <i class="bi bi-x-lg"></i>
-        </button>
-      </div>
+          <img
+            src="assets/Image/logo.png"
+            alt="People N Tech"
+            class="h-8 w-auto"
+          />
+          <button
+            id="ptCloseMenu"
+            type="button"
+            aria-label="Close menu"
+            class="w-9 h-9 grid place-items-center rounded-xl border border-pt-line bg-white text-pt-navy hover:bg-pt-tint text-lg transition-colors cursor-pointer"
+          >
+            <i class="bi bi-x-lg"></i>
+          </button>
+        </div>
 
-      <!-- Mobile Drawer Body -->
-      <div class="flex-1 overflow-y-auto px-5 py-4 flex flex-col">
-        <nav class="flex flex-col divide-y divide-pt-line">
-          <!-- Mobile: Home -->
+        <nav class="flex flex-col divide-y divide-pt-line mt-2">
           <div class="py-3">
             <a
-              href="#"
-              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block active"
-              aria-current="page"
+              href="index.html"
+              class="pt-mobile-link text-base font-semibold text-pt-blue-ink block"
               >Home</a
             >
           </div>
-
-          <!-- Mobile: Services Accordion -->
           <div class="py-3">
-            <button
-              type="button"
-              class="pt-mobile-toggle flex items-center justify-between w-full text-base font-semibold text-pt-navy hover:text-pt-blue-ink cursor-pointer"
-              data-collapse-target="ptMobileServices"
-              aria-expanded="false"
+            <a
+              href="services.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >Services</a
             >
-              <span>Services</span>
-              <i class="bi bi-chevron-down pt-chevron text-xs"></i>
-            </button>
-            <div id="ptMobileServices" class="pt-mobile-collapse">
-              <div class="pt-2 pl-2 space-y-1">
-                <a href="service-details.html" class="pt-item py-2">
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-code-slash"></i>
-                  </div>
-                  <strong class="text-sm font-semibold">Web Development</strong>
-                </a>
-                <a href="service-details.html" class="pt-item py-2">
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-phone"></i>
-                  </div>
-                  <strong class="text-sm font-semibold">Mobile Apps</strong>
-                </a>
-                <a href="service-details.html" class="pt-item py-2">
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-vector-pen"></i>
-                  </div>
-                  <strong class="text-sm font-semibold">UI/UX Design</strong>
-                </a>
-                <a href="service-details.html" class="pt-item py-2">
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-cpu"></i>
-                  </div>
-                  <strong class="text-sm font-semibold"
-                    >Software Development</strong
-                  >
-                </a>
-                <a href="service-details.html" class="pt-item py-2">
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-braces-asterisk"></i>
-                  </div>
-                  <strong class="text-sm font-semibold"
-                    >Custom Software Development</strong
-                  >
-                </a>
-                <a href="service-details.html" class="pt-item py-2">
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-bag-check"></i>
-                  </div>
-                  <strong class="text-sm font-semibold"
-                    >E-commerce Development</strong
-                  >
-                </a>
-                <a href="services.html" class="pt-item py-2">
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-grid-fill"></i>
-                  </div>
-                  <strong class="text-sm font-semibold text-pt-blue-ink"
-                    >All Services</strong
-                  >
-                </a>
-              </div>
-            </div>
           </div>
-
-          <!-- Mobile: Industries Accordion -->
           <div class="py-3">
-            <button
-              type="button"
-              class="pt-mobile-toggle flex items-center justify-between w-full text-base font-semibold text-pt-navy hover:text-pt-blue-ink cursor-pointer"
-              data-collapse-target="ptMobileIndustries"
-              aria-expanded="false"
+            <a
+              href="industries.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >Industries</a
             >
-              <span>Industries</span>
-              <i class="bi bi-chevron-down pt-chevron text-xs"></i>
-            </button>
-            <div id="ptMobileIndustries" class="pt-mobile-collapse">
-              <div class="pt-2 pl-2 space-y-1">
-                <a
-                  href="#industries"
-                  data-select-industry="healthcare"
-                  class="pt-item py-2"
-                >
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-heart-pulse"></i>
-                  </div>
-                  <strong class="text-sm font-semibold">Healthcare</strong>
-                </a>
-                <a
-                  href="#industries"
-                  data-select-industry="fintech"
-                  class="pt-item py-2"
-                >
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-bank"></i>
-                  </div>
-                  <strong class="text-sm font-semibold">Fintech</strong>
-                </a>
-                <a
-                  href="#industries"
-                  data-select-industry="ecommerce"
-                  class="pt-item py-2"
-                >
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-bag"></i>
-                  </div>
-                  <strong class="text-sm font-semibold">E-commerce</strong>
-                </a>
-                <a
-                  href="#industries"
-                  data-select-industry="education"
-                  class="pt-item py-2"
-                >
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-mortarboard"></i>
-                  </div>
-                  <strong class="text-sm font-semibold">Education</strong>
-                </a>
-                <a
-                  href="#industries"
-                  data-select-industry="logistics"
-                  class="pt-item py-2"
-                >
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-truck"></i>
-                  </div>
-                  <strong class="text-sm font-semibold">Logistics</strong>
-                </a>
-                <a
-                  href="#industries"
-                  data-select-industry="realestate"
-                  class="pt-item py-2"
-                >
-                  <div class="pt-item-icon w-8 h-8 text-base">
-                    <i class="bi bi-buildings"></i>
-                  </div>
-                  <strong class="text-sm font-semibold">Real Estate</strong>
-                </a>
-              </div>
-            </div>
           </div>
-
-          <!-- Mobile: Portfolio -->
           <div class="py-3">
             <a
               href="portfolio.html"
@@ -731,51 +569,27 @@
               >Portfolio</a
             >
           </div>
-
-          <!-- Mobile: About Accordion -->
           <div class="py-3">
-            <button
-              type="button"
-              class="pt-mobile-toggle flex items-center justify-between w-full text-base font-semibold text-pt-navy hover:text-pt-blue-ink cursor-pointer"
-              data-collapse-target="ptMobileAbout"
-              aria-expanded="false"
+            <a
+              href="about.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >About Us</a
             >
-              <span>About</span>
-              <i class="bi bi-chevron-down pt-chevron text-xs"></i>
-            </button>
-            <div id="ptMobileAbout" class="pt-mobile-collapse">
-              <div class="pt-2 pl-2 space-y-1">
-                <a href="about.html" class="pt-item py-2">
-                  <div class="pt-item-icon w-8 h-8 text-sm">
-                    <i class="bi bi-building"></i>
-                  </div>
-                  <div>
-                    <strong class="block text-xs font-semibold"
-                      >Our Company</strong
-                    >
-                    <small class="block text-xs text-pt-muted mt-0.5"
-                      >Who we are and what we do</small
-                    >
-                  </div>
-                </a>
-                <a href="team.html" class="pt-item py-2">
-                  <div class="pt-item-icon w-8 h-8 text-sm">
-                    <i class="bi bi-people"></i>
-                  </div>
-                  <div>
-                    <strong class="block text-xs font-semibold"
-                      >Our Team</strong
-                    >
-                    <small class="block text-xs text-pt-muted mt-0.5"
-                      >The people behind the work</small
-                    >
-                  </div>
-                </a>
-              </div>
-            </div>
           </div>
-
-          <!-- Mobile: Contact -->
+          <div class="py-3">
+            <a
+              href="team.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >Our Team</a
+            >
+          </div>
+          <div class="py-3">
+            <a
+              href="blog.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >Blog</a
+            >
+          </div>
           <div class="py-3">
             <a
               href="contact.html"
@@ -785,7 +599,6 @@
           </div>
         </nav>
 
-        <!-- Mobile CTA -->
         <a
           href="contact.html"
           class="mt-6 flex items-center justify-center gap-2 w-full py-3 rounded-lg bg-pt-orange hover:bg-pt-orange-dark text-white font-bold text-sm shadow-md transition-colors"
@@ -794,7 +607,6 @@
           <i class="bi bi-arrow-right"></i>
         </a>
 
-        <!-- Mobile Drawer Footer -->
         <div class="mt-auto pt-6 border-t border-pt-line flex flex-col gap-2.5">
           <a
             href="mailto:info@peoplentech.net"
@@ -810,57 +622,13 @@
             <i class="bi bi-telephone text-pt-blue"></i
             ><span>01611-446699</span>
           </a>
-          <div class="flex items-center gap-2 mt-2">
-            <a
-              href="#"
-              aria-label="Facebook"
-              title="Facebook"
-              class="w-9 h-9 rounded-xl bg-slate-100 border border-slate-200 text-slate-700 flex items-center justify-center text-sm hover:bg-[#1877f2] hover:text-white hover:border-[#1877f2] hover:shadow-md hover:shadow-[#1877f2]/30 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-            >
-              <i class="bi bi-facebook"></i>
-            </a>
-            <a
-              href="https://www.linkedin.com/company/peoplentech-softwarepoint/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              title="LinkedIn"
-              class="w-9 h-9 rounded-xl bg-slate-100 border border-slate-200 text-slate-700 flex items-center justify-center text-sm hover:bg-[#0a66c2] hover:text-white hover:border-[#0a66c2] hover:shadow-md hover:shadow-[#0a66c2]/30 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-            >
-              <i class="bi bi-linkedin"></i>
-            </a>
-            <a
-              href="#"
-              aria-label="Twitter / X"
-              title="Twitter / X"
-              class="w-9 h-9 rounded-xl bg-slate-100 border border-slate-200 text-slate-700 flex items-center justify-center text-sm hover:bg-black hover:text-white hover:border-black hover:shadow-md hover:shadow-black/30 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-            >
-              <i class="bi bi-twitter-x"></i>
-            </a>
-            <a
-              href="#"
-              aria-label="YouTube"
-              title="YouTube"
-              class="w-9 h-9 rounded-xl bg-slate-100 border border-slate-200 text-slate-700 flex items-center justify-center text-sm hover:bg-[#ff0000] hover:text-white hover:border-[#ff0000] hover:shadow-md hover:shadow-red-500/30 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-            >
-              <i class="bi bi-youtube"></i>
-            </a>
-            <a
-              href="#"
-              aria-label="GitHub"
-              title="GitHub"
-              class="w-9 h-9 rounded-xl bg-slate-100 border border-slate-200 text-slate-700 flex items-center justify-center text-sm hover:bg-[#24292f] hover:text-white hover:border-[#24292f] hover:shadow-md hover:shadow-black/40 hover:-translate-y-0.5 active:scale-95 transition-all duration-200"
-            >
-              <i class="bi bi-github"></i>
-            </a>
-          </div>
         </div>
       </div>
     </div>
 
     <!-- =====================================================
-       HERO / BANNER SECTION (Dark Blueprint Architecture)
-       ===================================================== -->
+         MAIN CONTENT: COMPREHENSIVE SERVICE DETAILS PAGE
+         ===================================================== -->
     <main
       class="relative overflow-hidden bg-[#07132b] text-white pt-16 pb-14 sm:pt-20 sm:pb-16 lg:pt-24 lg:pb-20"
     >
@@ -2678,7 +2446,7 @@
                       </h3>
                     </div>
                     <a
-                      href="#contact"
+                      href="project-details.html"
                       class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#04a9ff] hover:bg-[#0096e6] text-white flex items-center justify-center shrink-0 shadow-md shadow-[#04a9ff]/30 group-hover:scale-110 group-hover:rotate-45 transition-all duration-300"
                       aria-label="Explore Inventory Management System"
                     >
@@ -2741,7 +2509,7 @@
                       </h3>
                     </div>
                     <a
-                      href="#contact"
+                      href="project-details.html"
                       class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#04a9ff] hover:bg-[#0096e6] text-white flex items-center justify-center shrink-0 shadow-md shadow-[#04a9ff]/30 group-hover:scale-110 group-hover:rotate-45 transition-all duration-300"
                       aria-label="Explore School Management Software"
                     >
@@ -2804,7 +2572,7 @@
                       </h3>
                     </div>
                     <a
-                      href="#contact"
+                      href="project-details.html"
                       class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#04a9ff] hover:bg-[#0096e6] text-white flex items-center justify-center shrink-0 shadow-md shadow-[#04a9ff]/30 group-hover:scale-110 group-hover:rotate-45 transition-all duration-300"
                       aria-label="Explore Retail POS Software"
                     >
@@ -2867,7 +2635,7 @@
                       </h3>
                     </div>
                     <a
-                      href="#contact"
+                      href="project-details.html"
                       class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#04a9ff] hover:bg-[#0096e6] text-white flex items-center justify-center shrink-0 shadow-md shadow-[#04a9ff]/30 group-hover:scale-110 group-hover:rotate-45 transition-all duration-300"
                       aria-label="Explore eCommerce Platform"
                     >
@@ -2930,7 +2698,7 @@
                       </h3>
                     </div>
                     <a
-                      href="#contact"
+                      href="project-details.html"
                       class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#04a9ff] hover:bg-[#0096e6] text-white flex items-center justify-center shrink-0 shadow-md shadow-[#04a9ff]/30 group-hover:scale-110 group-hover:rotate-45 transition-all duration-300"
                       aria-label="Explore CRM System"
                     >
@@ -2993,7 +2761,7 @@
                       </h3>
                     </div>
                     <a
-                      href="#contact"
+                      href="project-details.html"
                       class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#04a9ff] hover:bg-[#0096e6] text-white flex items-center justify-center shrink-0 shadow-md shadow-[#04a9ff]/30 group-hover:scale-110 group-hover:rotate-45 transition-all duration-300"
                       aria-label="Explore Learning Management System (LMS)"
                     >

@@ -61,14 +61,13 @@
   </head>
   <body class="bg-white text-pt-text font-sans antialiased min-h-screen">
     <header class="pt-header" id="ptHeader">
-      <!-- Top Information Bar (Modern Crisp Light Theme) -->
+      <!-- Top Information Bar -->
       <div
         class="hidden sm:block h-[42px] bg-gradient-to-r from-[#f4f8fb] via-[#ebf4fa] to-[#f4f8fb] text-xs border-b border-[#e2edf6]"
       >
         <div
           class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-between"
         >
-          <!-- Left: Contact Quick Links with Micro-Icons -->
           <div class="flex items-center gap-5">
             <a
               href="mailto:info@peoplentech.net"
@@ -96,7 +95,6 @@
             </a>
           </div>
 
-          <!-- Right: Sleek Modern Social Icons with Light Cards & Brand Glow -->
           <div class="flex items-center gap-2">
             <a
               href="#"
@@ -144,7 +142,6 @@
         <div
           class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-navbar-inner flex items-center justify-between relative"
         >
-          <!-- Brand Logo -->
           <a
             href="index.html"
             class="flex items-center shrink-0 mr-4 lg:mr-8"
@@ -157,7 +154,6 @@
             />
           </a>
 
-          <!-- Tablet / Mobile Controls (< 992px) -->
           <div class="flex items-center gap-3 lg:hidden">
             <a
               href="contact.html"
@@ -177,16 +173,13 @@
             </button>
           </div>
 
-          <!-- Desktop Navigation Links (>= 992px) -->
           <ul
             class="hidden lg:flex items-center h-full mx-auto list-none m-0 p-0"
           >
-            <!-- Home -->
             <li class="h-full flex items-center">
               <a href="index.html" class="pt-nav-link">Home</a>
             </li>
 
-            <!-- Services (Wide Mega Menu) -->
             <li class="pt-dropdown h-full">
               <button
                 type="button"
@@ -239,7 +232,10 @@
                         >
                       </div>
                     </a>
-                    <a class="pt-item" href="services.html#software-development">
+                    <a
+                      class="pt-item"
+                      href="services.html#software-development"
+                    >
                       <div class="pt-item-icon"><i class="bi bi-cpu"></i></div>
                       <div>
                         <strong class="block text-sm font-semibold text-pt-navy"
@@ -256,14 +252,17 @@
                       </div>
                       <div>
                         <strong class="block text-sm font-semibold text-pt-navy"
-                          >Custom Software Development</strong
+                          >Education &amp; Enterprise ERP</strong
                         >
                         <small class="block text-xs text-pt-muted mt-0.5"
                           >Tailored enterprise &amp; workflow solutions</small
                         >
                       </div>
                     </a>
-                    <a class="pt-item" href="services.html#ecommerce-development">
+                    <a
+                      class="pt-item"
+                      href="services.html#ecommerce-development"
+                    >
                       <div class="pt-item-icon">
                         <i class="bi bi-bag-check"></i>
                       </div>
@@ -287,8 +286,6 @@
                     ></i>
                   </a>
                 </div>
-
-                <!-- Talk to our team sidebar -->
                 <aside
                   class="flex flex-col gap-2 p-5 rounded-xl bg-pt-navy text-white"
                 >
@@ -316,7 +313,6 @@
               </div>
             </li>
 
-            <!-- Industries (Wide Mega Menu) -->
             <li class="pt-dropdown h-full">
               <button
                 type="button"
@@ -415,8 +411,6 @@
                     ></i>
                   </a>
                 </div>
-
-                <!-- Industry Solutions sidebar card -->
                 <aside
                   class="flex flex-col gap-2 p-5 rounded-xl bg-pt-navy text-white"
                 >
@@ -445,16 +439,14 @@
               </div>
             </li>
 
-            <!-- Portfolio -->
             <li class="h-full flex items-center">
               <a href="portfolio.html" class="pt-nav-link">Portfolio</a>
             </li>
 
-            <!-- About (Small Dropdown) -->
             <li class="pt-dropdown pt-dropdown--local h-full">
               <button
                 type="button"
-                class="pt-nav-link pt-dropdown-toggle"
+                class="pt-nav-link pt-dropdown-toggle active"
                 aria-expanded="false"
                 aria-haspopup="true"
               >
@@ -484,16 +476,25 @@
                     >
                   </div>
                 </a>
+                <a class="pt-item" href="blog.html">
+                  <div class="pt-item-icon"><i class="bi bi-journal-richtext"></i></div>
+                  <div>
+                    <strong class="block text-sm font-semibold text-pt-navy"
+                      >Our Blog</strong
+                    >
+                    <small class="block text-xs text-pt-muted mt-0.5"
+                      >Insights, engineering &amp; tech guides</small
+                    >
+                  </div>
+                </a>
               </div>
             </li>
 
-            <!-- Contact -->
             <li class="h-full flex items-center">
               <a href="contact.html" class="pt-nav-link">Contact</a>
             </li>
           </ul>
 
-          <!-- Desktop CTA Button -->
           <div class="hidden lg:flex items-center shrink-0">
             <a
               href="contact.html"
@@ -506,9 +507,7 @@
       </nav>
     </header>
 
-    <!-- =====================================================
-         MOBILE / TABLET DRAWER (Slide-over Navigation)
-         ===================================================== -->
+    <!-- MOBILE / TABLET DRAWER -->
     <div
       id="ptMenu"
       class="fixed inset-0 z-50 invisible pointer-events-none lg:hidden"
@@ -581,6 +580,13 @@
           </div>
           <div class="py-3">
             <a
+              href="team.html"
+              class="pt-mobile-link text-base font-semibold text-pt-navy hover:text-pt-blue-ink block"
+              >Our Team</a
+            >
+          </div>
+          <div class="py-3">
+            <a
               href="blog.html"
               class="pt-mobile-link text-base font-semibold text-pt-blue-ink block"
               >Blog</a
@@ -595,7 +601,6 @@
           </div>
         </nav>
 
-        <!-- Mobile CTA -->
         <a
           href="contact.html"
           class="mt-6 flex items-center justify-center gap-2 w-full py-3 rounded-lg bg-pt-orange hover:bg-pt-orange-dark text-white font-bold text-sm shadow-md transition-colors"
@@ -604,7 +609,6 @@
           <i class="bi bi-arrow-right"></i>
         </a>
 
-        <!-- Mobile Drawer Footer -->
         <div class="mt-auto pt-6 border-t border-pt-line flex flex-col gap-2.5">
           <a
             href="mailto:info@peoplentech.net"
@@ -625,7 +629,7 @@
     </div>
 
     <!-- =====================================================
-         MAIN CONTENT: BLOG & INSIGHTS PAGE
+         MAIN CONTENT: COMPREHENSIVE SERVICE DETAILS PAGE
          ===================================================== -->
     <main class="min-h-screen bg-[#f8fafc]">
       <!-- =====================================================

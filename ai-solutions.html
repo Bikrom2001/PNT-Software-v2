@@ -3,14 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>
-      Service Details - PeopleNTech Software | Custom Enterprise Software
-      Engineering
-    </title>
+    <title>AI Solutions | PeopleNTech Software – Custom AI Development &amp; Integration</title>
     <meta
       name="description"
-      content="Enterprise AI Solutions by PeopleNTech Software — custom LLM copilots, RAG knowledge bases, predictive analytics, computer vision, and AI workflow automation."
+      content="Custom AI development and integration by PeopleNTech Software: AI chatbots, generative AI, machine learning, intelligent automation, predictive analytics, computer vision and NLP built into your web, ERP, CRM and mobile systems."
     />
+
+    <meta property="og:title" content="AI Solutions | PeopleNTech Software" />
+    <meta property="og:description" content="AI that works where your business works. Custom AI development and integration for web platforms, ERPs, CRMs and mobile apps." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/Image/ai-enterprise-visual.jpg" />
+    <meta name="theme-color" content="#050b18" />
+    <script>document.documentElement.classList.add("ai-js");</script>
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/Image/favicon.png" />
@@ -45,15 +49,20 @@
       href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
     />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
 
     <!-- Header & Navigation Styles -->
     <link rel="stylesheet" href="style.css" />
+    <!-- AI Solutions page styles -->
+    <link rel="stylesheet" href="ai-solutions.css" />
   </head>
   <body class="bg-white text-pt-text font-sans antialiased min-h-screen">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-pt-navy focus:text-white focus:text-sm focus:font-semibold">Skip to content</a>
     <header class="pt-header" id="ptHeader">
       <!-- Top Information Bar -->
       <div
@@ -634,817 +643,1336 @@
     </div>
 
     <!-- =====================================================
-         MAIN CONTENT: COMPREHENSIVE SERVICE DETAILS PAGE
+         MAIN CONTENT: AI SOLUTIONS
+         Styles: ai-solutions.css  ·  Behaviour: ai-solutions.js
          ===================================================== -->
-    <main class="min-h-screen bg-[#f8fafc]">
-      <!-- 1. Hero Header (AI Neural Network Canvas + Converging Curves + JS Animation) -->
-      <section
-        id="ai-hero-stage"
-        class="relative py-20 sm:py-24 lg:py-28 overflow-hidden bg-gradient-to-br from-[#eef6ff] via-[#ffffff] to-[#fff5ee]"
-      >
-        <!-- Subtle AI Matrix Dot Grid -->
-        <div
-          class="absolute inset-0 bg-[radial-gradient(#94a3b8_1px,transparent_1px)] [background-size:28px_28px] opacity-[0.22] pointer-events-none z-0"
-          aria-hidden="true"
-        ></div>
-
-        <!-- Live JS-Animated Neural Network Constellation Canvas -->
-        <canvas
-          id="ai-neural-bg"
-          class="absolute inset-0 w-full h-full pointer-events-none z-0"
-          aria-hidden="true"
-        ></canvas>
-
-        <!-- Ambient AI Aura Orbs + Center Readability Halo -->
-        <div
-          class="absolute -top-24 left-1/4 w-96 h-96 rounded-full bg-[#04a9ff]/10 blur-3xl pointer-events-none z-0"
-          aria-hidden="true"
-        ></div>
-        <div
-          class="absolute -bottom-24 right-1/4 w-96 h-96 rounded-full bg-[#ff6b35]/10 blur-3xl pointer-events-none z-0"
-          aria-hidden="true"
-        ></div>
-        <div
-          class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[660px] h-[440px] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.92)_38%,rgba(255,255,255,0)_76%)] pointer-events-none z-10"
-          aria-hidden="true"
-        ></div>
-
-        <!-- Sweeping Converging Bezier Curves SVG (Desktop & Tablet) -->
-        <svg
-          id="ai-curves-svg"
-          class="hidden md:block absolute inset-0 w-full h-full pointer-events-none z-10"
-          viewBox="0 0 1440 540"
-          fill="none"
-          preserveAspectRatio="none"
-          aria-hidden="true"
-        >
-          <!-- Left Converging Curves (Fade out cleanly before center copy) -->
-          <defs>
-            <linearGradient id="leftCurveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.75"/>
-              <stop offset="75%" stop-color="#94a3b8" stop-opacity="0.65"/>
-              <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0"/>
-            </linearGradient>
-            <linearGradient id="rightCurveGrad" x1="100%" y1="0%" x2="0%" y2="0%">
-              <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.75"/>
-              <stop offset="75%" stop-color="#94a3b8" stop-opacity="0.65"/>
-              <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-
-          <path data-curve="left" d="M-40 45 C 180 165, 320 235, 455 262" stroke="url(#leftCurveGrad)" stroke-width="1.4"/>
-          <path data-curve="left" d="M-40 140 C 175 205, 315 245, 455 266" stroke="url(#leftCurveGrad)" stroke-width="1.4"/>
-          <path data-curve="left" d="M-40 245 C 170 255, 310 265, 455 270" stroke="url(#leftCurveGrad)" stroke-width="1.4"/>
-          <path data-curve="left" d="M-40 350 C 175 315, 315 288, 455 274" stroke="url(#leftCurveGrad)" stroke-width="1.4"/>
-          <path data-curve="left" d="M-40 460 C 185 370, 325 305, 455 278" stroke="url(#leftCurveGrad)" stroke-width="1.4"/>
-
-          <!-- Right Converging Curves (Fade out cleanly after center copy) -->
-          <path data-curve="right" d="M1480 45 C 1260 165, 1120 235, 985 262" stroke="url(#rightCurveGrad)" stroke-width="1.4"/>
-          <path data-curve="right" d="M1480 140 C 1265 205, 1125 245, 985 266" stroke="url(#rightCurveGrad)" stroke-width="1.4"/>
-          <path data-curve="right" d="M1480 245 C 1270 255, 1130 265, 985 270" stroke="url(#rightCurveGrad)" stroke-width="1.4"/>
-          <path data-curve="right" d="M1480 350 C 1265 315, 1125 288, 985 274" stroke="url(#rightCurveGrad)" stroke-width="1.4"/>
-          <path data-curve="right" d="M1480 460 C 1255 370, 1115 305, 985 278" stroke="url(#rightCurveGrad)" stroke-width="1.4"/>
-
-          <!-- JS-Animated Glowing Signal Pulses Container -->
-          <g id="ai-pulse-layer"></g>
-        </svg>
-
-        <!-- Floating Circular AI Ecosystem Badges (Auto-centered on Bezier curves via JS) -->
-        <div
-          class="hidden md:flex ai-orbit-node absolute -translate-x-1/2 -translate-y-1/2 w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#0b1220] border-4 border-white shadow-[0_12px_30px_rgba(11,18,32,0.18)] items-center justify-center transition-shadow hover:shadow-[0_14px_35px_rgba(4,169,255,0.35)] z-20 cursor-pointer"
-          data-node-phase="0"
-          data-curve-idx="0"
-          data-curve-t="0.30"
-          title="Python AI Engine"
-        >
-          <i class="devicon-python-plain colored text-2xl lg:text-3xl"></i>
+    <main id="main" class="ai-page">
+      <!-- ===================== 01 · HERO ===================== -->
+      
+      <section id="ai-hero" class="ai-hero ai-hero--crew" aria-labelledby="ai-hero-title">
+        <div class="ai-hero__sky" aria-hidden="true">
+          <span class="ai-blob ai-blob--blue" data-parallax="0.15"></span>
+          <span class="ai-blob ai-blob--pink" data-parallax="0.28"></span>
+          <span class="ai-blob ai-blob--peach" data-parallax="0.1"></span>
+          <span class="ai-blob ai-blob--violet" data-parallax="0.22"></span>
+          <span class="ai-hero__dots"></span>
+          <svg class="ai-hero__sparkles" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice">
+            <path class="cr-spark" transform="translate(180 140) scale(1.4)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ffffff"/><path class="cr-spark" transform="translate(1260 120) scale(1.1)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ffd166"/><path class="cr-spark" transform="translate(1120 300) scale(0.9)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ffffff"/><path class="cr-spark" transform="translate(260 380) scale(0.8)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#a5b4fc"/><path class="cr-spark" transform="translate(720 60) scale(0.7)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ffffff"/><path class="cr-spark" transform="translate(1360 460) scale(1)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ffb3d9"/><path class="cr-spark" transform="translate(90 560) scale(1.2)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ffffff"/>
+          </svg>
         </div>
 
-        <div
-          class="hidden md:flex ai-orbit-node absolute -translate-x-1/2 -translate-y-1/2 w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#0b1220] border-4 border-white shadow-[0_12px_30px_rgba(11,18,32,0.18)] items-center justify-center transition-shadow hover:shadow-[0_14px_35px_rgba(4,169,255,0.35)] z-20 cursor-pointer"
-          data-node-phase="1.4"
-          data-curve-idx="2"
-          data-curve-t="0.44"
-          title="TensorFlow &amp; ML"
-        >
-          <i class="devicon-tensorflow-original colored text-2xl lg:text-3xl"></i>
-        </div>
-
-        <div
-          class="hidden md:flex ai-orbit-node absolute -translate-x-1/2 -translate-y-1/2 w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#ff6b35] border-4 border-white shadow-[0_12px_30px_rgba(255,107,53,0.28)] items-center justify-center text-white transition-shadow hover:shadow-[0_14px_35px_rgba(255,107,53,0.45)] z-20 cursor-pointer"
-          data-node-phase="2.6"
-          data-curve-idx="4"
-          data-curve-t="0.56"
-          title="Autonomous AI Agents"
-        >
-          <i class="bi bi-robot text-xl lg:text-2xl"></i>
-        </div>
-
-        <!-- Floating Circular AI Ecosystem Badges (Right Side) -->
-        <div
-          class="hidden md:flex ai-orbit-node absolute -translate-x-1/2 -translate-y-1/2 w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#e11d48] border-4 border-white shadow-[0_12px_30px_rgba(225,29,72,0.24)] items-center justify-center text-white transition-shadow hover:shadow-[0_14px_35px_rgba(225,29,72,0.4)] z-20 cursor-pointer"
-          data-node-phase="0.7"
-          data-curve-idx="5"
-          data-curve-t="0.30"
-          title="Computer Vision &amp; OCR"
-        >
-          <i class="bi bi-eye-fill text-xl lg:text-2xl"></i>
-        </div>
-
-        <div
-          class="hidden md:flex ai-orbit-node absolute -translate-x-1/2 -translate-y-1/2 w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-white border-2 border-slate-100 shadow-[0_12px_30px_rgba(15,23,42,0.12)] items-center justify-center transition-shadow hover:shadow-[0_14px_35px_rgba(4,169,255,0.3)] z-20 cursor-pointer"
-          data-node-phase="2.1"
-          data-curve-idx="7"
-          data-curve-t="0.44"
-          title="Google Cloud &amp; Gemini"
-        >
-          <i class="devicon-googlecloud-plain colored text-2xl lg:text-3xl"></i>
-        </div>
-
-        <div
-          class="hidden md:flex ai-orbit-node absolute -translate-x-1/2 -translate-y-1/2 w-14 h-14 lg:w-16 lg:h-16 rounded-full bg-[#04a9ff] border-4 border-white shadow-[0_12px_30px_rgba(4,169,255,0.3)] items-center justify-center text-white transition-shadow hover:shadow-[0_14px_35px_rgba(4,169,255,0.45)] z-20 cursor-pointer"
-          data-node-phase="3.3"
-          data-curve-idx="9"
-          data-curve-t="0.56"
-          title="Private RAG &amp; Vector DB"
-        >
-          <i class="bi bi-stars text-xl lg:text-2xl"></i>
-        </div>
-
-        <!-- Center Focused Hero Copy -->
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 text-center relative z-30">
-          <div
-            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#eff6ff] border border-[#04a9ff]/25 text-[#04a9ff] text-xs font-bold mb-6 shadow-2xs"
-          >
-            <i class="bi bi-lightning-charge-fill text-[#ff6b35]"></i>
-            <span>Powered by Enterprise AI</span>
-          </div>
-
-          <h1
-            class="text-3xl sm:text-5xl lg:text-[54px] font-extrabold text-pt-navy tracking-tight leading-[1.12] mb-5"
-          >
-            Intelligent AI for a
-            <span class="block pt-text-gradient mt-1">Connected Enterprise</span>
+        <div class="ai-container ai-hero__center">
+          <h1 id="ai-hero-title" class="ai-hero__title" data-reveal style="--d: 80ms">
+            AI that works where
+            <span class="ai-hero__accent">your business works.</span>
           </h1>
 
-          <p
-            class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-lg mx-auto mb-8"
-          >
-            Deploy private LLM copilots, RAG knowledge engines, and predictive automation engineered seamlessly into your existing stack.
+          <p class="ai-hero__lead" data-reveal style="--d: 160ms">
+            We design, build and integrate artificial intelligence into the
+            web platforms, ERPs, CRMs and mobile apps you run every day, so
+            your teams answer faster, automate routine work and make
+            decisions with better information.
           </p>
 
-          <div class="flex flex-col items-center gap-4">
-            <a
-              href="contact.html"
-              class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-[#04a9ff] hover:bg-[#0096e6] text-white text-sm font-bold shadow-lg shadow-[#04a9ff]/30 hover:-translate-y-0.5 transition-all"
-            >
-              <span>Book AI Discovery</span>
-              <i class="bi bi-chevron-right text-xs"></i>
+          <div class="ai-hero__actions" data-reveal style="--d: 240ms">
+            <a href="contact.html" class="ai-btn ai-btn--primary">
+              <span>Discuss your AI project</span>
+              <i class="bi bi-arrow-right" aria-hidden="true"></i>
             </a>
+            <a href="#services" class="ai-btn ai-btn--secondary">
+              <span>Explore capabilities</span>
+              <i class="bi bi-arrow-down-short" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
 
-            <div class="text-xs sm:text-sm text-slate-500">
-              Want to talk or see a live AI demo?
-              <a
-                href="contact.html"
-                class="font-bold text-pt-navy hover:text-[#04a9ff] inline-flex items-center gap-1 ml-1 transition-colors"
-              >
-                <span>Get in touch</span>
-                <i class="bi bi-arrow-right text-xs"></i>
+        <!-- Meet the AI crew: each character is one capability; click to open its service -->
+        <div class="ai-crew-wrap" data-reveal style="--d: 320ms">
+          <p class="ai-crew__intro"><span class="ai-crew__wave" aria-hidden="true">👋</span>Meet the AI crew. Pick one to see what it does.</p>
+          <svg class="ai-crew__link" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 90 C 150 90, 200 50, 350 50 S 550 20, 600 20 S 850 50, 950 55 S 1100 90, 1200 90" />
+          </svg>
+          <ul class="ai-crew" aria-label="AI capabilities">
+            <li class="ai-crew__cell" style="--bg: #fff1bf; --y: 34px; --s: 0.84; --delay: -0.00s; --blink: 4.2s">
+              <a href="#services" class="ai-crew__item" data-service="svc-tab-7" aria-label="Lingo, Language AI: I understand text in English and বাংলা. Explore this service">
+                <span class="ai-crew__tip" aria-hidden="true">I understand text in English and বাংলা.</span>
+                <span class="ai-crew__bubble">
+                  <svg class="ai-crew__char ai-crew__char--lingo" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+<defs><radialGradient id="crg-nlp" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#fff6c8"/><stop offset=".5" stop-color="#ffd54a"/><stop offset="1" stop-color="#f59e0b"/></radialGradient></defs>
+<ellipse class="cr-shadow" cx="80" cy="150" rx="36" ry="6"/><g class="cr-body">
+<path d="M64 128 L50 148 L84 128Z" fill="#f5a70f"/>
+<rect x="28" y="48" width="104" height="84" rx="36" fill="url(#crg-nlp)"/>
+<ellipse cx="52" cy="64" rx="14" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 52 64)"/><g transform="translate(64 86)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(96 86)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="50" cy="104" r="6" fill="#ff7a59" opacity=".35"/><circle cx="110" cy="104" r="6" fill="#ff7a59" opacity=".35"/><path d="M73 108 Q80 116 87 108" stroke="#6b3a03" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text class="cr-letter" x="18" y="40" font-size="22" font-weight="800" fill="#ff6b35">A</text>
+<text class="cr-letter" x="122" y="34" font-size="22" font-weight="800" fill="#04a9ff">অ</text>
+<text class="cr-letter" x="138" y="78" font-size="16" font-weight="800" fill="#8b5cf6">文</text>
+</g>
+                  </svg>
+                </span>
+                <span class="ai-crew__name">Lingo</span>
+                <span class="ai-crew__role">Language AI</span>
               </a>
-            </div>
-          </div>
-
-          <!-- Mobile Compact AI Badges Row -->
-          <div class="flex md:hidden items-center justify-center gap-3 mt-9 flex-wrap">
-            <span class="w-11 h-11 rounded-full bg-[#0b1220] text-white flex items-center justify-center shadow-md"><i class="devicon-python-plain colored text-xl"></i></span>
-            <span class="w-11 h-11 rounded-full bg-[#0b1220] text-white flex items-center justify-center shadow-md"><i class="devicon-tensorflow-original colored text-xl"></i></span>
-            <span class="w-11 h-11 rounded-full bg-[#ff6b35] text-white flex items-center justify-center shadow-md"><i class="bi bi-robot"></i></span>
-            <span class="w-11 h-11 rounded-full bg-white border border-slate-200 flex items-center justify-center shadow-md"><i class="devicon-googlecloud-plain colored text-xl"></i></span>
-            <span class="w-11 h-11 rounded-full bg-[#04a9ff] text-white flex items-center justify-center shadow-md"><i class="bi bi-stars"></i></span>
-          </div>
+            </li>
+            <li class="ai-crew__cell" style="--bg: #d6f1ff; --y: 14px; --s: 0.92; --delay: -0.55s; --blink: 5.5s">
+              <a href="#services" class="ai-crew__item" data-service="svc-tab-6" aria-label="Oculo, Computer Vision: I read scans, documents and camera feeds. Explore this service">
+                <span class="ai-crew__tip" aria-hidden="true">I read scans, documents and camera feeds.</span>
+                <span class="ai-crew__bubble">
+                  <svg class="ai-crew__char ai-crew__char--oculo" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+<defs><radialGradient id="crg-vis" cx="35%" cy="25%" r="85%"><stop offset="0" stop-color="#c8f5ff"/><stop offset=".5" stop-color="#3cc4ff"/><stop offset="1" stop-color="#2b6ff2"/></radialGradient>
+<radialGradient id="crg-iris" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#8ef0ff"/><stop offset="1" stop-color="#1257c9"/></radialGradient></defs>
+<ellipse class="cr-shadow" cx="80" cy="150" rx="34" ry="6"/><g class="cr-body">
+<path d="M38 140 V88 C38 60 57 40 80 40 C103 40 122 60 122 88 V140 Q111 130 101 140 Q90 130 80 140 Q70 130 59 140 Q48 130 38 140Z" fill="url(#crg-vis)"/>
+<ellipse cx="58" cy="62" rx="13" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 58 62)"/>
+<circle class="cr-scan" cx="80" cy="86" r="31" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 7" opacity=".75"/>
+<g transform="translate(80 86)"><g class="cr-lid"><circle r="24" fill="#fff"/><g class="cr-pupil" data-max="9"><circle r="13" fill="url(#crg-iris)"/><circle r="6" fill="#0b1530"/><circle cx="3.5" cy="-4" r="2.6" fill="#fff"/></g></g></g>
+<circle cx="54" cy="118" r="6" fill="#ff7eb3" opacity=".35"/><circle cx="106" cy="118" r="6" fill="#ff7eb3" opacity=".35"/><path d="M75 122 Q80 130 85 122" stroke="#0b2a5c" stroke-width="3" fill="none" stroke-linecap="round"/>
+</g>
+                  </svg>
+                </span>
+                <span class="ai-crew__name">Oculo</span>
+                <span class="ai-crew__role">Computer Vision</span>
+              </a>
+            </li>
+            <li class="ai-crew__cell" style="--bg: #ffe0cc; --y: -2px; --s: 1; --delay: -1.10s; --blink: 6.8s">
+              <a href="#services" class="ai-crew__item" data-service="svc-tab-1" aria-label="Chatty, AI Chatbots: Hi! I answer questions from your own content. Explore this service">
+                <span class="ai-crew__tip" aria-hidden="true">Hi! I answer questions from your own content.</span>
+                <span class="ai-crew__bubble">
+                  <svg class="ai-crew__char ai-crew__char--chatty" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+<defs><radialGradient id="crg-chat" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#ffd9c2"/><stop offset=".5" stop-color="#ff8a5c"/><stop offset="1" stop-color="#e8467c"/></radialGradient></defs>
+<ellipse class="cr-shadow" cx="80" cy="150" rx="36" ry="6"/><g class="cr-body">
+<path d="M80 42 V24" stroke="#e8467c" stroke-width="4" stroke-linecap="round"/><circle class="cr-glow" cx="80" cy="20" r="7" fill="#ffd166"/>
+<path d="M28 96 C28 58 52 40 80 40 C108 40 132 58 132 96 C132 128 110 142 80 142 C50 142 28 128 28 96Z" fill="url(#crg-chat)"/>
+<ellipse cx="56" cy="62" rx="15" ry="8" fill="#fff" opacity=".55" transform="rotate(-28 56 62)"/><g transform="translate(64 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(96 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="50" cy="108" r="6" fill="#ff4f86" opacity=".35"/><circle cx="110" cy="108" r="6" fill="#ff4f86" opacity=".35"/><path d="M72 112 Q80 120 88 112" stroke="#4a1830" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-wave" d="M130 104 q14 -2 18 -16" stroke="#e8467c" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g class="cr-prop"><rect x="108" y="22" width="44" height="28" rx="13" fill="#fff"/><path d="M118 49 L113 59 L128 49Z" fill="#fff"/>
+<circle class="cr-dot" cx="120" cy="36" r="3.2" fill="#ff8a5c"/><circle class="cr-dot" cx="130" cy="36" r="3.2" fill="#ff8a5c"/><circle class="cr-dot" cx="140" cy="36" r="3.2" fill="#ff8a5c"/></g>
+</g>
+                  </svg>
+                </span>
+                <span class="ai-crew__name">Chatty</span>
+                <span class="ai-crew__role">AI Chatbots</span>
+              </a>
+            </li>
+            <li class="ai-crew__cell" style="--bg: #dde6ff; --y: -14px; --s: 1.1; --delay: -1.65s; --blink: 4.2s">
+              <a href="#services" class="ai-crew__item" data-service="svc-tab-8" aria-label="Bolt, Custom AI: I get built around how your business works. Explore this service">
+                <span class="ai-crew__tip" aria-hidden="true">I get built around how your business works.</span>
+                <span class="ai-crew__bubble">
+                  <svg class="ai-crew__char ai-crew__char--bolt" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+<defs><radialGradient id="crg-bot" cx="35%" cy="25%" r="85%"><stop offset="0" stop-color="#9fb8ff"/><stop offset=".55" stop-color="#4f7cff"/><stop offset="1" stop-color="#1e3a8a"/></radialGradient></defs>
+<ellipse class="cr-shadow" cx="80" cy="150" rx="34" ry="6"/><g class="cr-body">
+<path d="M80 40 V24" stroke="#4f7cff" stroke-width="4" stroke-linecap="round"/><circle class="cr-glow cr-glow--blue" cx="80" cy="20" r="6.5" fill="#ff6b35"/>
+<rect x="26" y="66" width="12" height="26" rx="6" fill="#3557d6"/><rect x="122" y="66" width="12" height="26" rx="6" fill="#3557d6"/>
+<rect x="56" y="112" width="48" height="30" rx="13" fill="url(#crg-bot)"/>
+<rect x="34" y="38" width="92" height="76" rx="26" fill="url(#crg-bot)"/>
+<ellipse cx="54" cy="52" rx="13" ry="6" fill="#fff" opacity=".55" transform="rotate(-18 54 52)"/>
+<rect x="44" y="52" width="72" height="50" rx="17" fill="#0b1530"/>
+<g transform="translate(80 74)"><g class="cr-lid"><rect x="-22" y="-12" width="44" height="24" fill="none"/><g class="cr-pupil" data-max="4"><rect x="-17" y="-9" width="11" height="15" rx="5.5" fill="#5ee7ff"/><rect x="6" y="-9" width="11" height="15" rx="5.5" fill="#5ee7ff"/></g></g></g>
+<path d="M72 92 Q80 98 88 92" stroke="#5ee7ff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<circle cx="80" cy="127" r="4" fill="#ffd166"/>
+</g>
+                  </svg>
+                </span>
+                <span class="ai-crew__name">Bolt</span>
+                <span class="ai-crew__role">Custom AI</span>
+              </a>
+            </li>
+            <li class="ai-crew__cell" style="--bg: #ece3ff; --y: -2px; --s: 1; --delay: -2.20s; --blink: 5.5s">
+              <a href="#services" class="ai-crew__item" data-service="svc-tab-2" aria-label="Nimbus, Generative AI: I draft, summarise and create on demand. Explore this service">
+                <span class="ai-crew__tip" aria-hidden="true">I draft, summarise and create on demand.</span>
+                <span class="ai-crew__bubble">
+                  <svg class="ai-crew__char ai-crew__char--nimbus" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+<defs><linearGradient id="crg-cloud" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8dcff"/><stop offset=".5" stop-color="#c9c2ff"/><stop offset="1" stop-color="#ffb3d9"/></linearGradient></defs>
+<ellipse class="cr-shadow" cx="80" cy="150" rx="42" ry="6"/><g class="cr-body">
+<path d="M36 130 A24 24 0 0 1 32 88 A28 28 0 0 1 70 58 A32 32 0 0 1 124 72 A26 26 0 0 1 128 130 C110 138 54 138 36 130Z" fill="url(#crg-cloud)"/>
+<ellipse cx="62" cy="74" rx="16" ry="7" fill="#fff" opacity=".55" transform="rotate(-20 62 74)"/><g transform="translate(66 102)"><g class="cr-lid"><ellipse rx="9" ry="11" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="4.5"><circle r="5" fill="#1b1f3b"/><circle cx="1.8" cy="-2.2" r="1.8" fill="#fff"/></g></g></g><g transform="translate(94 102)"><g class="cr-lid"><ellipse rx="9" ry="11" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="4.5"><circle r="5" fill="#1b1f3b"/><circle cx="1.8" cy="-2.2" r="1.8" fill="#fff"/></g></g></g><circle cx="54" cy="116" r="6" fill="#ff6fae" opacity=".35"/><circle cx="106" cy="116" r="6" fill="#ff6fae" opacity=".35"/><path d="M74 118 Q80 126 86 118" stroke="#3b2a6b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-spark" transform="translate(30 46) scale(1)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ffd166"/><path class="cr-spark" transform="translate(136 40) scale(0.8)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ff8ac0"/><path class="cr-spark" transform="translate(144 96) scale(0.6)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#8fd3ff"/>
+</g>
+                  </svg>
+                </span>
+                <span class="ai-crew__name">Nimbus</span>
+                <span class="ai-crew__role">Generative AI</span>
+              </a>
+            </li>
+            <li class="ai-crew__cell" style="--bg: #d6f7e8; --y: 14px; --s: 0.92; --delay: -2.75s; --blink: 6.8s">
+              <a href="#services" class="ai-crew__item" data-service="svc-tab-5" aria-label="Graphy, Predictive Analytics: I forecast demand, cash flow and churn. Explore this service">
+                <span class="ai-crew__tip" aria-hidden="true">I forecast demand, cash flow and churn.</span>
+                <span class="ai-crew__bubble">
+                  <svg class="ai-crew__char ai-crew__char--graphy" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+<defs><radialGradient id="crg-ml" cx="35%" cy="25%" r="85%"><stop offset="0" stop-color="#d4ffec"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#0e9f6e"/></radialGradient></defs>
+<ellipse class="cr-shadow" cx="80" cy="150" rx="40" ry="6"/><g class="cr-body">
+<rect x="32" y="48" width="92" height="92" rx="32" fill="url(#crg-ml)"/>
+<ellipse cx="56" cy="66" rx="14" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 56 66)"/><g transform="translate(64 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(94 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="50" cy="108" r="6" fill="#ff7a9c" opacity=".35"/><circle cx="110" cy="108" r="6" fill="#ff7a9c" opacity=".35"/><path d="M73 112 Q80 120 87 112" stroke="#064e3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g class="cr-prop"><rect x="104" y="12" width="48" height="38" rx="9" fill="#fff"/>
+<rect class="cr-bar" x="112" y="32" width="7" height="12" rx="2" fill="#34d399"/><rect class="cr-bar" x="123" y="26" width="7" height="18" rx="2" fill="#04a9ff"/><rect class="cr-bar" x="134" y="19" width="7" height="25" rx="2" fill="#ff6b35"/></g>
+<path d="M124 112 q14 -6 14 -26" stroke="#0e9f6e" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g>
+                  </svg>
+                </span>
+                <span class="ai-crew__name">Graphy</span>
+                <span class="ai-crew__role">Predictive Analytics</span>
+              </a>
+            </li>
+            <li class="ai-crew__cell" style="--bg: #efe2ff; --y: 34px; --s: 0.84; --delay: -3.30s; --blink: 4.2s">
+              <a href="#services" class="ai-crew__item" data-service="svc-tab-4" aria-label="Gizmo, Automation: I take repetitive workflows off your plate. Explore this service">
+                <span class="ai-crew__tip" aria-hidden="true">I take repetitive workflows off your plate.</span>
+                <span class="ai-crew__bubble">
+                  <svg class="ai-crew__char ai-crew__char--gizmo" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+<defs><radialGradient id="crg-auto" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#ead8ff"/><stop offset=".5" stop-color="#a66bff"/><stop offset="1" stop-color="#6b3fe0"/></radialGradient></defs>
+<ellipse class="cr-shadow" cx="80" cy="150" rx="38" ry="6"/><g class="cr-body">
+<circle class="cr-gear" cx="80" cy="64" r="34" fill="none" stroke="#c9a8ff" stroke-width="13" stroke-dasharray="9 7"/>
+<circle cx="80" cy="64" r="24" fill="#efe4ff"/>
+<path d="M32 104 C32 72 54 54 80 54 C106 54 128 72 128 104 C128 132 108 144 80 144 C52 144 32 132 32 104Z" fill="url(#crg-auto)"/>
+<ellipse cx="58" cy="74" rx="13" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 58 74)"/><g transform="translate(66 100)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(94 100)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="52" cy="118" r="6" fill="#ff7ab8" opacity=".35"/><circle cx="108" cy="118" r="6" fill="#ff7ab8" opacity=".35"/><path d="M74 122 Q80 130 86 122" stroke="#2e1065" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-wave" d="M126 112 q16 -6 18 -24" stroke="#6b3fe0" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g>
+                  </svg>
+                </span>
+                <span class="ai-crew__name">Gizmo</span>
+                <span class="ai-crew__role">Automation</span>
+              </a>
+            </li>
+          </ul>
         </div>
+
+        <svg class="ai-hero__curve" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80 C 360 10, 1080 10, 1440 80 Z" fill="#ffffff"/></svg>
       </section>
 
-      <!-- 2. Core AI Capabilities Grid -->
-      <section class="py-14 sm:py-16 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-center max-w-2xl mx-auto mb-12">
-            <div class="inline-flex items-center gap-2.5 mb-3.5">
-              <span
-                class="px-3 py-1 rounded-md bg-[#04a9ff] text-white text-sm font-bold leading-none shadow-xs shadow-[#04a9ff]/30"
-                >Capabilities</span
-              >
-              <span
-                class="text-slate-600 text-base sm:text-lg font-semibold tracking-tight"
-                >What We Engineer</span
-              >
+      <!-- ===================== 02 · ABOUT ===================== -->
+      <section id="about-ai" class="ai-section ai-about" aria-labelledby="about-title">
+        <div class="ai-container ai-about__layout">
+          <figure class="ai-about__media" data-reveal="left">
+            <div class="ai-about__photo">
+              <picture>
+                <source type="image/webp" srcset="assets/Image/ai-enterprise-visual-800.webp 800w, assets/Image/ai-enterprise-visual.webp 1376w" sizes="(min-width: 1024px) 540px, 92vw" />
+                <img src="assets/Image/ai-enterprise-visual.jpg" alt="Analyst reviewing an AI model visualisation on a transparent display in a modern office" width="1376" height="768" loading="lazy" decoding="async" data-fallback />
+              </picture>
+              <span class="ai-about__live" aria-hidden="true"><i></i>AI inside your ERP</span>
             </div>
-            <h2
-              class="text-3xl sm:text-4xl font-extrabold text-pt-navy tracking-tight leading-tight"
-            >
-              AI Solutions We <span class="pt-text-gradient">Architect &amp; Deploy</span>
+            <figcaption class="ai-about__badge">
+              <span class="ai-about__bot" aria-hidden="true"><svg class="cr-mini" viewBox="0 0 160 160" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="34" ry="6"/><g class="cr-body">
+<path d="M80 40 V24" stroke="#4f7cff" stroke-width="4" stroke-linecap="round"/><circle class="cr-glow cr-glow--blue" cx="80" cy="20" r="6.5" fill="#ff6b35"/>
+<rect x="26" y="66" width="12" height="26" rx="6" fill="#3557d6"/><rect x="122" y="66" width="12" height="26" rx="6" fill="#3557d6"/>
+<rect x="56" y="112" width="48" height="30" rx="13" fill="url(#crg-bot)"/>
+<rect x="34" y="38" width="92" height="76" rx="26" fill="url(#crg-bot)"/>
+<ellipse cx="54" cy="52" rx="13" ry="6" fill="#fff" opacity=".55" transform="rotate(-18 54 52)"/>
+<rect x="44" y="52" width="72" height="50" rx="17" fill="#0b1530"/>
+<g transform="translate(80 74)"><g class="cr-lid"><rect x="-22" y="-12" width="44" height="24" fill="none"/><g class="cr-pupil" data-max="4"><rect x="-17" y="-9" width="11" height="15" rx="5.5" fill="#5ee7ff"/><rect x="6" y="-9" width="11" height="15" rx="5.5" fill="#5ee7ff"/></g></g></g>
+<path d="M72 92 Q80 98 88 92" stroke="#5ee7ff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<circle cx="80" cy="127" r="4" fill="#ffd166"/>
+</g></svg></span>
+              <span><b>Built into your workflow</b>Not another app to learn.</span>
+            </figcaption>
+          </figure>
+
+          <div class="ai-about__copy">
+            <p class="ai-eyebrow" data-reveal><span class="ai-eyebrow__pill">About</span><span class="ai-eyebrow__text">Our Approach to AI</span></p>
+            <h2 id="about-title" class="ai-h2" data-reveal style="--d: 80ms">
+              We build AI <em>into your operations.</em>
             </h2>
-          </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Card 1 -->
-            <div
-              class="bg-[#f8fbff]/70 hover:bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 shadow-[0_2px_10px_rgba(15,23,42,0.03)] hover:shadow-md hover:border-[#04a9ff]/40 transition-all duration-200"
-            >
-              <div
-                class="w-11 h-11 rounded-xl bg-[#eff6ff] text-[#04a9ff] flex items-center justify-center text-lg mb-5"
-              >
-                <i class="bi bi-chat-square-quote"></i>
-              </div>
-              <h3 class="text-base sm:text-[17px] font-bold text-pt-navy mb-2">
-                Custom LLM &amp; RAG Copilots
-              </h3>
-              <p class="text-xs sm:text-[13.5px] text-slate-500 leading-relaxed">
-                Private enterprise assistants trained on your internal SOPs, contracts, and databases with verifiable source citations.
-              </p>
-            </div>
-
-            <!-- Card 2 -->
-            <div
-              class="bg-[#f8fbff]/70 hover:bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 shadow-[0_2px_10px_rgba(15,23,42,0.03)] hover:shadow-md hover:border-[#04a9ff]/40 transition-all duration-200"
-            >
-              <div
-                class="w-11 h-11 rounded-xl bg-[#eff6ff] text-[#04a9ff] flex items-center justify-center text-lg mb-5"
-              >
-                <i class="bi bi-graph-up-arrow"></i>
-              </div>
-              <h3 class="text-base sm:text-[17px] font-bold text-pt-navy mb-2">
-                Predictive Analytics &amp; Forecasting
-              </h3>
-              <p class="text-xs sm:text-[13.5px] text-slate-500 leading-relaxed">
-                Machine learning models for inventory demand forecasting, customer churn prediction, and dynamic pricing.
-              </p>
-            </div>
-
-            <!-- Card 3 -->
-            <div
-              class="bg-[#f8fbff]/70 hover:bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 shadow-[0_2px_10px_rgba(15,23,42,0.03)] hover:shadow-md hover:border-[#04a9ff]/40 transition-all duration-200"
-            >
-              <div
-                class="w-11 h-11 rounded-xl bg-[#eff6ff] text-[#04a9ff] flex items-center justify-center text-lg mb-5"
-              >
-                <i class="bi bi-eye"></i>
-              </div>
-              <h3 class="text-base sm:text-[17px] font-bold text-pt-navy mb-2">
-                Computer Vision &amp; Document OCR
-              </h3>
-              <p class="text-xs sm:text-[13.5px] text-slate-500 leading-relaxed">
-                Automated invoice extraction, digital KYC ID verification, and visual quality inspection pipelines.
-              </p>
-            </div>
-
-            <!-- Card 4 -->
-            <div
-              class="bg-[#f8fbff]/70 hover:bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 shadow-[0_2px_10px_rgba(15,23,42,0.03)] hover:shadow-md hover:border-[#04a9ff]/40 transition-all duration-200"
-            >
-              <div
-                class="w-11 h-11 rounded-xl bg-[#eff6ff] text-[#04a9ff] flex items-center justify-center text-lg mb-5"
-              >
-                <i class="bi bi-diagram-3"></i>
-              </div>
-              <h3 class="text-base sm:text-[17px] font-bold text-pt-navy mb-2">
-                AI Workflow &amp; Agent Automation
-              </h3>
-              <p class="text-xs sm:text-[13.5px] text-slate-500 leading-relaxed">
-                Autonomous multi-step agents connected to your ERP, CRM, email, and ticketing systems with human-in-the-loop approvals.
-              </p>
-            </div>
-
-            <!-- Card 5 -->
-            <div
-              class="bg-[#f8fbff]/70 hover:bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 shadow-[0_2px_10px_rgba(15,23,42,0.03)] hover:shadow-md hover:border-[#04a9ff]/40 transition-all duration-200"
-            >
-              <div
-                class="w-11 h-11 rounded-xl bg-[#eff6ff] text-[#04a9ff] flex items-center justify-center text-lg mb-5"
-              >
-                <i class="bi bi-mic"></i>
-              </div>
-              <h3 class="text-base sm:text-[17px] font-bold text-pt-navy mb-2">
-                Conversational &amp; Voice AI
-              </h3>
-              <p class="text-xs sm:text-[13.5px] text-slate-500 leading-relaxed">
-                24/7 bilingual (English &amp; Bangla) customer support bots across web chat, WhatsApp, and voice channels.
-              </p>
-            </div>
-
-            <!-- Card 6 -->
-            <div
-              class="bg-[#f8fbff]/70 hover:bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 shadow-[0_2px_10px_rgba(15,23,42,0.03)] hover:shadow-md hover:border-[#04a9ff]/40 transition-all duration-200"
-            >
-              <div
-                class="w-11 h-11 rounded-xl bg-[#eff6ff] text-[#04a9ff] flex items-center justify-center text-lg mb-5"
-              >
-                <i class="bi bi-shield-lock"></i>
-              </div>
-              <h3 class="text-base sm:text-[17px] font-bold text-pt-navy mb-2">
-                Private Cloud &amp; MLOps Governance
-              </h3>
-              <p class="text-xs sm:text-[13.5px] text-slate-500 leading-relaxed">
-                Self-hosted VPC deployment, prompt-injection guardrails, evaluation pipelines, and cost optimization.
-              </p>
-            </div>
+            <p class="ai-lead" data-reveal style="--d: 140ms">
+              As a full-cycle software company, we start from the business
+              problem and the data you already have, then ship AI inside the
+              tools your team uses every day.
+            </p>
+            <ul class="ai-about__list" data-reveal style="--d: 200ms">
+              <li><span class="ai-about__icon"><i class="bi bi-lightning-charge" aria-hidden="true"></i></span><div><h3>Productivity</h3><p>Less manual reading, sorting and drafting.</p></div></li>
+              <li><span class="ai-about__icon"><i class="bi bi-arrow-repeat" aria-hidden="true"></i></span><div><h3>Efficiency</h3><p>Workflows that run across your systems.</p></div></li>
+              <li><span class="ai-about__icon"><i class="bi bi-compass" aria-hidden="true"></i></span><div><h3>Better decisions</h3><p>Forecasts and answers from your own data.</p></div></li>
+              <li><span class="ai-about__icon"><i class="bi bi-lightbulb" aria-hidden="true"></i></span><div><h3>Innovation</h3><p>New AI features on platforms you already own.</p></div></li>
+            </ul>
+            <a href="#process" class="ai-link-arrow ai-about__more" data-reveal style="--d: 260ms">See how we work <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
           </div>
         </div>
       </section>
 
-      <!-- 3. AI Solutions Built Around Your Industry (Visual Image + AI Console Split) -->
-      <section id="ai-use-cases" class="py-14 sm:py-16 bg-[#f8fbff]">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="text-center max-w-2xl mx-auto mb-10">
-            <div class="inline-flex items-center gap-2.5 mb-3.5">
-              <span
-                class="px-3 py-1 rounded-md bg-[#04a9ff] text-white text-sm font-bold leading-none shadow-xs shadow-[#04a9ff]/30"
-                >Industry AI</span
-              >
-              <span
-                class="text-slate-600 text-base sm:text-lg font-semibold tracking-tight"
-                >Domain Solutions</span
-              >
-            </div>
-            <h2
-              class="text-3xl sm:text-4xl font-extrabold text-pt-navy tracking-tight leading-tight"
-            >
-              AI Solutions Built Around
-              <span class="pt-text-gradient">Your Industry</span>
-            </h2>
-          </div>
-
-          <!-- Horizontal Industry Selector Pills -->
-          <div class="flex flex-wrap items-center justify-center gap-2.5 mb-8" id="ai-ind-tabs">
-            <button
-              type="button"
-              data-ind-tab="healthcare"
-              class="ai-ind-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-[#04a9ff] text-white shadow-md shadow-[#04a9ff]/25 transition-all cursor-pointer"
-            >
-              <i class="bi bi-heart-pulse"></i>
-              <span>Healthcare</span>
-            </button>
-            <button
-              type="button"
-              data-ind-tab="fintech"
-              class="ai-ind-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-[#04a9ff]/40 transition-all cursor-pointer"
-            >
-              <i class="bi bi-bank"></i>
-              <span>FinTech</span>
-            </button>
-            <button
-              type="button"
-              data-ind-tab="ecommerce"
-              class="ai-ind-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-[#04a9ff]/40 transition-all cursor-pointer"
-            >
-              <i class="bi bi-cart-check"></i>
-              <span>E-Commerce</span>
-            </button>
-            <button
-              type="button"
-              data-ind-tab="edtech"
-              class="ai-ind-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-[#04a9ff]/40 transition-all cursor-pointer"
-            >
-              <i class="bi bi-mortarboard"></i>
-              <span>EdTech</span>
-            </button>
-            <button
-              type="button"
-              data-ind-tab="logistics"
-              class="ai-ind-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-[#04a9ff]/40 transition-all cursor-pointer"
-            >
-              <i class="bi bi-truck"></i>
-              <span>Logistics</span>
-            </button>
-            <button
-              type="button"
-              data-ind-tab="realestate"
-              class="ai-ind-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-[#04a9ff]/40 transition-all cursor-pointer"
-            >
-              <i class="bi bi-buildings"></i>
-              <span>Real Estate</span>
-            </button>
-          </div>
-
-          <!-- Unified Showcase Card (Left Image + Right AI Details & Live Prompt) -->
-          <div class="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-8 lg:p-10 shadow-[0_12px_36px_rgba(15,23,42,0.04)]">
-            <!-- Panel 1: Healthcare -->
-            <div data-ind-panel="healthcare" class="ai-ind-panel grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div class="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-900">
-                <img src="assets/Image/Products/Health.jpg" alt="Healthcare AI Platform" class="w-full h-[260px] sm:h-[340px] object-cover object-top" />
-                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#021024]/90 via-[#021024]/45 to-transparent pointer-events-none"></div>
-                <div class="absolute inset-x-4 bottom-4 grid grid-cols-2 gap-3">
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-[#38bdf8]">65%</div>
-                    <div class="text-[11px] text-slate-200">Faster Patient Intake</div>
-                  </div>
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-emerald-400">100%</div>
-                    <div class="text-[11px] text-slate-200">HIPAA Isolated VPC</div>
-                  </div>
-                </div>
-              </div>
-              <div class="lg:col-span-6 space-y-5">
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#eff6ff] text-[#04a9ff] text-xs font-bold uppercase tracking-wider">
-                  <i class="bi bi-heart-pulse"></i> Healthcare &amp; MedTech AI
-                </span>
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-pt-navy leading-snug">
-                  Clinical Triage, EHR Summaries &amp; Patient Copilots
-                </h3>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Reduce physician burnout and streamline hospital intake with HIPAA-isolated LLMs that summarize patient histories and extract lab reports via OCR.
-                </p>
-                <div class="rounded-2xl bg-[#071e3d] text-white p-4 space-y-2.5 font-mono text-xs">
-                  <div class="flex items-start gap-2 text-slate-300">
-                    <span class="px-2 py-0.5 rounded bg-[#04a9ff]/20 text-[#38bdf8] font-bold shrink-0">PROMPT</span>
-                    <span>&ldquo;Summarize patient #402 lab results &amp; flag anomalies.&rdquo;</span>
-                  </div>
-                  <div class="flex items-start gap-2 text-emerald-300 border-t border-white/10 pt-2.5">
-                    <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold shrink-0">AI</span>
-                    <span>HbA1c elevated (7.4%). Flagged for follow-up. EHR synced in 1.2s.</span>
-                  </div>
-                </div>
-                <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#04a9ff] hover:bg-[#0096e6] text-white text-xs sm:text-sm font-bold shadow-md shadow-[#04a9ff]/25 transition-all">
-                  <span>Request Healthcare AI Demo</span>
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-
-            <!-- Panel 2: FinTech -->
-            <div data-ind-panel="fintech" class="ai-ind-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div class="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-900">
-                <img src="assets/Image/Products/crm-sy.jpg" alt="FinTech &amp; Risk AI Platform" class="w-full h-[260px] sm:h-[340px] object-cover object-top" />
-                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#021024]/90 via-[#021024]/45 to-transparent pointer-events-none"></div>
-                <div class="absolute inset-x-4 bottom-4 grid grid-cols-2 gap-3">
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-[#38bdf8]">99.4%</div>
-                    <div class="text-[11px] text-slate-200">Fraud Precision</div>
-                  </div>
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-[#ff6b35]">&lt; 15s</div>
-                    <div class="text-[11px] text-slate-200">KYC Onboarding</div>
-                  </div>
-                </div>
-              </div>
-              <div class="lg:col-span-6 space-y-5">
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#eff6ff] text-[#04a9ff] text-xs font-bold uppercase tracking-wider">
-                  <i class="bi bi-bank"></i> FinTech &amp; Banking AI
-                </span>
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-pt-navy leading-snug">
-                  Real-Time Fraud Detection &amp; Automated KYC
-                </h3>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Protect digital wallets and lending platforms with sub-second anomaly scoring, automated NID/passport OCR, and AI risk underwriting.
-                </p>
-                <div class="rounded-2xl bg-[#071e3d] text-white p-4 space-y-2.5 font-mono text-xs">
-                  <div class="flex items-start gap-2 text-slate-300">
-                    <span class="px-2 py-0.5 rounded bg-[#04a9ff]/20 text-[#38bdf8] font-bold shrink-0">STREAM</span>
-                    <span>Evaluating TXN #99418 &bull; Velocity &amp; device fingerprint</span>
-                  </div>
-                  <div class="flex items-start gap-2 text-[#ff6b35] border-t border-white/10 pt-2.5">
-                    <span class="px-2 py-0.5 rounded bg-[#ff6b35]/20 text-[#ff6b35] font-bold shrink-0">RISK AI</span>
-                    <span>Risk Score: 0.92 (High). Step-up biometric OTP triggered in 38ms.</span>
-                  </div>
-                </div>
-                <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#04a9ff] hover:bg-[#0096e6] text-white text-xs sm:text-sm font-bold shadow-md shadow-[#04a9ff]/25 transition-all">
-                  <span>Request FinTech AI Demo</span>
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-
-            <!-- Panel 3: E-Commerce -->
-            <div data-ind-panel="ecommerce" class="ai-ind-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div class="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-900">
-                <img src="assets/Image/Products/ecommerce.webp" alt="E-Commerce Retail AI Platform" class="w-full h-[260px] sm:h-[340px] object-cover object-top" />
-                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#021024]/90 via-[#021024]/45 to-transparent pointer-events-none"></div>
-                <div class="absolute inset-x-4 bottom-4 grid grid-cols-2 gap-3">
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-[#ff6b35]">+32%</div>
-                    <div class="text-[11px] text-slate-200">Cart Conversion</div>
-                  </div>
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-[#38bdf8]">78%</div>
-                    <div class="text-[11px] text-slate-200">Chats Automated</div>
-                  </div>
-                </div>
-              </div>
-              <div class="lg:col-span-6 space-y-5">
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#fff4ef] text-[#ff6b35] text-xs font-bold uppercase tracking-wider">
-                  <i class="bi bi-cart-check"></i> E-Commerce &amp; Retail AI
-                </span>
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-pt-navy leading-snug">
-                  Semantic Search, Shopping Copilots &amp; Stock AI
-                </h3>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Boost checkout conversion with natural-language product discovery, WhatsApp shopping bots, and ML inventory demand forecasting.
-                </p>
-                <div class="rounded-2xl bg-[#071e3d] text-white p-4 space-y-2.5 font-mono text-xs">
-                  <div class="flex items-start gap-2 text-slate-300">
-                    <span class="px-2 py-0.5 rounded bg-[#04a9ff]/20 text-[#38bdf8] font-bold shrink-0">QUERY</span>
-                    <span>&ldquo;Breathable running shoes under $80, size 42, Dhaka.&rdquo;</span>
-                  </div>
-                  <div class="flex items-start gap-2 text-emerald-300 border-t border-white/10 pt-2.5">
-                    <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold shrink-0">AI</span>
-                    <span>4 in-stock SKUs matched via vectors. Express delivery: Tomorrow.</span>
-                  </div>
-                </div>
-                <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#04a9ff] hover:bg-[#0096e6] text-white text-xs sm:text-sm font-bold shadow-md shadow-[#04a9ff]/25 transition-all">
-                  <span>Request Retail AI Demo</span>
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-
-            <!-- Panel 4: EdTech -->
-            <div data-ind-panel="edtech" class="ai-ind-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div class="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-900">
-                <img src="assets/Image/Products/school.webp" alt="EdTech &amp; Smart Campus AI" class="w-full h-[260px] sm:h-[340px] object-cover object-top" />
-                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#021024]/90 via-[#021024]/45 to-transparent pointer-events-none"></div>
-                <div class="absolute inset-x-4 bottom-4 grid grid-cols-2 gap-3">
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-emerald-400">50%</div>
-                    <div class="text-[11px] text-slate-200">Less Grading Time</div>
-                  </div>
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-[#38bdf8]">24/7</div>
-                    <div class="text-[11px] text-slate-200">AI Campus Support</div>
-                  </div>
-                </div>
-              </div>
-              <div class="lg:col-span-6 space-y-5">
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-600 text-xs font-bold uppercase tracking-wider">
-                  <i class="bi bi-mortarboard"></i> EdTech &amp; Smart Campus AI
-                </span>
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-pt-navy leading-snug">
-                  24/7 AI Study Tutors &amp; Campus Admission Bots
-                </h3>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Empower schools and universities with syllabus-grounded AI tutors, automated rubric grading, and instant admission inquiry assistants.
-                </p>
-                <div class="rounded-2xl bg-[#071e3d] text-white p-4 space-y-2.5 font-mono text-xs">
-                  <div class="flex items-start gap-2 text-slate-300">
-                    <span class="px-2 py-0.5 rounded bg-[#04a9ff]/20 text-[#38bdf8] font-bold shrink-0">STUDENT</span>
-                    <span>&ldquo;Explain Newton&rsquo;s 2nd law with a Chapter 4 example.&rdquo;</span>
-                  </div>
-                  <div class="flex items-start gap-2 text-emerald-300 border-t border-white/10 pt-2.5">
-                    <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold shrink-0">TUTOR</span>
-                    <span>Grounded in Physics 101 PDF: Step-by-step F=ma breakdown + quiz ready.</span>
-                  </div>
-                </div>
-                <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#04a9ff] hover:bg-[#0096e6] text-white text-xs sm:text-sm font-bold shadow-md shadow-[#04a9ff]/25 transition-all">
-                  <span>Request EdTech AI Demo</span>
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-
-            <!-- Panel 5: Logistics -->
-            <div data-ind-panel="logistics" class="ai-ind-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div class="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-900">
-                <img src="assets/Image/Products/inventory.webp" alt="Logistics &amp; Fleet AI Platform" class="w-full h-[260px] sm:h-[340px] object-cover object-top" />
-                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#021024]/90 via-[#021024]/45 to-transparent pointer-events-none"></div>
-                <div class="absolute inset-x-4 bottom-4 grid grid-cols-2 gap-3">
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-[#38bdf8]">28%</div>
-                    <div class="text-[11px] text-slate-200">Lower Fuel Cost</div>
-                  </div>
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-[#ff6b35]">5x</div>
-                    <div class="text-[11px] text-slate-200">Faster Waybill OCR</div>
-                  </div>
-                </div>
-              </div>
-              <div class="lg:col-span-6 space-y-5">
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#eff6ff] text-[#04a9ff] text-xs font-bold uppercase tracking-wider">
-                  <i class="bi bi-truck"></i> Logistics &amp; Fleet AI
-                </span>
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-pt-navy leading-snug">
-                  Dynamic Route Optimization &amp; Freight OCR
-                </h3>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Cut fleet fuel costs and automate waybill entry with ML delivery routing, predictive vehicle maintenance, and customs document OCR.
-                </p>
-                <div class="rounded-2xl bg-[#071e3d] text-white p-4 space-y-2.5 font-mono text-xs">
-                  <div class="flex items-start gap-2 text-slate-300">
-                    <span class="px-2 py-0.5 rounded bg-[#04a9ff]/20 text-[#38bdf8] font-bold shrink-0">DISPATCH</span>
-                    <span>Optimizing 48 stops across 6 trucks (live traffic + load).</span>
-                  </div>
-                  <div class="flex items-start gap-2 text-emerald-300 border-t border-white/10 pt-2.5">
-                    <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold shrink-0">ROUTE AI</span>
-                    <span>Routes recalculated: -28% distance &amp; 98.5% on-time delivery.</span>
-                  </div>
-                </div>
-                <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#04a9ff] hover:bg-[#0096e6] text-white text-xs sm:text-sm font-bold shadow-md shadow-[#04a9ff]/25 transition-all">
-                  <span>Request Logistics AI Demo</span>
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-
-            <!-- Panel 6: Real Estate -->
-            <div data-ind-panel="realestate" class="ai-ind-panel hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <div class="lg:col-span-6 relative rounded-2xl overflow-hidden border border-slate-200/80 bg-slate-900">
-                <img src="assets/Image/Products/Campos.jpg" alt="Real Estate &amp; PropTech AI" class="w-full h-[260px] sm:h-[340px] object-cover object-top" />
-                <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#021024]/90 via-[#021024]/45 to-transparent pointer-events-none"></div>
-                <div class="absolute inset-x-4 bottom-4 grid grid-cols-2 gap-3">
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-[#ff6b35]">3x</div>
-                    <div class="text-[11px] text-slate-200">Faster Lead Closing</div>
-                  </div>
-                  <div class="rounded-xl bg-white/10 backdrop-blur-md border border-white/15 px-3.5 py-2.5 text-white">
-                    <div class="text-lg font-extrabold text-[#38bdf8]">90%</div>
-                    <div class="text-[11px] text-slate-200">Faster Lease Review</div>
-                  </div>
-                </div>
-              </div>
-              <div class="lg:col-span-6 space-y-5">
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#fff4ef] text-[#ff6b35] text-xs font-bold uppercase tracking-wider">
-                  <i class="bi bi-buildings"></i> Real Estate &amp; PropTech AI
-                </span>
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-pt-navy leading-snug">
-                  AI Lead Qualification, Valuation &amp; Lease Copilots
-                </h3>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Convert more property inquiries with 24/7 viewing-scheduler bots, automated lease OCR extraction, and predictive price-trend analytics.
-                </p>
-                <div class="rounded-2xl bg-[#071e3d] text-white p-4 space-y-2.5 font-mono text-xs">
-                  <div class="flex items-start gap-2 text-slate-300">
-                    <span class="px-2 py-0.5 rounded bg-[#04a9ff]/20 text-[#38bdf8] font-bold shrink-0">BUYER</span>
-                    <span>&ldquo;3-bed apartment near Gulshan, budget $250k, ready to move.&rdquo;</span>
-                  </div>
-                  <div class="flex items-start gap-2 text-emerald-300 border-t border-white/10 pt-2.5">
-                    <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold shrink-0">PROP AI</span>
-                    <span>3 verified listings matched. Viewing slot booked in CRM.</span>
-                  </div>
-                </div>
-                <a href="contact.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#04a9ff] hover:bg-[#0096e6] text-white text-xs sm:text-sm font-bold shadow-md shadow-[#04a9ff]/25 transition-all">
-                  <span>Request PropTech AI Demo</span>
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 4. Why Choose PeopleNTech AI -->
-      <section class="py-14 sm:py-16 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-            <div class="lg:col-span-6 space-y-6">
-              <div>
-                <div class="inline-flex items-center gap-2.5 mb-3">
-                  <span
-                    class="px-3 py-1 rounded-md bg-[#04a9ff] text-white text-sm font-bold leading-none shadow-xs shadow-[#04a9ff]/30"
-                    >Why PeopleNTech</span
-                  >
-                  <span class="text-slate-600 text-base sm:text-lg font-semibold tracking-tight">
-                    AI Governance
-                  </span>
-                </div>
-                <h2 class="text-3xl sm:text-4xl font-extrabold text-pt-navy tracking-tight leading-tight">
-                  Why Choose <span class="pt-text-gradient">Our AI Team</span>
-                </h2>
-              </div>
-
-              <ul class="space-y-4">
-                <li class="flex items-start gap-3.5">
-                  <span class="w-7 h-7 rounded-full bg-[#eff6ff] border border-[#04a9ff]/25 text-[#04a9ff] flex items-center justify-center text-sm shrink-0 mt-0.5">
-                    <i class="bi bi-check-lg"></i>
-                  </span>
-                  <span class="text-sm sm:text-base font-medium text-slate-700">
-                    100% private data isolation — your data never trains public models
-                  </span>
-                </li>
-                <li class="flex items-start gap-3.5">
-                  <span class="w-7 h-7 rounded-full bg-[#eff6ff] border border-[#04a9ff]/25 text-[#04a9ff] flex items-center justify-center text-sm shrink-0 mt-0.5">
-                    <i class="bi bi-check-lg"></i>
-                  </span>
-                  <span class="text-sm sm:text-base font-medium text-slate-700">
-                    Strict RAG grounding &amp; automated evaluation to prevent hallucinations
-                  </span>
-                </li>
-                <li class="flex items-start gap-3.5">
-                  <span class="w-7 h-7 rounded-full bg-[#eff6ff] border border-[#04a9ff]/25 text-[#04a9ff] flex items-center justify-center text-sm shrink-0 mt-0.5">
-                    <i class="bi bi-check-lg"></i>
-                  </span>
-                  <span class="text-sm sm:text-base font-medium text-slate-700">
-                    Seamless integration with your existing ERP, CRM, and SQL databases
-                  </span>
-                </li>
-                <li class="flex items-start gap-3.5">
-                  <span class="w-7 h-7 rounded-full bg-[#eff6ff] border border-[#04a9ff]/25 text-[#04a9ff] flex items-center justify-center text-sm shrink-0 mt-0.5">
-                    <i class="bi bi-check-lg"></i>
-                  </span>
-                  <span class="text-sm sm:text-base font-medium text-slate-700">
-                    Full IP &amp; source code ownership with transparent sprint delivery
-                  </span>
-                </li>
-              </ul>
-            </div>
-
-            <!-- Right Column: Custom AI Visual Showcase + Floating Governance Badges -->
-            <div class="lg:col-span-6 relative">
-              <div
-                class="rounded-3xl overflow-hidden border border-slate-200/90 shadow-[0_20px_50px_rgba(15,23,42,0.10)] bg-[#021024] relative"
-              >
-                <img
-                  src="assets/Image/ai-enterprise-visual.jpg"
-                  alt="PeopleNTech Enterprise AI Engineering &amp; Neural Interface"
-                  class="w-full h-[300px] sm:h-[380px] object-cover object-center"
-                />
-                <!-- Subtle Bottom Gradient Overlay for Floating Badges -->
-                <div
-                  class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#021024]/90 via-[#021024]/45 to-transparent pointer-events-none"
-                ></div>
-
-                <!-- Top-Left Governance Pill -->
-                <div
-                  class="absolute top-4 left-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#021024]/80 backdrop-blur-md border border-white/15 text-xs font-semibold text-[#38bdf8]"
-                >
-                  <i class="bi bi-shield-check"></i>
-                  <span>USA Governance &bull; Dhaka AI Lab</span>
-                </div>
-
-                <!-- Bottom Overlaid 3-Metric Glass Strip -->
-                <div class="absolute inset-x-4 bottom-4 grid grid-cols-3 gap-2.5">
-                  <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-3 text-center">
-                    <div class="text-base sm:text-lg font-extrabold text-[#38bdf8]">2 Weeks</div>
-                    <div class="text-[10px] sm:text-[11px] text-slate-200">Rapid AI PoC</div>
-                  </div>
-                  <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-3 text-center">
-                    <div class="text-base sm:text-lg font-extrabold text-white">100%</div>
-                    <div class="text-[10px] sm:text-[11px] text-slate-200">Private VPC &amp; IP</div>
-                  </div>
-                  <div class="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-3 text-center">
-                    <div class="text-base sm:text-lg font-extrabold text-[#ff6b35]">99.9%</div>
-                    <div class="text-[10px] sm:text-[11px] text-slate-200">Uptime SLA</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 5. Bottom Consultation CTA Banner (Matching about.html) -->
-      <section
-        class="relative bg-gradient-to-r from-[#eaf6ff] via-[#f6fbff] to-[#fff4ee] py-12 sm:py-14 overflow-hidden border-t border-slate-200/80"
-      >
-        <div
-          class="absolute inset-0 bg-[radial-gradient(#94a3b8_1px,transparent_1px)] [background-size:24px_24px] opacity-25 pointer-events-none"
-          aria-hidden="true"
-        ></div>
-        <div
-          class="absolute -top-20 left-1/4 w-72 h-72 bg-[#04a9ff]/12 rounded-full blur-3xl pointer-events-none"
-        ></div>
-        <div
-          class="absolute -bottom-20 right-1/4 w-72 h-72 bg-[#ff6b35]/10 rounded-full blur-3xl pointer-events-none"
-        ></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div
-            class="flex flex-col lg:flex-row lg:items-center justify-between gap-6"
-          >
-            <div class="max-w-2xl">
-              <div
-                class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#04a9ff] mb-2"
-              >
-                <span class="w-2 h-2 rounded-full bg-[#04a9ff]"></span>
-                <span>Free AI Architecture Consultation</span>
-              </div>
-              <h2
-                class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight leading-snug mb-2"
-              >
-                Ready to integrate AI into your workflow?
-                <span class="pt-text-gradient"
-                  >Let&rsquo;s scope your AI roadmap together.</span
-                >
+      <!-- ===================== 03 · SERVICES ===================== -->
+      <section id="services" class="ai-section ai-dark ai-services" aria-labelledby="services-title">
+        <div class="ai-services__glow" aria-hidden="true"></div>
+        <div class="ai-container">
+          <header class="ai-head ai-head--split">
+            <div>
+              <p class="ai-eyebrow ai-eyebrow--light" data-reveal><span class="ai-eyebrow__pill">Services</span><span class="ai-eyebrow__text">AI Capabilities</span></p>
+              <h2 id="services-title" class="ai-h2" data-reveal style="--d: 80ms">
+                Eight ways we put AI <em>to work.</em>
               </h2>
-              <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed">
-                Share your use case and data environment. Our AI architects respond with a clear technical approach and ROI estimate within 24 hours.
-              </p>
+            </div>
+            <p class="ai-lead ai-lead--light" data-reveal style="--d: 140ms">
+              Pick a capability to see what we build with it. Most projects
+              combine two or three of them.
+            </p>
+          </header>
+
+          <div class="ai-explorer" data-reveal style="--d: 120ms">
+            <div class="ai-explorer__tabs" role="tablist" aria-label="AI services" aria-orientation="vertical">
+              <button class="ai-explorer__tab is-active" role="tab" id="svc-tab-1" aria-controls="svc-panel-1" aria-selected="true">
+                <span class="ai-explorer__num">01</span><span class="ai-explorer__name">AI Chatbot Development</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+              <button class="ai-explorer__tab" role="tab" id="svc-tab-2" aria-controls="svc-panel-2" aria-selected="false" tabindex="-1">
+                <span class="ai-explorer__num">02</span><span class="ai-explorer__name">Generative AI Solutions</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+              <button class="ai-explorer__tab" role="tab" id="svc-tab-3" aria-controls="svc-panel-3" aria-selected="false" tabindex="-1">
+                <span class="ai-explorer__num">03</span><span class="ai-explorer__name">Machine Learning</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+              <button class="ai-explorer__tab" role="tab" id="svc-tab-4" aria-controls="svc-panel-4" aria-selected="false" tabindex="-1">
+                <span class="ai-explorer__num">04</span><span class="ai-explorer__name">Intelligent Business Automation</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+              <button class="ai-explorer__tab" role="tab" id="svc-tab-5" aria-controls="svc-panel-5" aria-selected="false" tabindex="-1">
+                <span class="ai-explorer__num">05</span><span class="ai-explorer__name">Predictive Analytics</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+              <button class="ai-explorer__tab" role="tab" id="svc-tab-6" aria-controls="svc-panel-6" aria-selected="false" tabindex="-1">
+                <span class="ai-explorer__num">06</span><span class="ai-explorer__name">Computer Vision</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+              <button class="ai-explorer__tab" role="tab" id="svc-tab-7" aria-controls="svc-panel-7" aria-selected="false" tabindex="-1">
+                <span class="ai-explorer__num">07</span><span class="ai-explorer__name">Natural Language Processing</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
+              <button class="ai-explorer__tab" role="tab" id="svc-tab-8" aria-controls="svc-panel-8" aria-selected="false" tabindex="-1">
+                <span class="ai-explorer__num">08</span><span class="ai-explorer__name">Custom AI Development</span><i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </button>
             </div>
 
-            <div class="flex flex-wrap items-center gap-3.5 shrink-0">
-              <a
-                href="contact.html"
-                class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-lg bg-[#04a9ff] hover:bg-[#0096e6] text-white text-sm sm:text-base font-semibold shadow-lg shadow-[#04a9ff]/30 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200"
-              >
-                <span>Start a conversation</span>
-                <i class="bi bi-arrow-right"></i>
-              </a>
-              <a
-                href="services.html"
-                class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-lg bg-white hover:bg-slate-50 border border-slate-200/90 hover:border-[#04a9ff]/40 text-slate-800 text-sm sm:text-base font-semibold shadow-2xs hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200"
-              >
-                <span>Explore services</span>
+            <div class="ai-explorer__stage">
+              <div class="ai-explorer__spot" aria-hidden="true"></div>
+
+              <article class="ai-explorer__panel is-active" role="tabpanel" id="svc-panel-1" aria-labelledby="svc-tab-1" tabindex="0">
+                <div class="ai-glyph" aria-hidden="true"><span class="ai-glyph__ring"></span><span class="ai-glyph__ring ai-glyph__ring--2"></span><i class="bi bi-chat-dots"></i></div>
+                <h3>AI Chatbot Development</h3>
+                <p>Conversational assistants for customers and staff that answer from your own approved content, take actions in your systems and hand over to a person when they should.</p>
+                <p class="ai-explorer__sub">What we build</p>
+                <ul class="ai-ticks">
+                  <li>Website, WhatsApp and Messenger customer assistants</li>
+                  <li>Internal assistants over policies, manuals and records</li>
+                  <li>Human handover with the full conversation context</li>
+                  <li>Conversations in Bangla and English</li>
+                </ul>
+              </article>
+
+              <article class="ai-explorer__panel" role="tabpanel" id="svc-panel-2" aria-labelledby="svc-tab-2" tabindex="0" hidden>
+                <div class="ai-glyph" aria-hidden="true"><span class="ai-glyph__ring"></span><span class="ai-glyph__ring ai-glyph__ring--2"></span><i class="bi bi-stars"></i></div>
+                <h3>Generative AI Solutions</h3>
+                <p>Large language models put to work on your knowledge and documents: drafting, summarising and answering, with guardrails and human review built in.</p>
+                <p class="ai-explorer__sub">What we build</p>
+                <ul class="ai-ticks">
+                  <li>Retrieval-augmented generation (RAG) over company knowledge</li>
+                  <li>Report, proposal and email drafting tools</li>
+                  <li>Summaries of long records, meetings and case files</li>
+                  <li>Prompt design, guardrails and output evaluation</li>
+                </ul>
+              </article>
+
+              <article class="ai-explorer__panel" role="tabpanel" id="svc-panel-3" aria-labelledby="svc-tab-3" tabindex="0" hidden>
+                <div class="ai-glyph" aria-hidden="true"><span class="ai-glyph__ring"></span><span class="ai-glyph__ring ai-glyph__ring--2"></span><i class="bi bi-diagram-3"></i></div>
+                <h3>Machine Learning</h3>
+                <p>Custom models trained on your historical data to classify, score, recommend and detect, then monitored so they stay accurate as your business changes.</p>
+                <p class="ai-explorer__sub">What we build</p>
+                <ul class="ai-ticks">
+                  <li>Customer churn, risk and propensity scoring</li>
+                  <li>Product and content recommendation engines</li>
+                  <li>Anomaly and fraud flags on transactions</li>
+                  <li>Model monitoring and scheduled retraining</li>
+                </ul>
+              </article>
+
+              <article class="ai-explorer__panel" role="tabpanel" id="svc-panel-4" aria-labelledby="svc-tab-4" tabindex="0" hidden>
+                <div class="ai-glyph" aria-hidden="true"><span class="ai-glyph__ring"></span><span class="ai-glyph__ring ai-glyph__ring--2"></span><i class="bi bi-gear-wide-connected"></i></div>
+                <h3>Intelligent Business Automation</h3>
+                <p>Workflows where AI reads, decides and acts across your systems, escalating exceptions to people and logging every step for audit.</p>
+                <p class="ai-explorer__sub">What we build</p>
+                <ul class="ai-ticks">
+                  <li>Document-to-system data entry</li>
+                  <li>Approval routing with AI pre-checks</li>
+                  <li>Email and ticket triage and routing</li>
+                  <li>Scheduled AI agents with audit trails</li>
+                </ul>
+              </article>
+
+              <article class="ai-explorer__panel" role="tabpanel" id="svc-panel-5" aria-labelledby="svc-tab-5" tabindex="0" hidden>
+                <div class="ai-glyph" aria-hidden="true"><span class="ai-glyph__ring"></span><span class="ai-glyph__ring ai-glyph__ring--2"></span><i class="bi bi-graph-up-arrow"></i></div>
+                <h3>Predictive Analytics</h3>
+                <p>Forecasts and early-warning signals built from your operational data and shown in dashboards that explain what drives each prediction.</p>
+                <p class="ai-explorer__sub">What we build</p>
+                <ul class="ai-ticks">
+                  <li>Demand and inventory forecasting</li>
+                  <li>Cash-flow and collections forecasting</li>
+                  <li>Enrolment, attrition and churn prediction</li>
+                  <li>Explainable dashboards for managers</li>
+                </ul>
+              </article>
+
+              <article class="ai-explorer__panel" role="tabpanel" id="svc-panel-6" aria-labelledby="svc-tab-6" tabindex="0" hidden>
+                <div class="ai-glyph" aria-hidden="true"><span class="ai-glyph__ring"></span><span class="ai-glyph__ring ai-glyph__ring--2"></span><i class="bi bi-eye"></i></div>
+                <h3>Computer Vision</h3>
+                <p>Systems that understand images, scans and video, from reading documents to spotting defects on a production line.</p>
+                <p class="ai-explorer__sub">What we build</p>
+                <ul class="ai-ticks">
+                  <li>Visual quality and defect inspection</li>
+                  <li>OCR for forms, invoices and ID documents</li>
+                  <li>Occupancy and footfall analytics</li>
+                  <li>Image tagging and visual search</li>
+                </ul>
+              </article>
+
+              <article class="ai-explorer__panel" role="tabpanel" id="svc-panel-7" aria-labelledby="svc-tab-7" tabindex="0" hidden>
+                <div class="ai-glyph" aria-hidden="true"><span class="ai-glyph__ring"></span><span class="ai-glyph__ring ai-glyph__ring--2"></span><i class="bi bi-translate"></i></div>
+                <h3>Natural Language Processing</h3>
+                <p>Language understanding for text you already collect: feedback, contracts, tickets and forms, turned into structured, searchable information.</p>
+                <p class="ai-explorer__sub">What we build</p>
+                <ul class="ai-ticks">
+                  <li>Sentiment and intent analysis</li>
+                  <li>Entity extraction from contracts and forms</li>
+                  <li>Semantic search across documents</li>
+                  <li>Translation and multilingual workflows</li>
+                </ul>
+              </article>
+
+              <article class="ai-explorer__panel" role="tabpanel" id="svc-panel-8" aria-labelledby="svc-tab-8" tabindex="0" hidden>
+                <div class="ai-glyph" aria-hidden="true"><span class="ai-glyph__ring"></span><span class="ai-glyph__ring ai-glyph__ring--2"></span><i class="bi bi-braces-asterisk"></i></div>
+                <h3>Custom AI Development</h3>
+                <p>When off-the-shelf tools don't fit, we design the AI system around your requirements, from proof of concept to production.</p>
+                <p class="ai-explorer__sub">What we build</p>
+                <ul class="ai-ticks">
+                  <li>AI features scoped from your business requirements</li>
+                  <li>Proof of concept to production roadmap</li>
+                  <li>Hosted or self-hosted model selection</li>
+                  <li>Evaluation suites and cost controls</li>
+                </ul>
+              </article>
+
+              <a href="contact.html" class="ai-link-arrow ai-explorer__cta">
+                Talk to us about this capability <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
               </a>
             </div>
           </div>
         </div>
+      </section>
+
+      <!-- ===================== 04 · BUSINESS SOLUTIONS ===================== -->
+      <section id="business" class="ai-section ai-business" aria-labelledby="business-title">
+        <div class="ai-business__sky" aria-hidden="true"><span></span><span></span></div>
+        <div class="ai-container">
+          <header class="ai-head ai-head--center">
+            <p class="ai-eyebrow" data-reveal><span class="ai-eyebrow__pill">Solutions</span><span class="ai-eyebrow__text">AI for Business</span></p>
+            <h2 id="business-title" class="ai-h2" data-reveal style="--d: 80ms">
+              From everyday friction to <em>measurable value.</em>
+            </h2>
+            <p class="ai-lead" data-reveal style="--d: 140ms">
+              We start from the problem your team feels every week, not from
+              the technology. Flip the switch to see what changes.
+            </p>
+          </header>
+
+          <div class="ai-switchbar" data-reveal style="--d: 180ms">
+            <span class="ai-switchbar__label ai-switchbar__label--off">Without AI</span>
+            <button type="button" class="ai-switch" id="aiBizSwitch" role="switch" aria-checked="false" aria-label="Show business with AI">
+              <span class="ai-switch__track" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="ai-switch__knob" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><rect x="4" y="6" width="32" height="28" rx="11" fill="#2f5bea"/><rect x="8" y="11" width="24" height="17" rx="7" fill="#0b1530"/><rect class="ai-switch__eye" x="12.5" y="15" width="4.5" height="7" rx="2.25" fill="#5ee7ff"/><rect class="ai-switch__eye" x="23" y="15" width="4.5" height="7" rx="2.25" fill="#5ee7ff"/><path class="ai-switch__mouth" d="M16 25 Q20 26.5 24 25" stroke="#5ee7ff" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+              </span>
+            </button>
+            <span class="ai-switchbar__label ai-switchbar__label--on">With AI <i class="bi bi-stars" aria-hidden="true"></i></span>
+          </div>
+
+          <div class="ai-flipgrid" id="aiFlipGrid" aria-live="polite" data-reveal style="--d: 200ms">
+            <article class="ai-flip" style="--i: 0">
+              <header class="ai-flip__head">
+                <span class="ai-flip__icon"><i class="bi bi-headset" aria-hidden="true"></i></span>
+                <span class="ai-flip__avatar"><svg class="cr-mini cr-mini--chatty " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="36" ry="6"/><g class="cr-body">
+<path d="M80 42 V24" stroke="#e8467c" stroke-width="4" stroke-linecap="round"/><circle class="cr-glow" cx="80" cy="20" r="7" fill="#ffd166"/>
+<path d="M28 96 C28 58 52 40 80 40 C108 40 132 58 132 96 C132 128 110 142 80 142 C50 142 28 128 28 96Z" fill="url(#crg-chat)"/>
+<ellipse cx="56" cy="62" rx="15" ry="8" fill="#fff" opacity=".55" transform="rotate(-28 56 62)"/><g transform="translate(64 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(96 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="50" cy="108" r="6" fill="#ff4f86" opacity=".35"/><circle cx="110" cy="108" r="6" fill="#ff4f86" opacity=".35"/><path d="M72 112 Q80 120 88 112" stroke="#4a1830" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-wave" d="M130 104 q14 -2 18 -16" stroke="#e8467c" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g class="cr-prop"><rect x="108" y="22" width="44" height="28" rx="13" fill="#fff"/><path d="M118 49 L113 59 L128 49Z" fill="#fff"/>
+<circle class="cr-dot" cx="120" cy="36" r="3.2" fill="#ff8a5c"/><circle class="cr-dot" cx="130" cy="36" r="3.2" fill="#ff8a5c"/><circle class="cr-dot" cx="140" cy="36" r="3.2" fill="#ff8a5c"/></g>
+</g></svg></span>
+                <h3>Intelligent Customer Support</h3>
+              </header>
+              <div class="ai-flip__body">
+                <div class="ai-flip__face ai-flip__face--before">
+                  <span class="ai-flip__tag"><i class="bi bi-exclamation-circle" aria-hidden="true"></i>Business challenge</span>
+                  <p>Support queues grow faster than the team, and customers wait for answers that already exist in your documentation.</p>
+                  <span class="ai-flip__scribble" aria-hidden="true"><i></i><i></i><i></i></span>
+                </div>
+                <div class="ai-flip__face ai-flip__face--after">
+                  <span class="ai-flip__tag"><i class="bi bi-stars" aria-hidden="true"></i>AI solution</span>
+                  <p>An assistant answers routine questions instantly from approved content and routes complex cases to agents with a summary.</p>
+                  <p class="ai-flip__value"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i>Faster responses, lighter queues and consistent answers</p>
+                </div>
+              </div>
+            </article>
+            <article class="ai-flip" style="--i: 1">
+              <header class="ai-flip__head">
+                <span class="ai-flip__icon"><i class="bi bi-arrow-repeat" aria-hidden="true"></i></span>
+                <span class="ai-flip__avatar"><svg class="cr-mini cr-mini--gizmo " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="38" ry="6"/><g class="cr-body">
+<circle class="cr-gear" cx="80" cy="64" r="34" fill="none" stroke="#c9a8ff" stroke-width="13" stroke-dasharray="9 7"/>
+<circle cx="80" cy="64" r="24" fill="#efe4ff"/>
+<path d="M32 104 C32 72 54 54 80 54 C106 54 128 72 128 104 C128 132 108 144 80 144 C52 144 32 132 32 104Z" fill="url(#crg-auto)"/>
+<ellipse cx="58" cy="74" rx="13" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 58 74)"/><g transform="translate(66 100)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(94 100)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="52" cy="118" r="6" fill="#ff7ab8" opacity=".35"/><circle cx="108" cy="118" r="6" fill="#ff7ab8" opacity=".35"/><path d="M74 122 Q80 130 86 122" stroke="#2e1065" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-wave" d="M126 112 q16 -6 18 -24" stroke="#6b3fe0" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g></svg></span>
+                <h3>Business Process Automation</h3>
+              </header>
+              <div class="ai-flip__body">
+                <div class="ai-flip__face ai-flip__face--before">
+                  <span class="ai-flip__tag"><i class="bi bi-exclamation-circle" aria-hidden="true"></i>Business challenge</span>
+                  <p>Staff re-key the same data between email, spreadsheets and the ERP, and errors slip through.</p>
+                  <span class="ai-flip__scribble" aria-hidden="true"><i></i><i></i><i></i></span>
+                </div>
+                <div class="ai-flip__face ai-flip__face--after">
+                  <span class="ai-flip__tag"><i class="bi bi-stars" aria-hidden="true"></i>AI solution</span>
+                  <p>AI agents extract, validate and post the data, then escalate exceptions for approval.</p>
+                  <p class="ai-flip__value"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i>Fewer manual hours and fewer entry errors</p>
+                </div>
+              </div>
+            </article>
+            <article class="ai-flip" style="--i: 2">
+              <header class="ai-flip__head">
+                <span class="ai-flip__icon"><i class="bi bi-bar-chart-line" aria-hidden="true"></i></span>
+                <span class="ai-flip__avatar"><svg class="cr-mini cr-mini--graphy " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="40" ry="6"/><g class="cr-body">
+<rect x="32" y="48" width="92" height="92" rx="32" fill="url(#crg-ml)"/>
+<ellipse cx="56" cy="66" rx="14" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 56 66)"/><g transform="translate(64 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(94 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="50" cy="108" r="6" fill="#ff7a9c" opacity=".35"/><circle cx="110" cy="108" r="6" fill="#ff7a9c" opacity=".35"/><path d="M73 112 Q80 120 87 112" stroke="#064e3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g class="cr-prop"><rect x="104" y="12" width="48" height="38" rx="9" fill="#fff"/>
+<rect class="cr-bar" x="112" y="32" width="7" height="12" rx="2" fill="#34d399"/><rect class="cr-bar" x="123" y="26" width="7" height="18" rx="2" fill="#04a9ff"/><rect class="cr-bar" x="134" y="19" width="7" height="25" rx="2" fill="#ff6b35"/></g>
+<path d="M124 112 q14 -6 14 -26" stroke="#0e9f6e" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g></svg></span>
+                <h3>AI-Powered Data Analysis</h3>
+              </header>
+              <div class="ai-flip__body">
+                <div class="ai-flip__face ai-flip__face--before">
+                  <span class="ai-flip__tag"><i class="bi bi-exclamation-circle" aria-hidden="true"></i>Business challenge</span>
+                  <p>Reports take days to prepare and answer last month's questions.</p>
+                  <span class="ai-flip__scribble" aria-hidden="true"><i></i><i></i><i></i></span>
+                </div>
+                <div class="ai-flip__face ai-flip__face--after">
+                  <span class="ai-flip__tag"><i class="bi bi-stars" aria-hidden="true"></i>AI solution</span>
+                  <p>Ask questions of your databases in plain language and get charts and explanations on demand.</p>
+                  <p class="ai-flip__value"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i>Managers get answers without waiting for a report</p>
+                </div>
+              </div>
+            </article>
+            <article class="ai-flip" style="--i: 3">
+              <header class="ai-flip__head">
+                <span class="ai-flip__icon"><i class="bi bi-file-earmark-text" aria-hidden="true"></i></span>
+                <span class="ai-flip__avatar"><svg class="cr-mini cr-mini--oculo " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="34" ry="6"/><g class="cr-body">
+<path d="M38 140 V88 C38 60 57 40 80 40 C103 40 122 60 122 88 V140 Q111 130 101 140 Q90 130 80 140 Q70 130 59 140 Q48 130 38 140Z" fill="url(#crg-vis)"/>
+<ellipse cx="58" cy="62" rx="13" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 58 62)"/>
+<circle class="cr-scan" cx="80" cy="86" r="31" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 7" opacity=".75"/>
+<g transform="translate(80 86)"><g class="cr-lid"><circle r="24" fill="#fff"/><g class="cr-pupil" data-max="9"><circle r="13" fill="url(#crg-iris)"/><circle r="6" fill="#0b1530"/><circle cx="3.5" cy="-4" r="2.6" fill="#fff"/></g></g></g>
+<circle cx="54" cy="118" r="6" fill="#ff7eb3" opacity=".35"/><circle cx="106" cy="118" r="6" fill="#ff7eb3" opacity=".35"/><path d="M75 122 Q80 130 85 122" stroke="#0b2a5c" stroke-width="3" fill="none" stroke-linecap="round"/>
+</g></svg></span>
+                <h3>Smart Document Processing</h3>
+              </header>
+              <div class="ai-flip__body">
+                <div class="ai-flip__face ai-flip__face--before">
+                  <span class="ai-flip__tag"><i class="bi bi-exclamation-circle" aria-hidden="true"></i>Business challenge</span>
+                  <p>Invoices, forms and contracts arrive as PDFs, scans and photos in every layout imaginable.</p>
+                  <span class="ai-flip__scribble" aria-hidden="true"><i></i><i></i><i></i></span>
+                </div>
+                <div class="ai-flip__face ai-flip__face--after">
+                  <span class="ai-flip__tag"><i class="bi bi-stars" aria-hidden="true"></i>AI solution</span>
+                  <p>OCR and language models classify each document and extract the fields that matter.</p>
+                  <p class="ai-flip__value"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i>Paperwork becomes structured, searchable data</p>
+                </div>
+              </div>
+            </article>
+            <article class="ai-flip" style="--i: 4">
+              <header class="ai-flip__head">
+                <span class="ai-flip__icon"><i class="bi bi-megaphone" aria-hidden="true"></i></span>
+                <span class="ai-flip__avatar"><svg class="cr-mini cr-mini--nimbus " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="42" ry="6"/><g class="cr-body">
+<path d="M36 130 A24 24 0 0 1 32 88 A28 28 0 0 1 70 58 A32 32 0 0 1 124 72 A26 26 0 0 1 128 130 C110 138 54 138 36 130Z" fill="url(#crg-cloud)"/>
+<ellipse cx="62" cy="74" rx="16" ry="7" fill="#fff" opacity=".55" transform="rotate(-20 62 74)"/><g transform="translate(66 102)"><g class="cr-lid"><ellipse rx="9" ry="11" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="4.5"><circle r="5" fill="#1b1f3b"/><circle cx="1.8" cy="-2.2" r="1.8" fill="#fff"/></g></g></g><g transform="translate(94 102)"><g class="cr-lid"><ellipse rx="9" ry="11" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="4.5"><circle r="5" fill="#1b1f3b"/><circle cx="1.8" cy="-2.2" r="1.8" fill="#fff"/></g></g></g><circle cx="54" cy="116" r="6" fill="#ff6fae" opacity=".35"/><circle cx="106" cy="116" r="6" fill="#ff6fae" opacity=".35"/><path d="M74 118 Q80 126 86 118" stroke="#3b2a6b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-spark" transform="translate(30 46) scale(1)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ffd166"/><path class="cr-spark" transform="translate(136 40) scale(0.8)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ff8ac0"/><path class="cr-spark" transform="translate(144 96) scale(0.6)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#8fd3ff"/>
+</g></svg></span>
+                <h3>Sales &amp; Marketing Automation</h3>
+              </header>
+              <div class="ai-flip__body">
+                <div class="ai-flip__face ai-flip__face--before">
+                  <span class="ai-flip__tag"><i class="bi bi-exclamation-circle" aria-hidden="true"></i>Business challenge</span>
+                  <p>Leads go cold while the team works through them in order, and campaigns feel generic.</p>
+                  <span class="ai-flip__scribble" aria-hidden="true"><i></i><i></i><i></i></span>
+                </div>
+                <div class="ai-flip__face ai-flip__face--after">
+                  <span class="ai-flip__tag"><i class="bi bi-stars" aria-hidden="true"></i>AI solution</span>
+                  <p>Lead scoring, personalised outreach drafts and next-best-action suggestions inside your CRM.</p>
+                  <p class="ai-flip__value"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i>Sales effort goes to the right prospects first</p>
+                </div>
+              </div>
+            </article>
+            <article class="ai-flip" style="--i: 5">
+              <header class="ai-flip__head">
+                <span class="ai-flip__icon"><i class="bi bi-signpost-split" aria-hidden="true"></i></span>
+                <span class="ai-flip__avatar"><svg class="cr-mini cr-mini--bolt " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="34" ry="6"/><g class="cr-body">
+<path d="M80 40 V24" stroke="#4f7cff" stroke-width="4" stroke-linecap="round"/><circle class="cr-glow cr-glow--blue" cx="80" cy="20" r="6.5" fill="#ff6b35"/>
+<rect x="26" y="66" width="12" height="26" rx="6" fill="#3557d6"/><rect x="122" y="66" width="12" height="26" rx="6" fill="#3557d6"/>
+<rect x="56" y="112" width="48" height="30" rx="13" fill="url(#crg-bot)"/>
+<rect x="34" y="38" width="92" height="76" rx="26" fill="url(#crg-bot)"/>
+<ellipse cx="54" cy="52" rx="13" ry="6" fill="#fff" opacity=".55" transform="rotate(-18 54 52)"/>
+<rect x="44" y="52" width="72" height="50" rx="17" fill="#0b1530"/>
+<g transform="translate(80 74)"><g class="cr-lid"><rect x="-22" y="-12" width="44" height="24" fill="none"/><g class="cr-pupil" data-max="4"><rect x="-17" y="-9" width="11" height="15" rx="5.5" fill="#5ee7ff"/><rect x="6" y="-9" width="11" height="15" rx="5.5" fill="#5ee7ff"/></g></g></g>
+<path d="M72 92 Q80 98 88 92" stroke="#5ee7ff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<circle cx="80" cy="127" r="4" fill="#ffd166"/>
+</g></svg></span>
+                <h3>AI-Powered Decision Support</h3>
+              </header>
+              <div class="ai-flip__body">
+                <div class="ai-flip__face ai-flip__face--before">
+                  <span class="ai-flip__tag"><i class="bi bi-exclamation-circle" aria-hidden="true"></i>Business challenge</span>
+                  <p>Important decisions rely on instinct because the data is scattered across systems.</p>
+                  <span class="ai-flip__scribble" aria-hidden="true"><i></i><i></i><i></i></span>
+                </div>
+                <div class="ai-flip__face ai-flip__face--after">
+                  <span class="ai-flip__tag"><i class="bi bi-stars" aria-hidden="true"></i>AI solution</span>
+                  <p>Forecasts, risk signals and scenario comparisons appear where decisions are made.</p>
+                  <p class="ai-flip__value"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i>Decisions backed by evidence, with the reasoning visible</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 05 · INDUSTRIES ===================== -->
+      <section id="industries" class="ai-section ai-dark ai-industries" aria-labelledby="industries-title">
+        <div class="ai-container ai-industries__layout">
+          <div class="ai-industries__intro">
+            <p class="ai-eyebrow ai-eyebrow--light" data-reveal><span class="ai-eyebrow__pill">Industries</span><span class="ai-eyebrow__text">We Serve</span></p>
+            <h2 id="industries-title" class="ai-h2" data-reveal style="--d: 80ms">
+              One AI practice, <em>six industries</em> we know well.
+            </h2>
+            <p class="ai-lead ai-lead--light" data-reveal style="--d: 140ms">
+              Every sector has its own data, rules and bottlenecks. Choose an
+              industry to see where AI fits.
+            </p>
+
+          </div>
+
+          <div class="ai-orbit" data-reveal="scale">
+            <svg class="ai-orbit__svg" viewBox="0 0 500 500" aria-hidden="true">
+              <defs>
+                <radialGradient id="aiOrbitCore" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#04a9ff" stop-opacity="0.55" />
+                  <stop offset="100%" stop-color="#04a9ff" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+              <circle cx="250" cy="250" r="200" class="ai-orbit__ring" />
+              <circle cx="250" cy="250" r="140" class="ai-orbit__ring ai-orbit__ring--dash" />
+              <circle cx="250" cy="250" r="80" class="ai-orbit__ring" />
+              <circle cx="250" cy="250" r="120" fill="url(#aiOrbitCore)" />
+              <g class="ai-orbit__spokes"></g>
+            </svg>
+            <div class="ai-orbit__core">
+              <img src="assets/Image/favicon.png" alt="" width="40" height="40" data-fallback />
+              <span>AI Core</span>
+            </div>
+            <div class="ai-orbit__nodes" role="tablist" aria-label="Industries">
+              <button class="ai-orbit__node is-active" role="tab" id="ind-tab-healthcare" aria-controls="ind-panel-healthcare" aria-selected="true" style="--a: -90deg"><i class="bi bi-heart-pulse" aria-hidden="true"></i><span>Healthcare</span></button>
+              <button class="ai-orbit__node" role="tab" id="ind-tab-finance" aria-controls="ind-panel-finance" aria-selected="false" tabindex="-1" style="--a: -30deg"><i class="bi bi-bank" aria-hidden="true"></i><span>Banking &amp; Finance</span></button>
+              <button class="ai-orbit__node" role="tab" id="ind-tab-education" aria-controls="ind-panel-education" aria-selected="false" tabindex="-1" style="--a: 30deg"><i class="bi bi-mortarboard" aria-hidden="true"></i><span>Education</span></button>
+              <button class="ai-orbit__node" role="tab" id="ind-tab-retail" aria-controls="ind-panel-retail" aria-selected="false" tabindex="-1" style="--a: 90deg"><i class="bi bi-cart3" aria-hidden="true"></i><span>Retail &amp; E-commerce</span></button>
+              <button class="ai-orbit__node" role="tab" id="ind-tab-manufacturing" aria-controls="ind-panel-manufacturing" aria-selected="false" tabindex="-1" style="--a: 150deg"><i class="bi bi-buildings" aria-hidden="true"></i><span>Manufacturing</span></button>
+              <button class="ai-orbit__node" role="tab" id="ind-tab-logistics" aria-controls="ind-panel-logistics" aria-selected="false" tabindex="-1" style="--a: 210deg"><i class="bi bi-truck" aria-hidden="true"></i><span>Logistics</span></button>
+            </div>
+          </div>
+          <div class="ai-industry-panels" data-reveal style="--d: 200ms">
+            <article class="ai-industry-panel is-active" id="ind-panel-healthcare" role="tabpanel" aria-labelledby="ind-tab-healthcare">
+              <h3><i class="bi bi-heart-pulse" aria-hidden="true"></i>Healthcare</h3>
+              <ul class="ai-ticks ai-ticks--light">
+                <li>Appointment booking and patient FAQ assistants</li>
+                <li>Summaries of clinical documents for staff, with clinician review</li>
+                <li>OCR and coding support for medical records</li>
+                <li>Bed, staff and resource demand forecasting</li>
+              </ul>
+            </article>
+            <article class="ai-industry-panel" id="ind-panel-finance" role="tabpanel" aria-labelledby="ind-tab-finance" hidden>
+              <h3><i class="bi bi-bank" aria-hidden="true"></i>Banking &amp; Finance</h3>
+              <ul class="ai-ticks ai-ticks--light">
+                <li>KYC document capture and verification</li>
+                <li>Transaction anomaly and fraud flags</li>
+                <li>Customer service assistants for common requests</li>
+                <li>Credit risk scoring support for analysts</li>
+              </ul>
+            </article>
+            <article class="ai-industry-panel" id="ind-panel-education" role="tabpanel" aria-labelledby="ind-tab-education" hidden>
+              <h3><i class="bi bi-mortarboard" aria-hidden="true"></i>Education</h3>
+              <ul class="ai-ticks ai-ticks--light">
+                <li>Admissions and student service assistants</li>
+                <li>Learning analytics and early alerts for at-risk students</li>
+                <li>Grading support for objective assessments</li>
+                <li>AI insights inside education ERP systems</li>
+              </ul>
+            </article>
+            <article class="ai-industry-panel" id="ind-panel-retail" role="tabpanel" aria-labelledby="ind-tab-retail" hidden>
+              <h3><i class="bi bi-cart3" aria-hidden="true"></i>Retail &amp; E-commerce</h3>
+              <ul class="ai-ticks ai-ticks--light">
+                <li>Personalised product recommendations</li>
+                <li>Demand and inventory forecasting</li>
+                <li>AI product descriptions and smarter site search</li>
+                <li>Review and feedback sentiment analysis</li>
+              </ul>
+            </article>
+            <article class="ai-industry-panel" id="ind-panel-manufacturing" role="tabpanel" aria-labelledby="ind-tab-manufacturing" hidden>
+              <h3><i class="bi bi-buildings" aria-hidden="true"></i>Manufacturing</h3>
+              <ul class="ai-ticks ai-ticks--light">
+                <li>Camera-based quality and defect inspection</li>
+                <li>Predictive maintenance from machine data</li>
+                <li>Production planning forecasts</li>
+                <li>Supplier invoice and purchase-order automation</li>
+              </ul>
+            </article>
+            <article class="ai-industry-panel" id="ind-panel-logistics" role="tabpanel" aria-labelledby="ind-tab-logistics" hidden>
+              <h3><i class="bi bi-truck" aria-hidden="true"></i>Logistics &amp; Transportation</h3>
+              <ul class="ai-ticks ai-ticks--light">
+                <li>Delivery-time and route predictions</li>
+                <li>Shipment document processing</li>
+                <li>Fleet maintenance forecasting</li>
+                <li>Shipment tracking assistants for customers</li>
+              </ul>
+            </article>
+            <a href="industries.html" class="ai-link-arrow ai-link-arrow--light">See all industries we serve <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 06 · INTEGRATION ===================== -->
+      <section id="integration" class="ai-section ai-integration" aria-labelledby="integration-title">
+        <div class="ai-container">
+          <header class="ai-head ai-head--split">
+            <div>
+              <p class="ai-eyebrow" data-reveal><span class="ai-eyebrow__pill">Integration</span><span class="ai-eyebrow__text">AI + Software</span></p>
+              <h2 id="integration-title" class="ai-h2" data-reveal style="--d: 80ms">
+                Plug intelligence into the <em>systems you already trust.</em>
+              </h2>
+            </div>
+            <p class="ai-lead" data-reveal style="--d: 140ms">
+              Most of the value comes from connecting AI to existing software,
+              not replacing it. We build the layer in between, and new
+              AI-first products when you need them.
+            </p>
+          </header>
+
+          <div class="ai-integration__layout">
+            <div class="ai-blueprint" data-reveal="left" aria-hidden="true">
+              <svg viewBox="0 0 600 440" class="ai-blueprint__svg">
+                <defs>
+                  <linearGradient id="aiFlowGrad" x1="0" x2="1" y1="0" y2="0">
+                    <stop offset="0%" stop-color="#04a9ff" />
+                    <stop offset="100%" stop-color="#ff6b35" />
+                  </linearGradient>
+                </defs>
+                <!-- connectors: systems -> core -->
+                <g class="ai-blueprint__wires">
+                  <path data-node="erp" d="M150 50 C 230 50, 230 220, 300 220" />
+                  <path data-node="crm" d="M150 118 C 230 118, 230 220, 300 220" />
+                  <path data-node="web" d="M150 186 C 230 186, 230 220, 300 220" />
+                  <path data-node="mobile" d="M150 254 C 230 254, 230 220, 300 220" />
+                  <path data-node="api" d="M150 322 C 230 322, 230 220, 300 220" />
+                  <path data-node="data" d="M150 390 C 230 390, 230 220, 300 220" />
+                  <path data-node="out" d="M380 220 C 430 220, 430 110, 470 110" />
+                  <path data-node="out" d="M380 220 L 470 220" />
+                  <path data-node="out" d="M380 220 C 430 220, 430 330, 470 330" />
+                </g>
+                <g class="ai-blueprint__flow">
+                  <path data-node="erp" d="M150 50 C 230 50, 230 220, 300 220" />
+                  <path data-node="crm" d="M150 118 C 230 118, 230 220, 300 220" />
+                  <path data-node="web" d="M150 186 C 230 186, 230 220, 300 220" />
+                  <path data-node="mobile" d="M150 254 C 230 254, 230 220, 300 220" />
+                  <path data-node="api" d="M150 322 C 230 322, 230 220, 300 220" />
+                  <path data-node="data" d="M150 390 C 230 390, 230 220, 300 220" />
+                  <path data-node="out" d="M380 220 C 430 220, 430 110, 470 110" />
+                  <path data-node="out" d="M380 220 L 470 220" />
+                  <path data-node="out" d="M380 220 C 430 220, 430 330, 470 330" />
+                </g>
+
+                <!-- left: existing systems -->
+                <g class="ai-blueprint__node" data-node="erp"><rect x="20" y="30" width="130" height="40" rx="10" /><text x="85" y="55">ERP</text></g>
+                <g class="ai-blueprint__node" data-node="crm"><rect x="20" y="98" width="130" height="40" rx="10" /><text x="85" y="123">CRM</text></g>
+                <g class="ai-blueprint__node" data-node="web"><rect x="20" y="166" width="130" height="40" rx="10" /><text x="85" y="191">Web apps</text></g>
+                <g class="ai-blueprint__node" data-node="mobile"><rect x="20" y="234" width="130" height="40" rx="10" /><text x="85" y="259">Mobile apps</text></g>
+                <g class="ai-blueprint__node" data-node="api"><rect x="20" y="302" width="130" height="40" rx="10" /><text x="85" y="327">Third-party APIs</text></g>
+                <g class="ai-blueprint__node" data-node="data"><rect x="20" y="370" width="130" height="40" rx="10" /><text x="85" y="395">Databases</text></g>
+
+                <!-- core -->
+                <g class="ai-blueprint__core" data-node="core">
+                  <circle cx="340" cy="220" r="62" class="ai-blueprint__halo" />
+                  <circle cx="340" cy="220" r="44" />
+                  <text x="340" y="215" class="ai-blueprint__core-title">AI layer</text>
+                  <text x="340" y="233" class="ai-blueprint__core-sub">models · retrieval</text>
+                </g>
+
+                <!-- right: outcomes -->
+                <g class="ai-blueprint__out"><rect x="470" y="90" width="112" height="40" rx="20" /><text x="526" y="115">Answers</text></g>
+                <g class="ai-blueprint__out"><rect x="470" y="200" width="112" height="40" rx="20" /><text x="526" y="225">Automations</text></g>
+                <g class="ai-blueprint__out"><rect x="470" y="310" width="112" height="40" rx="20" /><text x="526" y="335">Predictions</text></g>
+
+                <text x="85" y="14" class="ai-blueprint__caption">YOUR SYSTEMS</text>
+                <text x="526" y="70" class="ai-blueprint__caption">OUTCOMES</text>
+              </svg>
+            </div>
+
+            <ul class="ai-integrations">
+              <li class="ai-integrations__item" data-target="erp data" tabindex="0" data-reveal style="--d: 0ms">
+                <span class="ai-integrations__icon"><i class="bi bi-hdd-network" aria-hidden="true"></i></span>
+                <div><h3>Enterprise Software Integration</h3><p>Secure APIs and middleware, without rebuilding what already works.</p></div>
+              </li>
+              <li class="ai-integrations__item" data-target="erp crm" tabindex="0" data-reveal style="--d: 60ms">
+                <span class="ai-integrations__icon"><i class="bi bi-diagram-2" aria-hidden="true"></i></span>
+                <div><h3>ERP &amp; CRM Integration</h3><p>Forecasts, document capture and assistants inside your ERP and CRM.</p></div>
+              </li>
+              <li class="ai-integrations__item" data-target="web" tabindex="0" data-reveal style="--d: 120ms">
+                <span class="ai-integrations__icon"><i class="bi bi-window-stack" aria-hidden="true"></i></span>
+                <div><h3>AI-Powered Web Apps</h3><p>Search, assistants and recommendations designed in from day one.</p></div>
+              </li>
+              <li class="ai-integrations__item" data-target="mobile" tabindex="0" data-reveal style="--d: 180ms">
+                <span class="ai-integrations__icon"><i class="bi bi-phone" aria-hidden="true"></i></span>
+                <div><h3>AI-Powered Mobile Apps</h3><p>On-device or cloud AI for scanning, voice and smart suggestions.</p></div>
+              </li>
+              <li class="ai-integrations__item" data-target="api" tabindex="0" data-reveal style="--d: 240ms">
+                <span class="ai-integrations__icon"><i class="bi bi-plug" aria-hidden="true"></i></span>
+                <div><h3>API &amp; Third-Party AI</h3><p>OpenAI, Anthropic, Google and more, with fallbacks and cost controls.</p></div>
+              </li>
+              <li class="ai-integrations__item" data-target="core data" tabindex="0" data-reveal style="--d: 300ms">
+                <span class="ai-integrations__icon"><i class="bi bi-shield-lock" aria-hidden="true"></i></span>
+                <div><h3>Custom Enterprise AI</h3><p>Private or self-hosted AI for data that must stay in-house.</p></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 07 · PROCESS ===================== -->
+      <section id="process" class="ai-section ai-dark ai-process" aria-labelledby="process-title">
+        <div class="ai-container">
+          <header class="ai-head ai-head--center">
+            <p class="ai-eyebrow ai-eyebrow--light" data-reveal><span class="ai-eyebrow__pill">Process</span><span class="ai-eyebrow__text">How We Work</span></p>
+            <h2 id="process-title" class="ai-h2" data-reveal style="--d: 80ms">
+              Six steps from idea to <em>AI in production.</em>
+            </h2>
+            <p class="ai-lead ai-lead--light" data-reveal style="--d: 140ms">
+              A clear path with a tangible output at every stage, so you can
+              see progress and decide what comes next.
+            </p>
+          </header>
+
+          <ol class="ai-timeline" id="aiTimeline">
+            <li class="ai-timeline__line" aria-hidden="true"><span id="aiTimelineFill"></span></li>
+            <li class="ai-step" data-reveal>
+              <span class="ai-step__dot" aria-hidden="true">01</span>
+              <div class="ai-step__card">
+                <h3>Discovery &amp; Requirement Analysis</h3>
+                <p>We map the workflow, review the data available and agree what success looks like, using measures you already track.</p>
+                <p class="ai-step__out"><i class="bi bi-box-arrow-down-right" aria-hidden="true"></i>Opportunity brief and data assessment</p>
+              </div>
+            </li>
+            <li class="ai-step" data-reveal>
+              <span class="ai-step__dot" aria-hidden="true">02</span>
+              <div class="ai-step__card">
+                <h3>Strategy &amp; Planning</h3>
+                <p>We choose the right approach, whether a hosted model, fine-tuning or custom machine learning, and plan the architecture, security and running costs.</p>
+                <p class="ai-step__out"><i class="bi bi-box-arrow-down-right" aria-hidden="true"></i>Solution architecture and delivery roadmap</p>
+              </div>
+            </li>
+            <li class="ai-step" data-reveal>
+              <span class="ai-step__dot" aria-hidden="true">03</span>
+              <div class="ai-step__card">
+                <h3>AI Development</h3>
+                <p>We build in short iterations and test the AI against real examples from your business, not just demo data.</p>
+                <p class="ai-step__out"><i class="bi bi-box-arrow-down-right" aria-hidden="true"></i>Working prototype with evaluation results</p>
+              </div>
+            </li>
+            <li class="ai-step" data-reveal>
+              <span class="ai-step__dot" aria-hidden="true">04</span>
+              <div class="ai-step__card">
+                <h3>Integration &amp; Testing</h3>
+                <p>We connect the AI to your systems, then test accuracy, edge cases, security and performance under load.</p>
+                <p class="ai-step__out"><i class="bi bi-box-arrow-down-right" aria-hidden="true"></i>Integrated, tested release candidate</p>
+              </div>
+            </li>
+            <li class="ai-step" data-reveal>
+              <span class="ai-step__dot" aria-hidden="true">05</span>
+              <div class="ai-step__card">
+                <h3>Deployment</h3>
+                <p>We release to the cloud or on-premises with monitoring and access controls in place, and train your team to use it.</p>
+                <p class="ai-step__out"><i class="bi bi-box-arrow-down-right" aria-hidden="true"></i>Live system, documentation and training</p>
+              </div>
+            </li>
+            <li class="ai-step" data-reveal>
+              <span class="ai-step__dot" aria-hidden="true">06</span>
+              <div class="ai-step__card">
+                <h3>Continuous Optimization &amp; Support</h3>
+                <p>We monitor quality and cost, re-tune as your data changes and add capabilities as your needs grow.</p>
+                <p class="ai-step__out"><i class="bi bi-box-arrow-down-right" aria-hidden="true"></i>Ongoing support and improvement plan</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== 08 · TECHNOLOGIES ===================== -->
+      <section id="technologies" class="ai-section ai-tech" aria-labelledby="tech-title">
+        <div class="ai-container">
+          <header class="ai-head ai-head--split">
+            <div>
+              <p class="ai-eyebrow" data-reveal><span class="ai-eyebrow__pill">Technology</span><span class="ai-eyebrow__text">Our AI Stack</span></p>
+              <h2 id="tech-title" class="ai-h2" data-reveal style="--d: 80ms">
+                The right tools, <em>chosen per project.</em>
+              </h2>
+            </div>
+            <p class="ai-lead" data-reveal style="--d: 140ms">
+              We stay model-agnostic and pick the stack that fits your data,
+              budget and hosting requirements. Explore it layer by layer.
+            </p>
+          </header>
+
+          <div class="ai-stackpanel" data-reveal style="--d: 120ms">
+            <div class="ai-stackpanel__layers" role="tablist" aria-label="AI stack layers" aria-orientation="vertical">
+              <p class="ai-stackpanel__label" aria-hidden="true">From product to infrastructure</p>
+              <button class="ai-layer" role="tab" id="tech-tab-apps" aria-controls="tech-panel-apps" aria-selected="false" tabindex="-1" style="--c: #f59e0b">
+                <span class="ai-layer__icon"><i class="bi bi-window-stack" aria-hidden="true"></i></span>
+                <span class="ai-layer__name">Where the AI ships</span>
+                <span class="ai-layer__count">4</span>
+              </button>
+              <button class="ai-layer is-active" role="tab" id="tech-tab-models" aria-controls="tech-panel-models" aria-selected="true" style="--c: #ff6b35">
+                <span class="ai-layer__icon"><i class="bi bi-stars" aria-hidden="true"></i></span>
+                <span class="ai-layer__name">Foundation models &amp; AI APIs</span>
+                <span class="ai-layer__count">5</span>
+              </button>
+              <button class="ai-layer" role="tab" id="tech-tab-llm" aria-controls="tech-panel-llm" aria-selected="false" tabindex="-1" style="--c: #8b5cf6">
+                <span class="ai-layer__icon"><i class="bi bi-bezier2" aria-hidden="true"></i></span>
+                <span class="ai-layer__name">LLM apps, retrieval &amp; data</span>
+                <span class="ai-layer__count">6</span>
+              </button>
+              <button class="ai-layer" role="tab" id="tech-tab-ml" aria-controls="tech-panel-ml" aria-selected="false" tabindex="-1" style="--c: #04a9ff">
+                <span class="ai-layer__icon"><i class="bi bi-diagram-3" aria-hidden="true"></i></span>
+                <span class="ai-layer__name">Machine learning &amp; data science</span>
+                <span class="ai-layer__count">8</span>
+              </button>
+              <button class="ai-layer" role="tab" id="tech-tab-cloud" aria-controls="tech-panel-cloud" aria-selected="false" tabindex="-1" style="--c: #10b981">
+                <span class="ai-layer__icon"><i class="bi bi-cloud-check" aria-hidden="true"></i></span>
+                <span class="ai-layer__name">Deployment &amp; cloud AI platforms</span>
+                <span class="ai-layer__count">7</span>
+              </button>
+            </div>
+            <div class="ai-stackpanel__stage">
+              <article class="ai-stackpanel__panel" role="tabpanel" id="tech-panel-apps" aria-labelledby="tech-tab-apps" tabindex="0" hidden style="--c: #f59e0b">
+                <header class="ai-stackpanel__head">
+                  <span class="ai-stackpanel__badge"><i class="bi bi-window-stack" aria-hidden="true"></i></span>
+                  <div><h3>Where the AI ships</h3><p>The web, mobile and backend frameworks our teams build products with.</p></div>
+                </header>
+                <ul class="ai-logos">
+                  <li class="ai-logo" style="--i: 0"><i class="devicon-react-original colored" aria-hidden="true"></i><span>React &amp; Next.js</span></li>
+                  <li class="ai-logo" style="--i: 1"><i class="devicon-flutter-plain colored" aria-hidden="true"></i><span>Flutter</span></li>
+                  <li class="ai-logo" style="--i: 2"><i class="devicon-laravel-original colored" aria-hidden="true"></i><span>Laravel</span></li>
+                  <li class="ai-logo" style="--i: 3"><i class="devicon-django-plain colored" aria-hidden="true"></i><span>Django</span></li>
+                </ul>
+              </article>
+              <article class="ai-stackpanel__panel is-active" role="tabpanel" id="tech-panel-models" aria-labelledby="tech-tab-models" tabindex="0" style="--c: #ff6b35">
+                <header class="ai-stackpanel__head">
+                  <span class="ai-stackpanel__badge"><i class="bi bi-stars" aria-hidden="true"></i></span>
+                  <div><h3>Foundation models &amp; AI APIs</h3><p>Hosted and open-weight large language models, chosen per task for quality, cost and privacy.</p></div>
+                </header>
+                <ul class="ai-logos">
+                  <li class="ai-logo" style="--i: 0"><span class="ai-logo__mono" style="--c: #10a37f">AI</span><span>OpenAI GPT models</span></li>
+                  <li class="ai-logo" style="--i: 1"><span class="ai-logo__mono" style="--c: #d97757">C</span><span>Anthropic Claude</span></li>
+                  <li class="ai-logo" style="--i: 2"><span class="ai-logo__mono" style="--c: #4285f4">G</span><span>Google Gemini</span></li>
+                  <li class="ai-logo" style="--i: 3"><i class="devicon-huggingface-plain colored" aria-hidden="true"></i><span>Hugging Face</span></li>
+                  <li class="ai-logo" style="--i: 4"><span class="ai-logo__mono" style="--c: #6366f1">OW</span><span>Open-weight models</span></li>
+                </ul>
+              </article>
+              <article class="ai-stackpanel__panel" role="tabpanel" id="tech-panel-llm" aria-labelledby="tech-tab-llm" tabindex="0" hidden style="--c: #8b5cf6">
+                <header class="ai-stackpanel__head">
+                  <span class="ai-stackpanel__badge"><i class="bi bi-bezier2" aria-hidden="true"></i></span>
+                  <div><h3>LLM apps, retrieval &amp; data</h3><p>Orchestration and vector search that ground AI answers in your own data.</p></div>
+                </header>
+                <ul class="ai-logos">
+                  <li class="ai-logo" style="--i: 0"><span class="ai-logo__mono" style="--c: #1c3c3c">LC</span><span>LangChain</span></li>
+                  <li class="ai-logo" style="--i: 1"><span class="ai-logo__mono" style="--c: #7c3aed">LI</span><span>LlamaIndex</span></li>
+                  <li class="ai-logo" style="--i: 2"><span class="ai-logo__mono" style="--c: #0ea5e9">VD</span><span>Vector databases</span></li>
+                  <li class="ai-logo" style="--i: 3"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i><span>PostgreSQL + pgvector</span></li>
+                  <li class="ai-logo" style="--i: 4"><i class="devicon-redis-plain colored" aria-hidden="true"></i><span>Redis</span></li>
+                  <li class="ai-logo" style="--i: 5"><i class="devicon-mongodb-plain colored" aria-hidden="true"></i><span>MongoDB</span></li>
+                </ul>
+              </article>
+              <article class="ai-stackpanel__panel" role="tabpanel" id="tech-panel-ml" aria-labelledby="tech-tab-ml" tabindex="0" hidden style="--c: #04a9ff">
+                <header class="ai-stackpanel__head">
+                  <span class="ai-stackpanel__badge"><i class="bi bi-diagram-3" aria-hidden="true"></i></span>
+                  <div><h3>Machine learning &amp; data science</h3><p>Frameworks for training, evaluating and serving custom machine learning models.</p></div>
+                </header>
+                <ul class="ai-logos">
+                  <li class="ai-logo" style="--i: 0"><i class="devicon-python-plain colored" aria-hidden="true"></i><span>Python</span></li>
+                  <li class="ai-logo" style="--i: 1"><i class="devicon-tensorflow-original colored" aria-hidden="true"></i><span>TensorFlow</span></li>
+                  <li class="ai-logo" style="--i: 2"><i class="devicon-pytorch-original colored" aria-hidden="true"></i><span>PyTorch</span></li>
+                  <li class="ai-logo" style="--i: 3"><i class="devicon-scikitlearn-plain colored" aria-hidden="true"></i><span>scikit-learn</span></li>
+                  <li class="ai-logo" style="--i: 4"><i class="devicon-pandas-plain colored" aria-hidden="true"></i><span>pandas</span></li>
+                  <li class="ai-logo" style="--i: 5"><i class="devicon-numpy-plain colored" aria-hidden="true"></i><span>NumPy</span></li>
+                  <li class="ai-logo" style="--i: 6"><i class="devicon-opencv-plain colored" aria-hidden="true"></i><span>OpenCV</span></li>
+                  <li class="ai-logo" style="--i: 7"><i class="devicon-jupyter-plain colored" aria-hidden="true"></i><span>Jupyter</span></li>
+                </ul>
+              </article>
+              <article class="ai-stackpanel__panel" role="tabpanel" id="tech-panel-cloud" aria-labelledby="tech-tab-cloud" tabindex="0" hidden style="--c: #10b981">
+                <header class="ai-stackpanel__head">
+                  <span class="ai-stackpanel__badge"><i class="bi bi-cloud-check" aria-hidden="true"></i></span>
+                  <div><h3>Deployment &amp; cloud AI platforms</h3><p>APIs, containers and cloud platforms that run AI reliably in production.</p></div>
+                </header>
+                <ul class="ai-logos">
+                  <li class="ai-logo" style="--i: 0"><i class="devicon-fastapi-plain colored" aria-hidden="true"></i><span>FastAPI</span></li>
+                  <li class="ai-logo" style="--i: 1"><i class="devicon-nodejs-plain colored" aria-hidden="true"></i><span>Node.js</span></li>
+                  <li class="ai-logo" style="--i: 2"><i class="devicon-docker-plain colored" aria-hidden="true"></i><span>Docker</span></li>
+                  <li class="ai-logo" style="--i: 3"><i class="devicon-kubernetes-plain colored" aria-hidden="true"></i><span>Kubernetes</span></li>
+                  <li class="ai-logo" style="--i: 4"><i class="devicon-amazonwebservices-plain-wordmark colored" aria-hidden="true"></i><span>AWS</span></li>
+                  <li class="ai-logo" style="--i: 5"><i class="devicon-azure-plain colored" aria-hidden="true"></i><span>Microsoft Azure</span></li>
+                  <li class="ai-logo" style="--i: 6"><i class="devicon-googlecloud-plain colored" aria-hidden="true"></i><span>Google Cloud</span></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="ai-marq" aria-hidden="true">
+            <div class="ai-marq__track"><div class="ai-marq__group"><span class="ai-marq__item"><i class="devicon-react-original colored" aria-hidden="true"></i>React &amp; Next.js</span><span class="ai-marq__item"><i class="devicon-flutter-plain colored" aria-hidden="true"></i>Flutter</span><span class="ai-marq__item"><i class="devicon-laravel-original colored" aria-hidden="true"></i>Laravel</span><span class="ai-marq__item"><i class="devicon-django-plain colored" aria-hidden="true"></i>Django</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #10a37f">AI</span>OpenAI GPT models</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #d97757">C</span>Anthropic Claude</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #4285f4">G</span>Google Gemini</span><span class="ai-marq__item"><i class="devicon-huggingface-plain colored" aria-hidden="true"></i>Hugging Face</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #6366f1">OW</span>Open-weight models</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #1c3c3c">LC</span>LangChain</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #7c3aed">LI</span>LlamaIndex</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #0ea5e9">VD</span>Vector databases</span><span class="ai-marq__item"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i>PostgreSQL + pgvector</span><span class="ai-marq__item"><i class="devicon-redis-plain colored" aria-hidden="true"></i>Redis</span><span class="ai-marq__item"><i class="devicon-mongodb-plain colored" aria-hidden="true"></i>MongoDB</span><span class="ai-marq__item"><i class="devicon-python-plain colored" aria-hidden="true"></i>Python</span><span class="ai-marq__item"><i class="devicon-tensorflow-original colored" aria-hidden="true"></i>TensorFlow</span><span class="ai-marq__item"><i class="devicon-pytorch-original colored" aria-hidden="true"></i>PyTorch</span><span class="ai-marq__item"><i class="devicon-scikitlearn-plain colored" aria-hidden="true"></i>scikit-learn</span><span class="ai-marq__item"><i class="devicon-pandas-plain colored" aria-hidden="true"></i>pandas</span><span class="ai-marq__item"><i class="devicon-numpy-plain colored" aria-hidden="true"></i>NumPy</span><span class="ai-marq__item"><i class="devicon-opencv-plain colored" aria-hidden="true"></i>OpenCV</span><span class="ai-marq__item"><i class="devicon-jupyter-plain colored" aria-hidden="true"></i>Jupyter</span><span class="ai-marq__item"><i class="devicon-fastapi-plain colored" aria-hidden="true"></i>FastAPI</span><span class="ai-marq__item"><i class="devicon-nodejs-plain colored" aria-hidden="true"></i>Node.js</span><span class="ai-marq__item"><i class="devicon-docker-plain colored" aria-hidden="true"></i>Docker</span><span class="ai-marq__item"><i class="devicon-kubernetes-plain colored" aria-hidden="true"></i>Kubernetes</span><span class="ai-marq__item"><i class="devicon-amazonwebservices-plain-wordmark colored" aria-hidden="true"></i>AWS</span><span class="ai-marq__item"><i class="devicon-azure-plain colored" aria-hidden="true"></i>Microsoft Azure</span><span class="ai-marq__item"><i class="devicon-googlecloud-plain colored" aria-hidden="true"></i>Google Cloud</span></div><div class="ai-marq__group"><span class="ai-marq__item"><i class="devicon-react-original colored" aria-hidden="true"></i>React &amp; Next.js</span><span class="ai-marq__item"><i class="devicon-flutter-plain colored" aria-hidden="true"></i>Flutter</span><span class="ai-marq__item"><i class="devicon-laravel-original colored" aria-hidden="true"></i>Laravel</span><span class="ai-marq__item"><i class="devicon-django-plain colored" aria-hidden="true"></i>Django</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #10a37f">AI</span>OpenAI GPT models</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #d97757">C</span>Anthropic Claude</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #4285f4">G</span>Google Gemini</span><span class="ai-marq__item"><i class="devicon-huggingface-plain colored" aria-hidden="true"></i>Hugging Face</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #6366f1">OW</span>Open-weight models</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #1c3c3c">LC</span>LangChain</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #7c3aed">LI</span>LlamaIndex</span><span class="ai-marq__item"><span class="ai-logo__mono" style="--c: #0ea5e9">VD</span>Vector databases</span><span class="ai-marq__item"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i>PostgreSQL + pgvector</span><span class="ai-marq__item"><i class="devicon-redis-plain colored" aria-hidden="true"></i>Redis</span><span class="ai-marq__item"><i class="devicon-mongodb-plain colored" aria-hidden="true"></i>MongoDB</span><span class="ai-marq__item"><i class="devicon-python-plain colored" aria-hidden="true"></i>Python</span><span class="ai-marq__item"><i class="devicon-tensorflow-original colored" aria-hidden="true"></i>TensorFlow</span><span class="ai-marq__item"><i class="devicon-pytorch-original colored" aria-hidden="true"></i>PyTorch</span><span class="ai-marq__item"><i class="devicon-scikitlearn-plain colored" aria-hidden="true"></i>scikit-learn</span><span class="ai-marq__item"><i class="devicon-pandas-plain colored" aria-hidden="true"></i>pandas</span><span class="ai-marq__item"><i class="devicon-numpy-plain colored" aria-hidden="true"></i>NumPy</span><span class="ai-marq__item"><i class="devicon-opencv-plain colored" aria-hidden="true"></i>OpenCV</span><span class="ai-marq__item"><i class="devicon-jupyter-plain colored" aria-hidden="true"></i>Jupyter</span><span class="ai-marq__item"><i class="devicon-fastapi-plain colored" aria-hidden="true"></i>FastAPI</span><span class="ai-marq__item"><i class="devicon-nodejs-plain colored" aria-hidden="true"></i>Node.js</span><span class="ai-marq__item"><i class="devicon-docker-plain colored" aria-hidden="true"></i>Docker</span><span class="ai-marq__item"><i class="devicon-kubernetes-plain colored" aria-hidden="true"></i>Kubernetes</span><span class="ai-marq__item"><i class="devicon-amazonwebservices-plain-wordmark colored" aria-hidden="true"></i>AWS</span><span class="ai-marq__item"><i class="devicon-azure-plain colored" aria-hidden="true"></i>Microsoft Azure</span><span class="ai-marq__item"><i class="devicon-googlecloud-plain colored" aria-hidden="true"></i>Google Cloud</span></div></div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===================== 09 · SCENARIOS / CASE STUDIES ===================== -->
+      <section id="scenarios" class="ai-section ai-dark ai-scenarios" aria-labelledby="scenarios-title">
+        <div class="ai-container">
+          <header class="ai-head ai-head--split">
+            <div>
+              <p class="ai-eyebrow ai-eyebrow--light" data-reveal><span class="ai-eyebrow__pill">Projects</span><span class="ai-eyebrow__text">Featured Concepts</span></p>
+              <h2 id="scenarios-title" class="ai-h2" data-reveal style="--d: 80ms">
+                What an AI project <em>looks like.</em>
+              </h2>
+            </div>
+            <p class="ai-lead ai-lead--light" data-reveal style="--d: 140ms">
+              <strong class="ai-flag"><i class="bi bi-info-circle" aria-hidden="true"></i>Illustrative scenarios</strong>
+              The examples below are conceptual. They show how we would
+              approach typical problems in sectors we serve; they are not
+              client case studies and include no client results.
+            </p>
+          </header>
+
+          <div class="ai-stackcards">
+            <!-- Scenario A -->
+            <article class="ai-case" style="--i: 0">
+              <div class="ai-case__copy">
+                <p class="ai-case__meta"><span class="ai-case__badge">Concept 01</span>Education · Chatbot + NLP</p>
+                <h3>Admissions &amp; student services assistant</h3>
+                <dl class="ai-case__facts">
+                  <div><dt>Project overview</dt><dd>A bilingual assistant on a university's website and student portal, connected to its academic ERP.</dd></div>
+                  <div><dt>Business challenge</dt><dd>Admissions staff answer the same questions about deadlines, fees and requirements over and over every intake.</dd></div>
+                  <div><dt>AI solution</dt><dd>An assistant answers from approved admission documents, checks application status in the ERP and hands complex cases to staff.</dd></div>
+                  <div><dt>Results &amp; impact we'd measure</dt><dd>Response time, share of questions resolved without staff and applicant satisfaction.</dd></div>
+                </dl>
+              </div>
+              <div class="ai-case__visual ai-case__visual--chat" aria-hidden="true">
+                <div class="ai-app">
+                  <div class="ai-app__bar"><span class="ai-app__avatar"><svg class="cr-mini cr-mini--chatty " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="36" ry="6"/><g class="cr-body">
+<path d="M80 42 V24" stroke="#e8467c" stroke-width="4" stroke-linecap="round"/><circle class="cr-glow" cx="80" cy="20" r="7" fill="#ffd166"/>
+<path d="M28 96 C28 58 52 40 80 40 C108 40 132 58 132 96 C132 128 110 142 80 142 C50 142 28 128 28 96Z" fill="url(#crg-chat)"/>
+<ellipse cx="56" cy="62" rx="15" ry="8" fill="#fff" opacity=".55" transform="rotate(-28 56 62)"/><g transform="translate(64 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(96 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="50" cy="108" r="6" fill="#ff4f86" opacity=".35"/><circle cx="110" cy="108" r="6" fill="#ff4f86" opacity=".35"/><path d="M72 112 Q80 120 88 112" stroke="#4a1830" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-wave" d="M130 104 q14 -2 18 -16" stroke="#e8467c" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g class="cr-prop"><rect x="108" y="22" width="44" height="28" rx="13" fill="#fff"/><path d="M118 49 L113 59 L128 49Z" fill="#fff"/>
+<circle class="cr-dot" cx="120" cy="36" r="3.2" fill="#ff8a5c"/><circle class="cr-dot" cx="130" cy="36" r="3.2" fill="#ff8a5c"/><circle class="cr-dot" cx="140" cy="36" r="3.2" fill="#ff8a5c"/></g>
+</g></svg></span><span><b>Admissions assistant</b><small><i></i>Online</small></span></div>
+                  <div class="ai-app__chat">
+                    <p class="ai-msg ai-msg--user" style="--s: 0">When is the last date to apply for the spring intake?</p>
+                    <p class="ai-msg ai-msg--bot" style="--s: 1">Here's the spring deadline from the current admission notice, plus the documents you'll need.</p>
+                    <p class="ai-msg ai-msg--bot" style="--s: 2">Shall I check your application status?</p>
+                    <div class="ai-msg__chips" style="--s: 3"><span>Check my status</span><span>Fee details</span></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Scenario B -->
+            <article class="ai-case" style="--i: 1">
+              <div class="ai-case__copy">
+                <p class="ai-case__meta"><span class="ai-case__badge">Concept 02</span>Manufacturing · Document AI + Automation</p>
+                <h3>Supplier invoice &amp; purchase-order processing</h3>
+                <dl class="ai-case__facts">
+                  <div><dt>Project overview</dt><dd>An intake pipeline for a manufacturer's accounts-payable team, feeding the existing ERP.</dd></div>
+                  <div><dt>Business challenge</dt><dd>Invoices arrive as scans and PDFs in many layouts, and staff key each one in and match it to purchase orders manually.</dd></div>
+                  <div><dt>AI solution</dt><dd>OCR and a language model extract invoice fields, match them to open POs and send only mismatches for human review.</dd></div>
+                  <div><dt>Results &amp; impact we'd measure</dt><dd>Processing time per invoice, entry error rate and the share of invoices processed without manual handling.</dd></div>
+                </dl>
+              </div>
+              <div class="ai-case__visual ai-case__visual--doc" aria-hidden="true">
+                <div class="ai-scan">
+                  <div class="ai-mini-doc">
+                    <span class="ai-mini-doc__scan"></span>
+                    <p class="ai-mini-doc__head">INVOICE <span>PDF · scan</span></p>
+                    <p class="ai-mini-doc__line" style="--s: 0"><b>Vendor</b><em>Supplier Ltd.</em></p>
+                    <p class="ai-mini-doc__line" style="--s: 1"><b>PO ref.</b><em>PO-XXXX</em></p>
+                    <p class="ai-mini-doc__line" style="--s: 2"><b>Amount</b><em>BDT ••••••</em></p>
+                    <p class="ai-mini-doc__line" style="--s: 3"><b>Due date</b><em>dd/mm/yyyy</em></p>
+                    <p class="ai-mini-doc__ok"><i class="bi bi-check2-circle"></i>Matched to open PO</p>
+                  </div>
+                  <span class="ai-scan__bot"><svg class="cr-mini cr-mini--oculo " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="34" ry="6"/><g class="cr-body">
+<path d="M38 140 V88 C38 60 57 40 80 40 C103 40 122 60 122 88 V140 Q111 130 101 140 Q90 130 80 140 Q70 130 59 140 Q48 130 38 140Z" fill="url(#crg-vis)"/>
+<ellipse cx="58" cy="62" rx="13" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 58 62)"/>
+<circle class="cr-scan" cx="80" cy="86" r="31" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 7" opacity=".75"/>
+<g transform="translate(80 86)"><g class="cr-lid"><circle r="24" fill="#fff"/><g class="cr-pupil" data-max="9"><circle r="13" fill="url(#crg-iris)"/><circle r="6" fill="#0b1530"/><circle cx="3.5" cy="-4" r="2.6" fill="#fff"/></g></g></g>
+<circle cx="54" cy="118" r="6" fill="#ff7eb3" opacity=".35"/><circle cx="106" cy="118" r="6" fill="#ff7eb3" opacity=".35"/><path d="M75 122 Q80 130 85 122" stroke="#0b2a5c" stroke-width="3" fill="none" stroke-linecap="round"/>
+</g></svg></span>
+                  <span class="ai-scan__beam"></span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Scenario C -->
+            <article class="ai-case" style="--i: 2">
+              <div class="ai-case__copy">
+                <p class="ai-case__meta"><span class="ai-case__badge">Concept 03</span>Retail &amp; E-commerce · Predictive Analytics</p>
+                <h3>Demand forecasting for an online retailer</h3>
+                <dl class="ai-case__facts">
+                  <div><dt>Project overview</dt><dd>A forecasting service and dashboard for a multi-category online store, linked to its inventory system.</dd></div>
+                  <div><dt>Business challenge</dt><dd>Popular items sell out during campaigns while slow-moving stock ties up cash in the warehouse.</dd></div>
+                  <div><dt>AI solution</dt><dd>A model trained on sales history, seasonality and promotions forecasts demand per product and suggests reorder points.</dd></div>
+                  <div><dt>Results &amp; impact we'd measure</dt><dd>Forecast accuracy, stock-out frequency and the value of excess inventory.</dd></div>
+                </dl>
+              </div>
+              <div class="ai-case__visual ai-case__visual--chart" aria-hidden="true">
+                <div class="ai-fc">
+                  <div class="ai-fc__head">
+                    <span><b>Demand forecast</b><small>Product A · weekly units</small></span>
+                    <span class="ai-fc__live"><i></i>AI model</span>
+                  </div>
+                  <ul class="ai-fc__legend"><li class="is-actual">Actual</li><li class="is-forecast">AI forecast</li><li class="is-band">Confidence</li></ul>
+                  <svg viewBox="0 0 320 170" class="ai-fc__svg">
+                    <defs>
+                      <linearGradient id="aiFcArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04a9ff" stop-opacity=".35"/><stop offset="1" stop-color="#04a9ff" stop-opacity="0"/></linearGradient>
+                      <linearGradient id="aiFcBand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff8a5c" stop-opacity=".05"/><stop offset="1" stop-color="#ff8a5c" stop-opacity=".32"/></linearGradient>
+                    </defs>
+                    <g class="ai-fc__grid"><line x1="24" y1="20" x2="312" y2="20"/><line x1="24" y1="60" x2="312" y2="60"/><line x1="24" y1="100" x2="312" y2="100"/><line x1="24" y1="140" x2="312" y2="140"/></g>
+                    <g class="ai-fc__x"><text x="30" y="160">W1</text><text x="78" y="160">W2</text><text x="126" y="160">W3</text><text x="174" y="160">W4</text><text x="222" y="160">W5</text><text x="270" y="160">W6</text></g>
+                    <path class="ai-fc__area" d="M24 128 C 50 118, 66 96, 90 104 S 130 82, 150 92 S 180 74, 196 80 L196 140 L24 140Z" fill="url(#aiFcArea)"/>
+                    <path class="ai-fc__band" d="M196 72 C 230 58, 270 42, 312 32 L312 92 C 270 96, 230 100, 196 88Z" fill="url(#aiFcBand)"/>
+                    <path class="ai-fc__actual" d="M24 128 C 50 118, 66 96, 90 104 S 130 82, 150 92 S 180 74, 196 80"/>
+                    <path class="ai-fc__forecast" d="M196 80 C 230 76, 270 64, 312 58"/>
+                    <line class="ai-fc__now" x1="196" y1="14" x2="196" y2="140"/>
+                    <circle class="ai-fc__pulse" cx="196" cy="80" r="10"/>
+                    <circle class="ai-fc__pt" cx="196" cy="80" r="5"/>
+                    <circle class="ai-fc__pt ai-fc__pt--f" cx="312" cy="58" r="4"/>
+                  </svg>
+                  <div class="ai-fc__tip"><i class="bi bi-lightbulb"></i>Reorder point suggested</div>
+                  <span class="ai-fc__bot"><svg class="cr-mini cr-mini--graphy " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="40" ry="6"/><g class="cr-body">
+<rect x="32" y="48" width="92" height="92" rx="32" fill="url(#crg-ml)"/>
+<ellipse cx="56" cy="66" rx="14" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 56 66)"/><g transform="translate(64 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(94 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="50" cy="108" r="6" fill="#ff7a9c" opacity=".35"/><circle cx="110" cy="108" r="6" fill="#ff7a9c" opacity=".35"/><path d="M73 112 Q80 120 87 112" stroke="#064e3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g class="cr-prop"><rect x="104" y="12" width="48" height="38" rx="9" fill="#fff"/>
+<rect class="cr-bar" x="112" y="32" width="7" height="12" rx="2" fill="#34d399"/><rect class="cr-bar" x="123" y="26" width="7" height="18" rx="2" fill="#04a9ff"/><rect class="cr-bar" x="134" y="19" width="7" height="25" rx="2" fill="#ff6b35"/></g>
+<path d="M124 112 q14 -6 14 -26" stroke="#0e9f6e" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g></svg></span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="ai-case__more" data-reveal>
+            Want to see our delivered software work?
+            <a href="portfolio.html" class="ai-link-arrow ai-link-arrow--light">Browse our portfolio <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== 10 · WHY CHOOSE US ===================== -->
+      <section id="why-us" class="ai-section ai-why" aria-labelledby="why-title">
+        <div class="ai-container">
+          <header class="ai-head ai-head--center">
+            <p class="ai-eyebrow" data-reveal><span class="ai-eyebrow__pill">Why Us</span><span class="ai-eyebrow__text">Our Difference</span></p>
+            <h2 id="why-title" class="ai-h2" data-reveal style="--d: 80ms">
+              A software company first. <em>That's the point.</em>
+            </h2>
+            <p class="ai-lead" data-reveal style="--d: 140ms">
+              AI only creates value when it ships as reliable, secure software.
+              That is the work we have been doing for years.
+            </p>
+          </header>
+
+          <div class="ai-bento">
+            <article class="ai-bento__item ai-bento__item--hero" data-reveal>
+              <div class="ai-bento__stage" aria-hidden="true">
+                <span class="ai-bento__orbit"></span>
+                <span class="ai-bento__chip ai-bento__chip--a"><i class="bi bi-flag"></i>Business goal</span>
+                <span class="ai-bento__chip ai-bento__chip--b"><i class="bi bi-database"></i>Your data</span>
+                <span class="ai-bento__chip ai-bento__chip--c"><i class="bi bi-graph-up-arrow"></i>Measured outcome</span>
+                <svg class="cr-mini cr-mini--bolt ai-bento__bolt" viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="34" ry="6"/><g class="cr-body">
+<path d="M80 40 V24" stroke="#4f7cff" stroke-width="4" stroke-linecap="round"/><circle class="cr-glow cr-glow--blue" cx="80" cy="20" r="6.5" fill="#ff6b35"/>
+<rect x="26" y="66" width="12" height="26" rx="6" fill="#3557d6"/><rect x="122" y="66" width="12" height="26" rx="6" fill="#3557d6"/>
+<rect x="56" y="112" width="48" height="30" rx="13" fill="url(#crg-bot)"/>
+<rect x="34" y="38" width="92" height="76" rx="26" fill="url(#crg-bot)"/>
+<ellipse cx="54" cy="52" rx="13" ry="6" fill="#fff" opacity=".55" transform="rotate(-18 54 52)"/>
+<rect x="44" y="52" width="72" height="50" rx="17" fill="#0b1530"/>
+<g transform="translate(80 74)"><g class="cr-lid"><rect x="-22" y="-12" width="44" height="24" fill="none"/><g class="cr-pupil" data-max="4"><rect x="-17" y="-9" width="11" height="15" rx="5.5" fill="#5ee7ff"/><rect x="6" y="-9" width="11" height="15" rx="5.5" fill="#5ee7ff"/></g></g></g>
+<path d="M72 92 Q80 98 88 92" stroke="#5ee7ff" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<circle cx="80" cy="127" r="4" fill="#ffd166"/>
+</g></svg>
+              </div>
+              <div class="ai-bento__copy">
+                <span class="ai-bento__kicker"><i class="bi bi-bullseye" aria-hidden="true"></i>Our first principle</span>
+                <h3>Business-Focused AI Development</h3>
+                <p>Every engagement starts from a business problem you can measure. If a simpler, non-AI solution is the better choice, we'll tell you.</p>
+              </div>
+            </article>
+            <article class="ai-bento__item " style="--tint: #efe2ff; --d: 60ms" data-reveal>
+              <span class="ai-bento__char"><svg class="cr-mini cr-mini--gizmo " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="38" ry="6"/><g class="cr-body">
+<circle class="cr-gear" cx="80" cy="64" r="34" fill="none" stroke="#c9a8ff" stroke-width="13" stroke-dasharray="9 7"/>
+<circle cx="80" cy="64" r="24" fill="#efe4ff"/>
+<path d="M32 104 C32 72 54 54 80 54 C106 54 128 72 128 104 C128 132 108 144 80 144 C52 144 32 132 32 104Z" fill="url(#crg-auto)"/>
+<ellipse cx="58" cy="74" rx="13" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 58 74)"/><g transform="translate(66 100)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(94 100)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="52" cy="118" r="6" fill="#ff7ab8" opacity=".35"/><circle cx="108" cy="118" r="6" fill="#ff7ab8" opacity=".35"/><path d="M74 122 Q80 130 86 122" stroke="#2e1065" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-wave" d="M126 112 q16 -6 18 -24" stroke="#6b3fe0" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g></svg></span>
+              <h3>Custom-Built Solutions</h3>
+              <p>Shaped around your workflows, data and users, not a generic template with your logo on it.</p>
+            </article>
+            <article class="ai-bento__item " style="--tint: #d6f7e8; --d: 120ms" data-reveal>
+              <span class="ai-bento__char"><svg class="cr-mini cr-mini--graphy " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="40" ry="6"/><g class="cr-body">
+<rect x="32" y="48" width="92" height="92" rx="32" fill="url(#crg-ml)"/>
+<ellipse cx="56" cy="66" rx="14" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 56 66)"/><g transform="translate(64 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(94 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="50" cy="108" r="6" fill="#ff7a9c" opacity=".35"/><circle cx="110" cy="108" r="6" fill="#ff7a9c" opacity=".35"/><path d="M73 112 Q80 120 87 112" stroke="#064e3b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g class="cr-prop"><rect x="104" y="12" width="48" height="38" rx="9" fill="#fff"/>
+<rect class="cr-bar" x="112" y="32" width="7" height="12" rx="2" fill="#34d399"/><rect class="cr-bar" x="123" y="26" width="7" height="18" rx="2" fill="#04a9ff"/><rect class="cr-bar" x="134" y="19" width="7" height="25" rx="2" fill="#ff6b35"/></g>
+<path d="M124 112 q14 -6 14 -26" stroke="#0e9f6e" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g></svg></span>
+              <h3>Scalable Architecture</h3>
+              <p>Built to handle more data, more users and newer models without starting over.</p>
+            </article>
+            <article class="ai-bento__item " style="--tint: #d6f1ff; --d: 60ms" data-reveal>
+              <span class="ai-bento__char"><svg class="cr-mini cr-mini--oculo " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="34" ry="6"/><g class="cr-body">
+<path d="M38 140 V88 C38 60 57 40 80 40 C103 40 122 60 122 88 V140 Q111 130 101 140 Q90 130 80 140 Q70 130 59 140 Q48 130 38 140Z" fill="url(#crg-vis)"/>
+<ellipse cx="58" cy="62" rx="13" ry="7" fill="#fff" opacity=".55" transform="rotate(-28 58 62)"/>
+<circle class="cr-scan" cx="80" cy="86" r="31" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 7" opacity=".75"/>
+<g transform="translate(80 86)"><g class="cr-lid"><circle r="24" fill="#fff"/><g class="cr-pupil" data-max="9"><circle r="13" fill="url(#crg-iris)"/><circle r="6" fill="#0b1530"/><circle cx="3.5" cy="-4" r="2.6" fill="#fff"/></g></g></g>
+<circle cx="54" cy="118" r="6" fill="#ff7eb3" opacity=".35"/><circle cx="106" cy="118" r="6" fill="#ff7eb3" opacity=".35"/><path d="M75 122 Q80 130 85 122" stroke="#0b2a5c" stroke-width="3" fill="none" stroke-linecap="round"/>
+</g><g class="cr-badge"><path d="M118 96 L136 102 V116 C136 128 127 136 118 140 C109 136 100 128 100 116 V102Z" fill="#0b1220"/><path d="M111 118 l5 5 l10 -11" stroke="#5ee7ff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span>
+              <h3>Secure Integration</h3>
+              <p>Role-based access, encryption, audit logs and data-handling rules agreed with you before any data moves.</p>
+            </article>
+            <article class="ai-bento__item " style="--tint: #ffe0cc; --d: 120ms" data-reveal>
+              <span class="ai-bento__char"><svg class="cr-mini cr-mini--chatty " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="36" ry="6"/><g class="cr-body">
+<path d="M80 42 V24" stroke="#e8467c" stroke-width="4" stroke-linecap="round"/><circle class="cr-glow" cx="80" cy="20" r="7" fill="#ffd166"/>
+<path d="M28 96 C28 58 52 40 80 40 C108 40 132 58 132 96 C132 128 110 142 80 142 C50 142 28 128 28 96Z" fill="url(#crg-chat)"/>
+<ellipse cx="56" cy="62" rx="15" ry="8" fill="#fff" opacity=".55" transform="rotate(-28 56 62)"/><g transform="translate(64 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(96 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="50" cy="108" r="6" fill="#ff4f86" opacity=".35"/><circle cx="110" cy="108" r="6" fill="#ff4f86" opacity=".35"/><path d="M72 112 Q80 120 88 112" stroke="#4a1830" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-wave" d="M130 104 q14 -2 18 -16" stroke="#e8467c" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g class="cr-prop"><rect x="108" y="22" width="44" height="28" rx="13" fill="#fff"/><path d="M118 49 L113 59 L128 49Z" fill="#fff"/>
+<circle class="cr-dot" cx="120" cy="36" r="3.2" fill="#ff8a5c"/><circle class="cr-dot" cx="130" cy="36" r="3.2" fill="#ff8a5c"/><circle class="cr-dot" cx="140" cy="36" r="3.2" fill="#ff8a5c"/></g>
+</g><g class="cr-badge"><rect x="2" y="96" width="44" height="30" rx="10" fill="#0b1220"/><text x="24" y="116" text-anchor="middle" font-size="14" font-weight="800" fill="#5ee7ff" font-family="JetBrains Mono, monospace">&lt;/&gt;</text></g></svg></span>
+              <h3>Experienced Software Development</h3>
+              <p>Delivered by the same team that builds our web, mobile, ERP and e-commerce systems, so the AI ships as production-grade software.</p>
+            </article>
+            <article class="ai-bento__item ai-bento__item--wide" style="--tint: #ece3ff" data-reveal>
+              <span class="ai-bento__char"><svg class="cr-mini cr-mini--nimbus " viewBox="0 0 160 160" aria-hidden="true" focusable="false"><ellipse class="cr-shadow" cx="80" cy="150" rx="42" ry="6"/><g class="cr-body">
+<path d="M36 130 A24 24 0 0 1 32 88 A28 28 0 0 1 70 58 A32 32 0 0 1 124 72 A26 26 0 0 1 128 130 C110 138 54 138 36 130Z" fill="url(#crg-cloud)"/>
+<ellipse cx="62" cy="74" rx="16" ry="7" fill="#fff" opacity=".55" transform="rotate(-20 62 74)"/><g transform="translate(66 102)"><g class="cr-lid"><ellipse rx="9" ry="11" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="4.5"><circle r="5" fill="#1b1f3b"/><circle cx="1.8" cy="-2.2" r="1.8" fill="#fff"/></g></g></g><g transform="translate(94 102)"><g class="cr-lid"><ellipse rx="9" ry="11" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="4.5"><circle r="5" fill="#1b1f3b"/><circle cx="1.8" cy="-2.2" r="1.8" fill="#fff"/></g></g></g><circle cx="54" cy="116" r="6" fill="#ff6fae" opacity=".35"/><circle cx="106" cy="116" r="6" fill="#ff6fae" opacity=".35"/><path d="M74 118 Q80 126 86 118" stroke="#3b2a6b" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-spark" transform="translate(30 46) scale(1)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ffd166"/><path class="cr-spark" transform="translate(136 40) scale(0.8)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#ff8ac0"/><path class="cr-spark" transform="translate(144 96) scale(0.6)" d="M0 -8 Q1.6 -1.6 8 0 Q1.6 1.6 0 8 Q-1.6 1.6 -8 0 Q-1.6 -1.6 0 -8Z" fill="#8fd3ff"/>
+</g><g class="cr-badge"><path d="M120 110 c-6 -10 -20 -4 -14 6 l14 14 l14 -14 c6 -10 -8 -16 -14 -6z" fill="#ff6b8b"/></g></svg></span>
+              <div>
+                <h3>Ongoing Technical Support</h3>
+                <p>Monitoring, maintenance and improvements after launch, from a team that already knows your system.</p>
+              </div>
+              <a href="contact.html" class="ai-btn ai-btn--primary">Start a conversation <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 11 · FAQ ===================== -->
+      <section id="faq" class="ai-section ai-faq" aria-labelledby="faq-title">
+        <div class="ai-container ai-faq__layout">
+          <div class="ai-faq__aside">
+            <p class="ai-eyebrow" data-reveal><span class="ai-eyebrow__pill">FAQ</span><span class="ai-eyebrow__text">Common Questions</span></p>
+            <h2 id="faq-title" class="ai-h2" data-reveal style="--d: 80ms">
+              Questions we hear <em>before every AI project.</em>
+            </h2>
+            <p class="ai-lead" data-reveal style="--d: 120ms">
+              Straight answers about scope, data, security, timelines and cost.
+            </p>
+
+            <figure class="ai-faq-art" data-reveal="scale" style="--d: 160ms">
+              <svg class="ai-faq-art__svg" viewBox="0 0 420 300" role="img" aria-labelledby="faqArtTitle">
+                <title id="faqArtTitle">Illustration: a question bubble, an answer bubble and a friendly AI assistant</title>
+                <circle cx="210" cy="165" r="128" fill="#e3f3ff"/>
+                <circle cx="210" cy="165" r="98" fill="none" stroke="#bfe3fb" stroke-width="1.5" stroke-dasharray="4 7" class="ai-faq-art__ring"/>
+                <path d="M120 120 C 160 70, 260 70, 300 140" fill="none" stroke="#9fd6f7" stroke-width="2" stroke-dasharray="3 8" class="ai-faq-art__path"/>
+                <g class="ai-faq-art__q">
+                  <rect x="40" y="44" width="122" height="84" rx="24" fill="#04a9ff"/>
+                  <path d="M70 126 L62 150 L92 128Z" fill="#04a9ff"/>
+                  <text x="101" y="105" text-anchor="middle" font-size="58" font-weight="800" fill="#fff" font-family="Plus Jakarta Sans, sans-serif">?</text>
+                </g>
+                <g class="ai-faq-art__a">
+                  <rect x="258" y="96" width="132" height="82" rx="22" fill="#fff" stroke="#d6e9f8"/>
+                  <path d="M352 176 L364 198 L334 178Z" fill="#fff" stroke="#d6e9f8"/>
+                  <path d="M335 176 L352 176" stroke="#fff" stroke-width="3"/>
+                  <rect x="278" y="116" width="78" height="8" rx="4" fill="#0b1220" opacity=".85"/>
+                  <rect x="278" y="132" width="92" height="7" rx="3.5" fill="#cbd8e6"/>
+                  <rect x="278" y="146" width="64" height="7" rx="3.5" fill="#cbd8e6"/>
+                  <circle cx="370" cy="96" r="13" fill="#22c55e"/>
+                  <path d="M364 96 l4 4 l8 -8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <svg x="130" y="128" width="160" height="160" viewBox="0 0 160 160" overflow="visible"><ellipse class="cr-shadow" cx="80" cy="150" rx="36" ry="6"/><g class="cr-body">
+<path d="M80 42 V24" stroke="#e8467c" stroke-width="4" stroke-linecap="round"/><circle class="cr-glow" cx="80" cy="20" r="7" fill="#ffd166"/>
+<path d="M28 96 C28 58 52 40 80 40 C108 40 132 58 132 96 C132 128 110 142 80 142 C50 142 28 128 28 96Z" fill="url(#crg-chat)"/>
+<ellipse cx="56" cy="62" rx="15" ry="8" fill="#fff" opacity=".55" transform="rotate(-28 56 62)"/><g transform="translate(64 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><g transform="translate(96 90)"><g class="cr-lid"><ellipse rx="10" ry="12" fill="#fff" stroke="rgba(30,20,60,.12)" stroke-width="1"/><g class="cr-pupil" data-max="5.0"><circle r="5.5" fill="#1b1f3b"/><circle cx="1.9" cy="-2.5" r="2.0" fill="#fff"/></g></g></g><circle cx="50" cy="108" r="6" fill="#ff4f86" opacity=".35"/><circle cx="110" cy="108" r="6" fill="#ff4f86" opacity=".35"/><path d="M72 112 Q80 120 88 112" stroke="#4a1830" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path class="cr-wave" d="M130 104 q14 -2 18 -16" stroke="#e8467c" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g class="cr-prop"><rect x="108" y="22" width="44" height="28" rx="13" fill="#fff"/><path d="M118 49 L113 59 L128 49Z" fill="#fff"/>
+<circle class="cr-dot" cx="120" cy="36" r="3.2" fill="#ff8a5c"/><circle class="cr-dot" cx="130" cy="36" r="3.2" fill="#ff8a5c"/><circle class="cr-dot" cx="140" cy="36" r="3.2" fill="#ff8a5c"/></g>
+</g></svg>
+                <text x="30" y="210" font-size="26" font-weight="800" fill="#ff6b35" class="ai-faq-art__mark" font-family="Plus Jakarta Sans, sans-serif">?</text>
+                <text x="372" y="250" font-size="20" font-weight="800" fill="#04a9ff" class="ai-faq-art__mark ai-faq-art__mark--2" font-family="Plus Jakarta Sans, sans-serif">?</text>
+                <text x="188" y="30" font-size="16" font-weight="800" fill="#7fc8f4" class="ai-faq-art__mark ai-faq-art__mark--3" font-family="Plus Jakarta Sans, sans-serif">?</text>
+              </svg>
+            </figure>
+          </div>
+
+          <div class="ai-faq__main" data-reveal style="--d: 120ms">
+            <div class="ai-faq__list">
+              <details class="ai-faq__item" open>
+                <summary>
+                  <span class="ai-faq__num">01</span>
+                  <span class="ai-faq__q">What AI development services do you offer?</span>
+                  <span class="ai-faq__toggle" aria-hidden="true"><i></i><i></i></span>
+                </summary>
+                <div class="ai-faq__answer"><p>We build AI chatbots and assistants, generative AI tools, machine learning models, intelligent automation, predictive analytics, computer vision and natural language processing solutions. We also develop fully custom AI systems and the web and mobile software around them.</p></div>
+              </details>
+              <details class="ai-faq__item">
+                <summary>
+                  <span class="ai-faq__num">02</span>
+                  <span class="ai-faq__q">Can you add AI to our existing software?</span>
+                  <span class="ai-faq__toggle" aria-hidden="true"><i></i><i></i></span>
+                </summary>
+                <div class="ai-faq__answer"><p>Yes, and this is where most projects begin. We connect AI to your ERP, CRM, web platform, mobile app or database through APIs or a middleware layer, so your team gets the new features inside the tools they already use. We review your system first to choose the safest integration route.</p></div>
+              </details>
+              <details class="ai-faq__item">
+                <summary>
+                  <span class="ai-faq__num">03</span>
+                  <span class="ai-faq__q">How do you keep our data secure?</span>
+                  <span class="ai-faq__toggle" aria-hidden="true"><i></i><i></i></span>
+                </summary>
+                <div class="ai-faq__answer"><p>We agree data-handling rules with you before development starts. Depending on your requirements we use role-based access, encryption in transit and at rest, audit logging and data minimisation, and we can deploy models privately or on your own infrastructure when data must not leave it.</p></div>
+              </details>
+              <details class="ai-faq__item">
+                <summary>
+                  <span class="ai-faq__num">04</span>
+                  <span class="ai-faq__q">How long does an AI project take?</span>
+                  <span class="ai-faq__toggle" aria-hidden="true"><i></i><i></i></span>
+                </summary>
+                <div class="ai-faq__answer"><p>It depends on scope, data readiness and the number of systems involved. We give you a timeline after the discovery phase, and we often recommend starting with a focused proof of concept so you can see results before committing to a full rollout.</p></div>
+              </details>
+              <details class="ai-faq__item">
+                <summary>
+                  <span class="ai-faq__num">05</span>
+                  <span class="ai-faq__q">How is an AI project priced?</span>
+                  <span class="ai-faq__toggle" aria-hidden="true"><i></i><i></i></span>
+                </summary>
+                <div class="ai-faq__answer"><p>Pricing depends on the features, integrations, data preparation and hosting involved, plus any model usage fees from AI providers. After discovery we provide a written proposal, either fixed-scope or phased, so you know the cost of each stage before it starts.</p></div>
+              </details>
+            </div>
+            <div class="ai-faq__help">
+              <p><b>Still have a question?</b>Talk to our team directly.</p>
+              <div class="ai-faq__help-actions">
+                <a href="mailto:info@peoplentech.net" class="ai-btn ai-btn--secondary"><i class="bi bi-envelope" aria-hidden="true"></i>info@peoplentech.net</a>
+                <a href="tel:01611446699" class="ai-btn ai-btn--secondary"><i class="bi bi-telephone" aria-hidden="true"></i>01611-446699</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What AI development services do you offer?", "acceptedAnswer": {"@type": "Answer", "text": "We build AI chatbots and assistants, generative AI tools, machine learning models, intelligent automation, predictive analytics, computer vision and natural language processing solutions. We also develop fully custom AI systems and the web and mobile software around them."}}, {"@type": "Question", "name": "Can you add AI to our existing software?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and this is where most projects begin. We connect AI to your ERP, CRM, web platform, mobile app or database through APIs or a middleware layer, so your team gets the new features inside the tools they already use. We review your system first to choose the safest integration route."}}, {"@type": "Question", "name": "How do you keep our data secure?", "acceptedAnswer": {"@type": "Answer", "text": "We agree data-handling rules with you before development starts. Depending on your requirements we use role-based access, encryption in transit and at rest, audit logging and data minimisation, and we can deploy models privately or on your own infrastructure when data must not leave it."}}, {"@type": "Question", "name": "How long does an AI project take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on scope, data readiness and the number of systems involved. We give you a timeline after the discovery phase, and we often recommend starting with a focused proof of concept so you can see results before committing to a full rollout."}}, {"@type": "Question", "name": "How is an AI project priced?", "acceptedAnswer": {"@type": "Answer", "text": "Pricing depends on the features, integrations, data preparation and hosting involved, plus any model usage fees from AI providers. After discovery we provide a written proposal, either fixed-scope or phased, so you know the cost of each stage before it starts."}}]}</script>
       </section>
     </main>
 
@@ -1730,241 +2258,7 @@
         </div>
       </div>
     </footer>
-
     <script src="script.js"></script>
-    <script>
-      document.addEventListener("DOMContentLoaded", () => {
-        const stage = document.getElementById("ai-hero-stage");
-        const svg = document.getElementById("ai-curves-svg");
-        const pulseLayer = document.getElementById("ai-pulse-layer");
-        const nodes = Array.from(document.querySelectorAll(".ai-orbit-node"));
-        if (!stage || !svg || !pulseLayer) return;
-
-        const paths = Array.from(svg.querySelectorAll("path[data-curve]"));
-        if (!paths.length) return;
-
-        // Snap each circular AI badge directly onto its exact Bezier curve point
-        nodes.forEach((node) => {
-          const cIdx = parseInt(node.getAttribute("data-curve-idx") || "-1", 10);
-          const tPos = parseFloat(node.getAttribute("data-curve-t") || "0.4");
-          const path = paths[cIdx];
-          if (!path) return;
-          const pt = path.getPointAtLength(tPos * path.getTotalLength());
-          node.style.left = ((pt.x / 1440) * 100).toFixed(2) + "%";
-          node.style.top = ((pt.y / 540) * 100).toFixed(2) + "%";
-        });
-
-        // Create bidirectional glowing SVG energy particles (inward + outward)
-        const particles = paths.map((path, idx) => {
-          const isRight = path.getAttribute("data-curve") === "right";
-          const dir = idx % 2 === 0 ? 1 : -1; // Alternating inward and outward flow
-          const color = idx % 3 === 0 ? "#ff6b35" : "#04a9ff";
-          const dot = document.createElementNS("http://www.w3.org/2000/svg", "circle");
-          dot.setAttribute("r", "3.6");
-          dot.setAttribute("fill", color);
-          pulseLayer.appendChild(dot);
-
-          const halo = document.createElementNS("http://www.w3.org/2000/svg", "circle");
-          halo.setAttribute("r", "8.5");
-          halo.setAttribute("fill", color);
-          pulseLayer.appendChild(halo);
-
-          return {
-            path,
-            length: path.getTotalLength(),
-            progress: (idx * 0.19) % 1,
-            speed: 0.0022 + (idx % 3) * 0.0005,
-            dir,
-            isRight,
-            dot,
-            halo,
-          };
-        });
-
-        // Interactive hover highlight on circular AI nodes
-        nodes.forEach((node) => {
-          const cIdx = parseInt(node.getAttribute("data-curve-idx") || "-1", 10);
-          node.addEventListener("mouseenter", () => {
-            if (paths[cIdx]) {
-              paths[cIdx].setAttribute("stroke", "#04a9ff");
-              paths[cIdx].setAttribute("stroke-width", "2.2");
-            }
-          });
-          node.addEventListener("mouseleave", () => {
-            if (paths[cIdx]) {
-              const isRight = paths[cIdx].getAttribute("data-curve") === "right";
-              paths[cIdx].setAttribute("stroke", isRight ? "url(#rightCurveGrad)" : "url(#leftCurveGrad)");
-              paths[cIdx].setAttribute("stroke-width", "1.4");
-            }
-          });
-        });
-
-        // Subtle mouse parallax
-        let mouseX = 0;
-        let mouseY = 0;
-        let curX = 0;
-        let curY = 0;
-        stage.addEventListener("mousemove", (e) => {
-          const rect = stage.getBoundingClientRect();
-          mouseX = ((e.clientX - rect.left) / rect.width - 0.5) * 18;
-          mouseY = ((e.clientY - rect.top) / rect.height - 0.5) * 14;
-        });
-        stage.addEventListener("mouseleave", () => {
-          mouseX = 0;
-          mouseY = 0;
-        });
-
-        let startTime = null;
-        function animate(ts) {
-          if (!startTime) startTime = ts;
-          const t = (ts - startTime) * 0.0015;
-
-          // Smooth spring interpolation for mouse parallax
-          curX += (mouseX - curX) * 0.06;
-          curY += (mouseY - curY) * 0.06;
-
-          // 1. Move glowing data packets bidirectionally (inward & outward) along Bezier curves
-          particles.forEach((p) => {
-            p.progress = (p.progress + p.speed * p.dir + 1) % 1;
-            const pt = p.path.getPointAtLength(p.progress * p.length);
-            const fade = Math.sin(p.progress * Math.PI); // Smooth fade in & fade out near ends
-            p.dot.setAttribute("cx", pt.x.toFixed(1));
-            p.dot.setAttribute("cy", pt.y.toFixed(1));
-            p.dot.setAttribute("opacity", (0.9 * fade).toFixed(2));
-            p.halo.setAttribute("cx", pt.x.toFixed(1));
-            p.halo.setAttribute("cy", pt.y.toFixed(1));
-            p.halo.setAttribute("opacity", (0.24 * fade).toFixed(2));
-          });
-
-          // 2. Gentle organic floating + parallax on circular AI badges
-          nodes.forEach((node, idx) => {
-            const phase = parseFloat(node.getAttribute("data-node-phase") || "0");
-            const floatY = Math.sin(t + phase) * 6;
-            const depth = idx % 2 === 0 ? 1 : 0.65;
-            node.style.transform = `translate3d(${(curX * depth).toFixed(1)}px, ${(floatY + curY * depth).toFixed(1)}px, 0)`;
-          });
-
-          requestAnimationFrame(animate);
-        }
-
-        requestAnimationFrame(animate);
-
-        // 3. Interactive AI Neural Network Constellation Background Canvas
-        const canvas = document.getElementById("ai-neural-bg");
-        if (canvas) {
-          const ctx = canvas.getContext("2d");
-          let cw = 0;
-          let ch = 0;
-          let ptrX = -9999;
-          let ptrY = -9999;
-
-          function resizeCanvas() {
-            const r = stage.getBoundingClientRect();
-            const dpr = Math.min(window.devicePixelRatio || 1, 2);
-            cw = r.width;
-            ch = r.height;
-            canvas.width = cw * dpr;
-            canvas.height = ch * dpr;
-            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-          }
-          resizeCanvas();
-          window.addEventListener("resize", resizeCanvas);
-
-          stage.addEventListener("mousemove", (e) => {
-            const r = stage.getBoundingClientRect();
-            ptrX = e.clientX - r.left;
-            ptrY = e.clientY - r.top;
-          });
-          stage.addEventListener("mouseleave", () => {
-            ptrX = -9999;
-            ptrY = -9999;
-          });
-
-          const nodeCount = 46;
-          const netNodes = Array.from({ length: nodeCount }, (_, i) => ({
-            x: Math.random() * (cw || 1200),
-            y: Math.random() * (ch || 540),
-            vx: (Math.random() - 0.5) * 0.45,
-            vy: (Math.random() - 0.5) * 0.45,
-            r: i % 5 === 0 ? 3.2 : 2.1,
-            color: i % 5 === 0 ? "#ff6b35" : "#04a9ff",
-          }));
-
-          function drawNeuralBg() {
-            ctx.clearRect(0, 0, cw, ch);
-
-            for (let i = 0; i < netNodes.length; i++) {
-              const a = netNodes[i];
-              a.x += a.vx;
-              a.y += a.vy;
-              if (a.x < 0 || a.x > cw) a.vx *= -1;
-              if (a.y < 0 || a.y > ch) a.vy *= -1;
-
-              // Draw synapse connections between nearby AI nodes
-              for (let j = i + 1; j < netNodes.length; j++) {
-                const b = netNodes[j];
-                const dx = a.x - b.x;
-                const dy = a.y - b.y;
-                const dist = Math.hypot(dx, dy);
-                if (dist < 145) {
-                  const alpha = (1 - dist / 145) * 0.22;
-                  ctx.strokeStyle = `rgba(4, 169, 255, ${alpha.toFixed(3)})`;
-                  ctx.lineWidth = 1;
-                  ctx.beginPath();
-                  ctx.moveTo(a.x, a.y);
-                  ctx.lineTo(b.x, b.y);
-                  ctx.stroke();
-                }
-              }
-
-              // Interactive mouse synapse connections
-              const mdx = a.x - ptrX;
-              const mdy = a.y - ptrY;
-              const mdist = Math.hypot(mdx, mdy);
-              if (mdist < 170) {
-                const mAlpha = (1 - mdist / 170) * 0.38;
-                ctx.strokeStyle = `rgba(255, 107, 53, ${mAlpha.toFixed(3)})`;
-                ctx.lineWidth = 1.2;
-                ctx.beginPath();
-                ctx.moveTo(a.x, a.y);
-                ctx.lineTo(ptrX, ptrY);
-                ctx.stroke();
-              }
-
-              // Draw node dot + soft glow
-              ctx.fillStyle = a.color;
-              ctx.globalAlpha = 0.55;
-              ctx.beginPath();
-              ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
-              ctx.fill();
-              ctx.globalAlpha = 1;
-            }
-
-            requestAnimationFrame(drawNeuralBg);
-          }
-
-          requestAnimationFrame(drawNeuralBg);
-        }
-
-        // 4. Interactive Industry AI Tab Switcher
-        const indBtns = document.querySelectorAll(".ai-ind-btn");
-        const indPanels = document.querySelectorAll(".ai-ind-panel");
-        indBtns.forEach((btn) => {
-          btn.addEventListener("click", () => {
-            const target = btn.getAttribute("data-ind-tab");
-            indBtns.forEach((b) => {
-              b.classList.remove("bg-[#04a9ff]", "text-white", "shadow-md", "shadow-[#04a9ff]/25");
-              b.classList.add("bg-white", "text-slate-600", "border", "border-slate-200");
-            });
-            btn.classList.remove("bg-white", "text-slate-600", "border", "border-slate-200");
-            btn.classList.add("bg-[#04a9ff]", "text-white", "shadow-md", "shadow-[#04a9ff]/25");
-
-            indPanels.forEach((panel) => {
-              panel.classList.toggle("hidden", panel.getAttribute("data-ind-panel") !== target);
-            });
-          });
-        });
-      });
-    </script>
+    <script src="ai-solutions.js" defer></script>
   </body>
 </html>

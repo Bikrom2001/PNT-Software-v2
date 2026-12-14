@@ -636,13 +636,6 @@
          MAIN CONTENT: EDITORIAL ARTICLE DETAILS PAGE
          ===================================================== -->
     <main class="min-h-screen bg-[#f8fbff]">
-      <!-- Slim Top Reading Progress Bar -->
-      <div
-        id="readingProgressBar"
-        class="fixed top-0 left-0 z-50 h-[3px] w-0 bg-gradient-to-r from-[#04a9ff] to-[#38bdf8] transition-[width] duration-100 pointer-events-none"
-        aria-hidden="true"
-      ></div>
-
       <!-- 1. Editorial Hero Header (2-Column Light SaaS) -->
       <section
         class="relative pt-10 pb-12 sm:pt-14 sm:pb-16 bg-gradient-to-b from-[#eaf6ff] via-[#f5faff] to-[#f8fafc] border-b border-slate-200/80 overflow-hidden"
@@ -706,13 +699,6 @@
                 >
                   <i class="bi bi-calendar3 text-[#04a9ff]"></i>
                   <span id="articlePublishDate">December 2026</span>
-                </span>
-                <span class="text-slate-300">&bull;</span>
-                <span
-                  class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-500"
-                >
-                  <i class="bi bi-clock text-[#04a9ff]"></i>
-                  <span id="articleReadTime">6 min read</span>
                 </span>
               </div>
 
@@ -837,12 +823,6 @@
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             <!-- Main Editorial Column -->
             <div class="lg:col-span-8 space-y-6">
-              <!-- Executive Impact Snapshot Bar -->
-              <div
-                id="articleMetrics"
-                class="grid grid-cols-1 sm:grid-cols-3 gap-4"
-              ></div>
-
               <!-- Rich Article Content Card -->
               <article
                 id="articleContentCard"
@@ -1842,7 +1822,6 @@
         document.getElementById("articleBreadcrumb").textContent = post.category;
         document.getElementById("articleCategory").textContent = post.category;
         document.getElementById("articlePublishDate").textContent = post.publishDate;
-        document.getElementById("articleReadTime").textContent = post.readTime;
         document.getElementById("articleTitle").textContent = post.title;
         document.getElementById("articleExcerpt").textContent = post.excerpt;
         document.getElementById("articleAvatar").src = post.avatar;
@@ -1859,26 +1838,7 @@
         document.getElementById("sidebarRole").textContent = post.role;
         document.getElementById("sidebarBio").textContent = post.bio;
 
-        // 2. Render Executive Impact Metrics Bar
-        const metricsEl = document.getElementById("articleMetrics");
-        metricsEl.innerHTML = "";
-        post.metrics.forEach((m) => {
-          const card = document.createElement("div");
-          card.className =
-            "bg-white rounded-2xl border border-slate-200/85 p-4 sm:p-5 shadow-[0_4px_20px_rgba(15,23,42,0.03)] flex items-center gap-3.5";
-          card.innerHTML = `
-            <div class="w-10 h-10 rounded-xl bg-[#f0f9ff] border border-[#04a9ff]/20 text-[#04a9ff] flex items-center justify-center text-lg shrink-0">
-              <i class="bi ${m.icon}"></i>
-            </div>
-            <div class="min-w-0">
-              <div class="text-base sm:text-lg font-extrabold text-[#0b1220] leading-tight truncate">${m.value}</div>
-              <div class="text-xs font-semibold text-slate-500 mt-0.5 truncate">${m.label}</div>
-            </div>
-          `;
-          metricsEl.appendChild(card);
-        });
-
-        // 3. Render Article Body + Pull Quote + Table of Contents
+        // 2. Render Article Body + Pull Quote + Table of Contents
         const bodyEl = document.getElementById("articleBody");
         const tocEl = document.getElementById("articleToc");
         bodyEl.innerHTML = "";
@@ -2076,27 +2036,10 @@
           }
         });
 
-        // 8. Reading Progress Bar & TOC Scroll Spy
-        const progressBar = document.getElementById("readingProgressBar");
-        const articleCard = document.getElementById("articleContentCard");
+        // 8. TOC Scroll Spy
         const tocLinks = Array.from(document.querySelectorAll(".pt-toc-link"));
 
         function updateScrollState() {
-          if (articleCard && progressBar) {
-            const rect = articleCard.getBoundingClientRect();
-            const cardTop = window.scrollY + rect.top;
-            const totalScrollable = Math.max(
-              articleCard.offsetHeight - window.innerHeight * 0.45,
-              1
-            );
-            const scrolled = Math.min(
-              Math.max(window.scrollY - cardTop + 120, 0),
-              totalScrollable
-            );
-            const pct = Math.round((scrolled / totalScrollable) * 100);
-            progressBar.style.width = pct + "%";
-          }
-
           let activeId = tocTargets[0] ? tocTargets[0].id : "";
           for (let i = 0; i < tocTargets.length; i++) {
             const el = document.getElementById(tocTargets[i].id);

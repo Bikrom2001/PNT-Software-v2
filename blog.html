@@ -704,195 +704,88 @@
       </section>
 
       <!-- =====================================================
-           2. FEATURED ARTICLE SPOTLIGHT
+           3. FILTERABLE ARTICLES & GUIDES (SEARCH + MODERN CARDS)
            ===================================================== -->
-      <section class="relative pt-14 sm:pt-16 pb-8">
+      <section class="relative py-14 sm:py-18 bg-[#f8fbff]">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <article
-            data-blog-category="engineering"
-            data-title="How Dual-Continent Engineering Accelerates Enterprise Software Delivery"
-            data-category="Engineering Leadership"
-            data-date="December 2026 &bull; 6 min read"
-            data-author="Engr. Abubokor Hanip"
-            data-role="Founder &amp; CEO"
-            data-avatar="assets/Image/Team/hanip.jpg"
-            data-image="assets/Image/Abubokor-Hanip-work.jpg"
-            data-content="Modern enterprises rarely struggle from a lack of ideas — they struggle with predictable execution. Over two decades of operating across the United States and Bangladesh, PeopleNTech Software refined a dual-continent delivery model that pairs US-based architectural governance and client alignment with dedicated senior engineering squads in Dhaka.||By organizing squads around clear domain ownership, automated CI/CD quality gates, and overlapping sprint rituals, organizations cut time-to-market by up to 40% without sacrificing ISO 9001 quality or security compliance.||Key takeaways for CTOs and product leaders include: establishing shared architecture decision records (ADRs) early, automating regression suites from Sprint 1, and maintaining transparent weekly stakeholder demos."
-            class="pt-blog-card group rounded-3xl bg-white border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-[0_20px_50px_rgba(4,169,255,0.12)] transition-all duration-300 grid grid-cols-1 lg:grid-cols-12"
-          >
-            <div class="lg:col-span-6 relative min-h-[260px] lg:min-h-[360px] overflow-hidden bg-slate-900">
-              <img
-                src="assets/Image/Abubokor-Hanip-work.jpg"
-                alt="Dual-Continent Engineering"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-              />
-              <span
-                class="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#04a9ff] text-white text-xs font-bold shadow-md"
-              >
-                <i class="bi bi-stars text-[11px]"></i>
-                Featured Story
-              </span>
-            </div>
-
-            <div class="lg:col-span-6 p-7 sm:p-10 flex flex-col justify-between">
-              <div>
-                <div class="flex flex-wrap items-center gap-3 text-xs font-semibold text-slate-500 mb-3">
-                  <span class="px-2.5 py-1 rounded-md bg-sky-50 text-[#04a9ff] border border-sky-100 font-bold uppercase tracking-wider text-[10px]">
-                    Engineering Leadership
-                  </span>
-                  <span><i class="bi bi-clock mr-1"></i>6 min read</span>
-                </div>
-
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-pt-navy tracking-tight leading-snug group-hover:text-[#04a9ff] transition-colors">
-                  How Dual-Continent Engineering Accelerates Enterprise Software Delivery
-                </h2>
-
-                <p class="text-sm sm:text-base text-slate-600 leading-relaxed mt-3">
-                  Learn how pairing US executive governance with senior product
-                  engineering hubs reduces delivery friction, strengthens QA,
-                  and keeps mission-critical roadmaps on schedule.
-                </p>
-              </div>
-
-              <div class="mt-6 pt-5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4">
-                <div class="flex items-center gap-3">
-                  <img
-                    src="assets/Image/Team/hanip.jpg"
-                    alt="Engr. Abubokor Hanip"
-                    class="w-10 h-10 rounded-full object-cover border border-slate-200"
-                  />
-                  <div>
-                    <div class="text-xs font-bold text-pt-navy">
-                      Engr. Abubokor Hanip
-                    </div>
-                    <div class="text-[11px] text-slate-500">Founder &amp; CEO</div>
-                  </div>
-                </div>
-
-                <a href="blog-details.html?post=dual-continent-engineering" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-pt-navy hover:bg-[#04a9ff] text-white text-xs font-bold transition-colors">
-                  <span>Read Article</span>
-                  <i class="bi bi-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- =====================================================
-           3. FILTERABLE ARTICLES GRID
-           ===================================================== -->
-      <section class="relative py-12 sm:py-16 lg:py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <!-- Section Header & Filter Tabs -->
+          <!-- 6-Article Redesigned Editorial Grid -->
           <div
-            class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10"
+            id="ptBlogGrid"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7"
           >
-            <div>
-              <h2 class="text-2xl sm:text-3xl font-extrabold text-pt-navy tracking-tight">
-                Latest <span class="pt-text-gradient">Articles &amp; Guides</span>
-              </h2>
-              <p class="text-sm text-slate-600 mt-1.5">
-                Deep dives written by our principal architects, security leads,
-                and product engineers.
-              </p>
-            </div>
-
-            <div class="flex flex-wrap items-center gap-2" role="tablist">
-              <button
-                type="button"
-                data-blog-filter="all"
-                class="pt-blog-filter px-4 py-2 rounded-full text-xs font-bold bg-[#04a9ff] text-white shadow-xs transition-all cursor-pointer"
-              >
-                All Posts
-              </button>
-              <button
-                type="button"
-                data-blog-filter="engineering"
-                class="pt-blog-filter px-4 py-2 rounded-full text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:border-[#04a9ff] hover:text-[#04a9ff] transition-all cursor-pointer"
-              >
-                Engineering
-              </button>
-              <button
-                type="button"
-                data-blog-filter="cloud"
-                class="pt-blog-filter px-4 py-2 rounded-full text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:border-[#04a9ff] hover:text-[#04a9ff] transition-all cursor-pointer"
-              >
-                Cloud &amp; DevOps
-              </button>
-              <button
-                type="button"
-                data-blog-filter="security"
-                class="pt-blog-filter px-4 py-2 rounded-full text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:border-[#04a9ff] hover:text-[#04a9ff] transition-all cursor-pointer"
-              >
-                Cybersecurity
-              </button>
-              <button
-                type="button"
-                data-blog-filter="edtech"
-                class="pt-blog-filter px-4 py-2 rounded-full text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:border-[#04a9ff] hover:text-[#04a9ff] transition-all cursor-pointer"
-              >
-                EdTech &amp; Product
-              </button>
-            </div>
-          </div>
-
-          <!-- 6-Article Grid -->
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
             <!-- Post 01 -->
             <article
               data-blog-category="engineering"
-              data-title="Architecting Multi-Tenant SaaS Platforms for High Concurrency"
-              data-category="Engineering"
-              data-date="November 2026 &bull; 5 min read"
-              data-author="Md. Hafizur Rahman"
-              data-role="Principal Software Architect"
-              data-avatar="assets/Image/Team/hafizur.jpeg"
-              data-image="assets/Image/Services/custom-software.jpg"
-              data-content="Scaling a SaaS platform from its first ten enterprise tenants to several thousand requires deliberate database partitioning, stateless API layers, and predictable caching boundaries.||In this guide, we compare shared-schema tenant isolation with schema-per-tenant patterns in PostgreSQL, explain how Redis key-prefixing eliminates noisy-neighbor latency spikes, and share our checklist for zero-downtime schema migrations."
-              class="pt-blog-card group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs hover:shadow-[0_18px_40px_rgba(4,169,255,0.12)] hover:border-[#04a9ff]/50 hover:-translate-y-1 transition-all duration-300 flex flex-col"
+              data-search="architecting multi-tenant saas platforms high concurrency postgresql redis engineering hafizur rahman"
+              class="pt-blog-card group bg-white rounded-3xl border border-slate-200/80 hover:border-[#04a9ff]/45 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_18px_40px_rgba(4,169,255,0.10)] hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden"
             >
-              <div class="relative h-48 overflow-hidden bg-slate-900">
-                <img
-                  src="assets/Image/Services/custom-software.jpg"
-                  alt="Multi-Tenant SaaS Architecture"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-                <span
-                  class="absolute bottom-3 left-3 px-2.5 py-1 rounded-md bg-[#0b1220]/85 backdrop-blur-md border border-white/15 text-[10px] font-extrabold uppercase tracking-wider text-[#38bdf8]"
+              <div class="p-3 pb-0">
+                <a
+                  href="blog-details.html?post=multi-tenant-saas"
+                  class="block relative h-52 rounded-2xl overflow-hidden bg-slate-900"
                 >
-                  Engineering
-                </span>
+                  <img
+                    src="assets/Image/Services/custom-software.jpg"
+                    alt="Multi-Tenant SaaS Architecture"
+                    class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#071e3d]/55 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-white/95 backdrop-blur-md text-[#04a9ff] text-[10px] font-extrabold uppercase tracking-wider shadow-xs"
+                  >
+                    Engineering
+                  </span>
+                  <span
+                    class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-[#071e3d]/80 backdrop-blur-md text-white text-[10px] font-semibold"
+                  >
+                    5 min read
+                  </span>
+                </a>
               </div>
+
               <div class="p-6 flex flex-col flex-1">
                 <div class="text-[11px] font-semibold text-slate-400 mb-2">
-                  Nov 2026 &bull; 5 min read
+                  November 2026
                 </div>
-                <h3
-                  class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
-                >
-                  Architecting Multi-Tenant SaaS Platforms for High Concurrency
-                </h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2 flex-1">
+                <a href="blog-details.html?post=multi-tenant-saas">
+                  <h3
+                    class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
+                  >
+                    Architecting Multi-Tenant SaaS Platforms for High Concurrency
+                  </h3>
+                </a>
+                <p class="text-xs sm:text-[13.5px] text-slate-600 leading-relaxed mt-2.5 flex-1">
                   Practical patterns for PostgreSQL tenant isolation, Redis
                   caching, and zero-downtime migrations at enterprise scale.
                 </p>
+
                 <div
-                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between"
+                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2"
                 >
-                  <div class="flex items-center gap-2">
+                  <div class="flex items-center gap-2.5 min-w-0">
                     <img
                       src="assets/Image/Team/hafizur.jpeg"
                       alt="Md. Hafizur Rahman"
-                      class="w-7 h-7 rounded-full object-cover border border-slate-200"
+                      class="w-8 h-8 rounded-full object-cover object-top border border-slate-200 shrink-0"
                     />
-                    <span class="text-xs font-semibold text-slate-700"
-                      >Md. Hafizur Rahman</span
-                    >
+                    <div class="min-w-0">
+                      <div class="text-xs font-bold text-pt-navy truncate">
+                        Md. Hafizur Rahman
+                      </div>
+                      <div class="text-[10px] text-slate-400 truncate">
+                        Principal Architect
+                      </div>
+                    </div>
                   </div>
-                  <a href="blog-details.html?post=multi-tenant-saas" class="text-xs font-bold text-[#04a9ff] hover:text-[#ff6b35] transition-colors">
-                    Read <i class="bi bi-arrow-right ml-0.5"></i>
+                  <a
+                    href="blog-details.html?post=multi-tenant-saas"
+                    class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#eff6ff] hover:bg-[#04a9ff] text-[#04a9ff] hover:text-white text-xs font-bold transition-colors shrink-0"
+                  >
+                    <span>Read</span>
+                    <i class="bi bi-arrow-right text-[11px]"></i>
                   </a>
                 </div>
               </div>
@@ -901,58 +794,76 @@
             <!-- Post 02 -->
             <article
               data-blog-category="security"
-              data-title="Zero-Trust Security Audits: Preparing Apps for ISO 9001 &amp; SOC2"
-              data-category="Cybersecurity"
-              data-date="November 2026 &bull; 7 min read"
-              data-author="Sajjad Hossain"
-              data-role="Lead Security &amp; Backend Engineer"
-              data-avatar="assets/Image/Team/sajjad.jpeg"
-              data-image="assets/Image/Services/cybersecurity.jpg"
-              data-content="Security cannot be bolted on right before launch. Enterprise buyers increasingly demand verifiable VAPT reports, least-privilege IAM policies, and immutable audit trails before signing contracts.||We walk through how our engineering teams embed OWASP ASVS checks directly into GitHub Actions, enforce encrypted secrets management, and automate continuous dependency vulnerability scanning."
-              class="pt-blog-card group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs hover:shadow-[0_18px_40px_rgba(4,169,255,0.12)] hover:border-[#04a9ff]/50 hover:-translate-y-1 transition-all duration-300 flex flex-col"
+              data-search="zero-trust security audits iso 9001 soc2 owasp vapt cybersecurity sajjad hossain"
+              class="pt-blog-card group bg-white rounded-3xl border border-slate-200/80 hover:border-[#04a9ff]/45 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_18px_40px_rgba(4,169,255,0.10)] hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden"
             >
-              <div class="relative h-48 overflow-hidden bg-slate-900">
-                <img
-                  src="assets/Image/Services/cybersecurity.jpg"
-                  alt="Zero-Trust Security Audits"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-                <span
-                  class="absolute bottom-3 left-3 px-2.5 py-1 rounded-md bg-[#0b1220]/85 backdrop-blur-md border border-white/15 text-[10px] font-extrabold uppercase tracking-wider text-[#38bdf8]"
+              <div class="p-3 pb-0">
+                <a
+                  href="blog-details.html?post=zero-trust-security"
+                  class="block relative h-52 rounded-2xl overflow-hidden bg-slate-900"
                 >
-                  Cybersecurity
-                </span>
+                  <img
+                    src="assets/Image/Services/cybersecurity.jpg"
+                    alt="Zero-Trust Security Audits"
+                    class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#071e3d]/55 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-white/95 backdrop-blur-md text-[#ff6b35] text-[10px] font-extrabold uppercase tracking-wider shadow-xs"
+                  >
+                    Cybersecurity
+                  </span>
+                  <span
+                    class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-[#071e3d]/80 backdrop-blur-md text-white text-[10px] font-semibold"
+                  >
+                    7 min read
+                  </span>
+                </a>
               </div>
+
               <div class="p-6 flex flex-col flex-1">
                 <div class="text-[11px] font-semibold text-slate-400 mb-2">
-                  Nov 2026 &bull; 7 min read
+                  November 2026
                 </div>
-                <h3
-                  class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
-                >
-                  Zero-Trust Security Audits: Preparing Apps for ISO 9001 &amp;
-                  SOC2
-                </h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2 flex-1">
+                <a href="blog-details.html?post=zero-trust-security">
+                  <h3
+                    class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
+                  >
+                    Zero-Trust Security Audits: Preparing Apps for ISO 9001 &amp; SOC2
+                  </h3>
+                </a>
+                <p class="text-xs sm:text-[13.5px] text-slate-600 leading-relaxed mt-2.5 flex-1">
                   How to embed OWASP checks, VAPT testing, and least-privilege
                   IAM directly into your CI/CD pipeline.
                 </p>
+
                 <div
-                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between"
+                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2"
                 >
-                  <div class="flex items-center gap-2">
+                  <div class="flex items-center gap-2.5 min-w-0">
                     <img
                       src="assets/Image/Team/sajjad.jpeg"
                       alt="Sajjad Hossain"
-                      class="w-7 h-7 rounded-full object-cover border border-slate-200"
+                      class="w-8 h-8 rounded-full object-cover object-top border border-slate-200 shrink-0"
                     />
-                    <span class="text-xs font-semibold text-slate-700"
-                      >Sajjad Hossain</span
-                    >
+                    <div class="min-w-0">
+                      <div class="text-xs font-bold text-pt-navy truncate">
+                        Sajjad Hossain
+                      </div>
+                      <div class="text-[10px] text-slate-400 truncate">
+                        Lead Security Engineer
+                      </div>
+                    </div>
                   </div>
-                  <a href="blog-details.html?post=zero-trust-security" class="text-xs font-bold text-[#04a9ff] hover:text-[#ff6b35] transition-colors">
-                    Read <i class="bi bi-arrow-right ml-0.5"></i>
+                  <a
+                    href="blog-details.html?post=zero-trust-security"
+                    class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#eff6ff] hover:bg-[#04a9ff] text-[#04a9ff] hover:text-white text-xs font-bold transition-colors shrink-0"
+                  >
+                    <span>Read</span>
+                    <i class="bi bi-arrow-right text-[11px]"></i>
                   </a>
                 </div>
               </div>
@@ -961,57 +872,76 @@
             <!-- Post 03 -->
             <article
               data-blog-category="edtech"
-              data-title="Modernizing University Campuses with Cloud ERP &amp; Automated Grading"
-              data-category="EdTech &amp; Product"
-              data-date="October 2026 &bull; 4 min read"
-              data-author="Farhana Hanip"
-              data-role="Co-Founder &amp; Managing Director"
-              data-avatar="assets/Image/Team/farhana.jpg"
-              data-image="assets/Image/Services/education-erp.jpg"
-              data-content="Universities across the US and South Asia are replacing fragmented spreadsheets with unified cloud campus portals. From online admissions and course scheduling to automated GPA calculation and parent alerts, integrated EdTech platforms save thousands of administrative hours every semester.||Drawing from our deployments at WUST and JKKNIU, this article outlines how to roll out campus-wide software without disrupting live academic terms."
-              class="pt-blog-card group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs hover:shadow-[0_18px_40px_rgba(4,169,255,0.12)] hover:border-[#04a9ff]/50 hover:-translate-y-1 transition-all duration-300 flex flex-col"
+              data-search="modernizing university campuses cloud erp automated grading edtech product farhana hanip"
+              class="pt-blog-card group bg-white rounded-3xl border border-slate-200/80 hover:border-[#04a9ff]/45 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_18px_40px_rgba(4,169,255,0.10)] hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden"
             >
-              <div class="relative h-48 overflow-hidden bg-slate-900">
-                <img
-                  src="assets/Image/Services/education-erp.jpg"
-                  alt="University Cloud ERP"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-                <span
-                  class="absolute bottom-3 left-3 px-2.5 py-1 rounded-md bg-[#0b1220]/85 backdrop-blur-md border border-white/15 text-[10px] font-extrabold uppercase tracking-wider text-[#38bdf8]"
+              <div class="p-3 pb-0">
+                <a
+                  href="blog-details.html?post=university-cloud-erp"
+                  class="block relative h-52 rounded-2xl overflow-hidden bg-slate-900"
                 >
-                  EdTech &amp; Product
-                </span>
+                  <img
+                    src="assets/Image/Products/school.webp"
+                    alt="University Cloud ERP"
+                    class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#071e3d]/55 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-white/95 backdrop-blur-md text-emerald-600 text-[10px] font-extrabold uppercase tracking-wider shadow-xs"
+                  >
+                    EdTech &amp; Product
+                  </span>
+                  <span
+                    class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-[#071e3d]/80 backdrop-blur-md text-white text-[10px] font-semibold"
+                  >
+                    4 min read
+                  </span>
+                </a>
               </div>
+
               <div class="p-6 flex flex-col flex-1">
                 <div class="text-[11px] font-semibold text-slate-400 mb-2">
-                  Oct 2026 &bull; 4 min read
+                  October 2026
                 </div>
-                <h3
-                  class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
-                >
-                  Modernizing University Campuses with Cloud ERP &amp; Grading
-                </h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2 flex-1">
+                <a href="blog-details.html?post=university-cloud-erp">
+                  <h3
+                    class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
+                  >
+                    Modernizing University Campuses with Cloud ERP &amp; Grading
+                  </h3>
+                </a>
+                <p class="text-xs sm:text-[13.5px] text-slate-600 leading-relaxed mt-2.5 flex-1">
                   Lessons from deploying digital admissions, notice boards, and
                   academic portals across major universities.
                 </p>
+
                 <div
-                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between"
+                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2"
                 >
-                  <div class="flex items-center gap-2">
+                  <div class="flex items-center gap-2.5 min-w-0">
                     <img
                       src="assets/Image/Team/farhana.jpg"
                       alt="Farhana Hanip"
-                      class="w-7 h-7 rounded-full object-cover border border-slate-200"
+                      class="w-8 h-8 rounded-full object-cover object-top border border-slate-200 shrink-0"
                     />
-                    <span class="text-xs font-semibold text-slate-700"
-                      >Farhana Hanip</span
-                    >
+                    <div class="min-w-0">
+                      <div class="text-xs font-bold text-pt-navy truncate">
+                        Farhana Hanip
+                      </div>
+                      <div class="text-[10px] text-slate-400 truncate">
+                        Managing Director
+                      </div>
+                    </div>
                   </div>
-                  <a href="blog-details.html?post=university-cloud-erp" class="text-xs font-bold text-[#04a9ff] hover:text-[#ff6b35] transition-colors">
-                    Read <i class="bi bi-arrow-right ml-0.5"></i>
+                  <a
+                    href="blog-details.html?post=university-cloud-erp"
+                    class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#eff6ff] hover:bg-[#04a9ff] text-[#04a9ff] hover:text-white text-xs font-bold transition-colors shrink-0"
+                  >
+                    <span>Read</span>
+                    <i class="bi bi-arrow-right text-[11px]"></i>
                   </a>
                 </div>
               </div>
@@ -1020,57 +950,76 @@
             <!-- Post 04 -->
             <article
               data-blog-category="engineering"
-              data-title="Sub-Second Checkout: Engineering Offline-Resilient Retail POS"
-              data-category="Engineering"
-              data-date="October 2026 &bull; 5 min read"
-              data-author="Bikrom Roy"
-              data-role="Senior Frontend &amp; Product Engineer"
-              data-avatar="assets/Image/Team/bikrom.jpeg"
-              data-image="assets/Image/Products/pos-software.jpg"
-              data-content="In high-volume retail stores, even a two-second checkout delay creates long queues. Worse, a brief internet drop can halt billing completely if the POS relies solely on cloud round-trips.||We break down our local-first IndexedDB/SQLite caching strategy that keeps barcode scans under 400ms and automatically reconciles invoices with central ERP inventory the moment connectivity returns."
-              class="pt-blog-card group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs hover:shadow-[0_18px_40px_rgba(4,169,255,0.12)] hover:border-[#04a9ff]/50 hover:-translate-y-1 transition-all duration-300 flex flex-col"
+              data-search="sub-second checkout engineering offline-resilient retail pos caching sync bikrom roy"
+              class="pt-blog-card group bg-white rounded-3xl border border-slate-200/80 hover:border-[#04a9ff]/45 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_18px_40px_rgba(4,169,255,0.10)] hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden"
             >
-              <div class="relative h-48 overflow-hidden bg-slate-900">
-                <img
-                  src="assets/Image/Products/pos-software.jpg"
-                  alt="Offline-Resilient Retail POS"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-                <span
-                  class="absolute bottom-3 left-3 px-2.5 py-1 rounded-md bg-[#0b1220]/85 backdrop-blur-md border border-white/15 text-[10px] font-extrabold uppercase tracking-wider text-[#38bdf8]"
+              <div class="p-3 pb-0">
+                <a
+                  href="blog-details.html?post=offline-resilient-pos"
+                  class="block relative h-52 rounded-2xl overflow-hidden bg-slate-900"
                 >
-                  Engineering
-                </span>
+                  <img
+                    src="assets/Image/Products/pos-software.jpg"
+                    alt="Offline-Resilient Retail POS"
+                    class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#071e3d]/55 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-white/95 backdrop-blur-md text-[#04a9ff] text-[10px] font-extrabold uppercase tracking-wider shadow-xs"
+                  >
+                    Engineering
+                  </span>
+                  <span
+                    class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-[#071e3d]/80 backdrop-blur-md text-white text-[10px] font-semibold"
+                  >
+                    5 min read
+                  </span>
+                </a>
               </div>
+
               <div class="p-6 flex flex-col flex-1">
                 <div class="text-[11px] font-semibold text-slate-400 mb-2">
-                  Oct 2026 &bull; 5 min read
+                  October 2026
                 </div>
-                <h3
-                  class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
-                >
-                  Sub-Second Checkout: Engineering Offline-Resilient Retail POS
-                </h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2 flex-1">
+                <a href="blog-details.html?post=offline-resilient-pos">
+                  <h3
+                    class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
+                  >
+                    Sub-Second Checkout: Engineering Offline-Resilient Retail POS
+                  </h3>
+                </a>
+                <p class="text-xs sm:text-[13.5px] text-slate-600 leading-relaxed mt-2.5 flex-1">
                   How local-first caching and background sync keep multi-branch
                   retail counters running during network drops.
                 </p>
+
                 <div
-                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between"
+                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2"
                 >
-                  <div class="flex items-center gap-2">
+                  <div class="flex items-center gap-2.5 min-w-0">
                     <img
                       src="assets/Image/Team/bikrom.jpeg"
                       alt="Bikrom Roy"
-                      class="w-7 h-7 rounded-full object-cover border border-slate-200"
+                      class="w-8 h-8 rounded-full object-cover object-top border border-slate-200 shrink-0"
                     />
-                    <span class="text-xs font-semibold text-slate-700"
-                      >Bikrom Roy</span
-                    >
+                    <div class="min-w-0">
+                      <div class="text-xs font-bold text-pt-navy truncate">
+                        Bikrom Roy
+                      </div>
+                      <div class="text-[10px] text-slate-400 truncate">
+                        Senior Product Engineer
+                      </div>
+                    </div>
                   </div>
-                  <a href="blog-details.html?post=offline-resilient-pos" class="text-xs font-bold text-[#04a9ff] hover:text-[#ff6b35] transition-colors">
-                    Read <i class="bi bi-arrow-right ml-0.5"></i>
+                  <a
+                    href="blog-details.html?post=offline-resilient-pos"
+                    class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#eff6ff] hover:bg-[#04a9ff] text-[#04a9ff] hover:text-white text-xs font-bold transition-colors shrink-0"
+                  >
+                    <span>Read</span>
+                    <i class="bi bi-arrow-right text-[11px]"></i>
                   </a>
                 </div>
               </div>
@@ -1079,57 +1028,76 @@
             <!-- Post 05 -->
             <article
               data-blog-category="cloud"
-              data-title="Cloud Modernization Checklist: Cutting Infrastructure Spend by 30%"
-              data-category="Cloud &amp; DevOps"
-              data-date="September 2026 &bull; 6 min read"
-              data-author="Mashrul Hossain Khan Leon"
-              data-role="Director of Operations &amp; Delivery"
-              data-avatar="assets/Image/Team/Leon.jpg"
-              data-image="assets/Image/Services/web-development.jpg"
-              data-content="Over-provisioned virtual machines and unmonitored database IOPS quietly inflate cloud bills every month. Before migrating or scaling workloads on AWS or Azure, engineering leaders should right-size compute pools, adopt container autoscaling, and move static assets behind edge CDNs.||Here is the exact 8-point FinOps checklist our DevOps team runs during enterprise architecture audits."
-              class="pt-blog-card group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs hover:shadow-[0_18px_40px_rgba(4,169,255,0.12)] hover:border-[#04a9ff]/50 hover:-translate-y-1 transition-all duration-300 flex flex-col"
+              data-search="cloud modernization checklist cutting spend infrastructure devops finops aws azure leon"
+              class="pt-blog-card group bg-white rounded-3xl border border-slate-200/80 hover:border-[#04a9ff]/45 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_18px_40px_rgba(4,169,255,0.10)] hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden"
             >
-              <div class="relative h-48 overflow-hidden bg-slate-900">
-                <img
-                  src="assets/Image/Services/web-development.jpg"
-                  alt="Cloud Modernization Checklist"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-                <span
-                  class="absolute bottom-3 left-3 px-2.5 py-1 rounded-md bg-[#0b1220]/85 backdrop-blur-md border border-white/15 text-[10px] font-extrabold uppercase tracking-wider text-[#38bdf8]"
+              <div class="p-3 pb-0">
+                <a
+                  href="blog-details.html?post=cloud-modernization-checklist"
+                  class="block relative h-52 rounded-2xl overflow-hidden bg-slate-900"
                 >
-                  Cloud &amp; DevOps
-                </span>
+                  <img
+                    src="assets/Image/ai-enterprise-visual.jpg"
+                    alt="Cloud Modernization Checklist"
+                    class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#071e3d]/55 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-white/95 backdrop-blur-md text-pt-navy text-[10px] font-extrabold uppercase tracking-wider shadow-xs"
+                  >
+                    Cloud &amp; DevOps
+                  </span>
+                  <span
+                    class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-[#071e3d]/80 backdrop-blur-md text-white text-[10px] font-semibold"
+                  >
+                    6 min read
+                  </span>
+                </a>
               </div>
+
               <div class="p-6 flex flex-col flex-1">
                 <div class="text-[11px] font-semibold text-slate-400 mb-2">
-                  Sep 2026 &bull; 6 min read
+                  September 2026
                 </div>
-                <h3
-                  class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
-                >
-                  Cloud Modernization Checklist: Cutting Spend by 30%
-                </h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2 flex-1">
+                <a href="blog-details.html?post=cloud-modernization-checklist">
+                  <h3
+                    class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
+                  >
+                    Cloud Modernization Checklist: Cutting Spend by 30%
+                  </h3>
+                </a>
+                <p class="text-xs sm:text-[13.5px] text-slate-600 leading-relaxed mt-2.5 flex-1">
                   Right-sizing compute, container autoscaling, and CDN caching
                   strategies from our enterprise FinOps audits.
                 </p>
+
                 <div
-                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between"
+                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2"
                 >
-                  <div class="flex items-center gap-2">
+                  <div class="flex items-center gap-2.5 min-w-0">
                     <img
                       src="assets/Image/Team/Leon.jpg"
                       alt="Mashrul Hossain Khan Leon"
-                      class="w-7 h-7 rounded-full object-cover border border-slate-200"
+                      class="w-8 h-8 rounded-full object-cover object-top border border-slate-200 shrink-0"
                     />
-                    <span class="text-xs font-semibold text-slate-700"
-                      >Mashrul H. Leon</span
-                    >
+                    <div class="min-w-0">
+                      <div class="text-xs font-bold text-pt-navy truncate">
+                        Mashrul H. Leon
+                      </div>
+                      <div class="text-[10px] text-slate-400 truncate">
+                        Director of Operations
+                      </div>
+                    </div>
                   </div>
-                  <a href="blog-details.html?post=cloud-modernization-checklist" class="text-xs font-bold text-[#04a9ff] hover:text-[#ff6b35] transition-colors">
-                    Read <i class="bi bi-arrow-right ml-0.5"></i>
+                  <a
+                    href="blog-details.html?post=cloud-modernization-checklist"
+                    class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#eff6ff] hover:bg-[#04a9ff] text-[#04a9ff] hover:text-white text-xs font-bold transition-colors shrink-0"
+                  >
+                    <span>Read</span>
+                    <i class="bi bi-arrow-right text-[11px]"></i>
                   </a>
                 </div>
               </div>
@@ -1138,61 +1106,213 @@
             <!-- Post 06 -->
             <article
               data-blog-category="edtech"
-              data-title="Designing Human-Centered B2B Dashboards That Teams Actually Love"
-              data-category="EdTech &amp; Product"
-              data-date="September 2026 &bull; 4 min read"
-              data-author="Bikrom Roy"
-              data-role="Senior Frontend &amp; Product Engineer"
-              data-avatar="assets/Image/Team/bikrom.jpeg"
-              data-image="assets/Image/Services/services-2.jpg"
-              data-content="Enterprise software often fails not because of missing features, but because of cognitive overload. When operators face cluttered tables and inconsistent navigation, adoption drops and shadow spreadsheets return.||We share how modular design tokens, keyboard-first workflows, and clear visual hierarchy transform complex ERP and CRM tools into products teams enjoy using daily."
-              class="pt-blog-card group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs hover:shadow-[0_18px_40px_rgba(4,169,255,0.12)] hover:border-[#04a9ff]/50 hover:-translate-y-1 transition-all duration-300 flex flex-col"
+              data-search="designing human-centered b2b dashboards ui ux product design erp crm bikrom roy"
+              class="pt-blog-card group bg-white rounded-3xl border border-slate-200/80 hover:border-[#04a9ff]/45 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_18px_40px_rgba(4,169,255,0.10)] hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden"
             >
-              <div class="relative h-48 overflow-hidden bg-slate-900">
-                <img
-                  src="assets/Image/Services/services-2.jpg"
-                  alt="Human-Centered B2B Dashboards"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-                <span
-                  class="absolute bottom-3 left-3 px-2.5 py-1 rounded-md bg-[#0b1220]/85 backdrop-blur-md border border-white/15 text-[10px] font-extrabold uppercase tracking-wider text-[#38bdf8]"
+              <div class="p-3 pb-0">
+                <a
+                  href="blog-details.html?post=human-centered-dashboards"
+                  class="block relative h-52 rounded-2xl overflow-hidden bg-slate-900"
                 >
-                  Product Design
-                </span>
+                  <img
+                    src="assets/Image/Products/crm-sy.jpg"
+                    alt="Human-Centered B2B Dashboards"
+                    class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#071e3d]/55 via-transparent to-transparent"
+                  ></div>
+                  <span
+                    class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-white/95 backdrop-blur-md text-emerald-600 text-[10px] font-extrabold uppercase tracking-wider shadow-xs"
+                  >
+                    Product Design
+                  </span>
+                  <span
+                    class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-[#071e3d]/80 backdrop-blur-md text-white text-[10px] font-semibold"
+                  >
+                    4 min read
+                  </span>
+                </a>
               </div>
+
               <div class="p-6 flex flex-col flex-1">
                 <div class="text-[11px] font-semibold text-slate-400 mb-2">
-                  Sep 2026 &bull; 4 min read
+                  September 2026
                 </div>
-                <h3
-                  class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
-                >
-                  Designing Human-Centered B2B Dashboards Teams Love
-                </h3>
-                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-2 flex-1">
+                <a href="blog-details.html?post=human-centered-dashboards">
+                  <h3
+                    class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug"
+                  >
+                    Designing Human-Centered B2B Dashboards Teams Love
+                  </h3>
+                </a>
+                <p class="text-xs sm:text-[13.5px] text-slate-600 leading-relaxed mt-2.5 flex-1">
                   Reducing cognitive overload in complex ERP and CRM interfaces
                   with modular design systems and clear hierarchy.
                 </p>
+
                 <div
-                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between"
+                  class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2"
                 >
-                  <div class="flex items-center gap-2">
+                  <div class="flex items-center gap-2.5 min-w-0">
                     <img
                       src="assets/Image/Team/bikrom.jpeg"
                       alt="Bikrom Roy"
-                      class="w-7 h-7 rounded-full object-cover border border-slate-200"
+                      class="w-8 h-8 rounded-full object-cover object-top border border-slate-200 shrink-0"
                     />
-                    <span class="text-xs font-semibold text-slate-700"
-                      >Bikrom Roy</span
-                    >
+                    <div class="min-w-0">
+                      <div class="text-xs font-bold text-pt-navy truncate">
+                        Bikrom Roy
+                      </div>
+                      <div class="text-[10px] text-slate-400 truncate">
+                        Senior Product Engineer
+                      </div>
+                    </div>
                   </div>
-                  <a href="blog-details.html?post=human-centered-dashboards" class="text-xs font-bold text-[#04a9ff] hover:text-[#ff6b35] transition-colors">
-                    Read <i class="bi bi-arrow-right ml-0.5"></i>
+                  <a
+                    href="blog-details.html?post=human-centered-dashboards"
+                    class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#eff6ff] hover:bg-[#04a9ff] text-[#04a9ff] hover:text-white text-xs font-bold transition-colors shrink-0"
+                  >
+                    <span>Read</span>
+                    <i class="bi bi-arrow-right text-[11px]"></i>
                   </a>
                 </div>
               </div>
             </article>
+          </div>
+
+          <!-- Empty State (Shown when search yields 0 results) -->
+          <div
+            id="ptBlogEmpty"
+            class="hidden text-center py-14 px-6 bg-white rounded-3xl border border-slate-200/80 mt-6"
+          >
+            <div class="w-12 h-12 rounded-2xl bg-[#eff6ff] text-[#04a9ff] flex items-center justify-center text-xl mx-auto mb-3">
+              <i class="bi bi-search"></i>
+            </div>
+            <h3 class="text-base font-bold text-pt-navy">No matching articles found</h3>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1">
+              Try a different keyword or switch back to &ldquo;All Posts&rdquo;.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           4. ENGINEERING NEWSLETTER DIGEST
+           ===================================================== -->
+      <section class="py-12 sm:py-14 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div
+            class="rounded-3xl bg-gradient-to-br from-[#06152e] via-[#0a2244] to-[#041022] text-white p-7 sm:p-10 lg:p-12 relative overflow-hidden shadow-xl border border-slate-800"
+          >
+            <div
+              class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-[#04a9ff]/20 blur-3xl pointer-events-none"
+            ></div>
+            <div
+              class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-[#ff6b35]/15 blur-3xl pointer-events-none"
+            ></div>
+
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-7 space-y-2.5">
+                <div class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#38bdf8]">
+                  <i class="bi bi-envelope-paper-heart"></i>
+                  <span>Monthly Engineering Digest</span>
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug">
+                  Get Architecture &amp; AI Engineering Playbooks in Your Inbox
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-xl">
+                  One curated technical note per month from our USA &amp; Dhaka principal architects — zero spam, unsubscribe anytime.
+                </p>
+              </div>
+
+              <div class="lg:col-span-5">
+                <form id="ptBlogNewsletter" class="flex flex-col sm:flex-row gap-3">
+                  <input
+                    id="ptNewsletterEmail"
+                    type="email"
+                    required
+                    placeholder="Enter your work email"
+                    class="flex-1 px-4 py-3 rounded-xl bg-white/10 border border-white/20 text-white placeholder:text-slate-400 text-sm focus:bg-white/15 focus:border-[#38bdf8] focus:outline-none transition-colors"
+                  />
+                  <button
+                    type="submit"
+                    class="px-6 py-3 rounded-xl bg-[#04a9ff] hover:bg-[#0096e6] text-white text-sm font-bold shadow-lg shadow-[#04a9ff]/30 transition-all cursor-pointer shrink-0"
+                  >
+                    Subscribe
+                  </button>
+                </form>
+                <div
+                  id="ptNewsletterMsg"
+                  class="hidden mt-3 text-xs font-semibold text-emerald-400"
+                >
+                  <i class="bi bi-check-circle-fill mr-1"></i>
+                  Subscribed! Thank you for joining the PeopleNTech Engineering Digest.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+           5. BOTTOM CONSULTATION CTA BANNER (Matching about.html)
+           ===================================================== -->
+      <section
+        class="relative bg-gradient-to-r from-[#eaf6ff] via-[#f6fbff] to-[#fff4ee] py-12 sm:py-14 overflow-hidden border-t border-slate-200/80"
+      >
+        <div
+          class="absolute inset-0 bg-[radial-gradient(#94a3b8_1px,transparent_1px)] [background-size:24px_24px] opacity-25 pointer-events-none"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="absolute -top-20 left-1/4 w-72 h-72 bg-[#04a9ff]/12 rounded-full blur-3xl pointer-events-none"
+        ></div>
+        <div
+          class="absolute -bottom-20 right-1/4 w-72 h-72 bg-[#ff6b35]/10 rounded-full blur-3xl pointer-events-none"
+        ></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div
+            class="flex flex-col lg:flex-row lg:items-center justify-between gap-6"
+          >
+            <div class="max-w-2xl">
+              <div
+                class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#04a9ff] mb-2"
+              >
+                <span class="w-2 h-2 rounded-full bg-[#04a9ff]"></span>
+                <span>Free Technical Consultation</span>
+              </div>
+              <h2
+                class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight leading-snug mb-2"
+              >
+                Ready to build with our team?
+                <span class="pt-text-gradient"
+                  >Let&rsquo;s scope your project together.</span
+                >
+              </h2>
+              <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed">
+                Tell us what you are building and your timeline. Our architects
+                respond with a clear technical approach within 24 hours.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3.5 shrink-0">
+              <a
+                href="contact.html"
+                class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-lg bg-[#04a9ff] hover:bg-[#0096e6] text-white text-sm sm:text-base font-semibold shadow-lg shadow-[#04a9ff]/30 hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200"
+              >
+                <span>Start a conversation</span>
+                <i class="bi bi-arrow-right"></i>
+              </a>
+              <a
+                href="services.html"
+                class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-lg bg-white hover:bg-slate-50 border border-slate-200/90 hover:border-[#04a9ff]/40 text-slate-800 text-sm sm:text-base font-semibold shadow-2xs hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200"
+              >
+                <span>Explore services</span>
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -1487,37 +1607,67 @@
     <!-- Main Site Script -->
     <script src="script.js"></script>
 
-    <!-- Blog Filter & Article Modal Script -->
+    <!-- Blog Filter, Live Search & Newsletter Script -->
     <script>
       (function () {
         const filterBtns = document.querySelectorAll(".pt-blog-filter");
         const cards = document.querySelectorAll(".pt-blog-card[data-blog-category]");
+        const searchInput = document.getElementById("ptBlogSearch");
+        const emptyState = document.getElementById("ptBlogEmpty");
+        let activeCat = "all";
+
+        function applyFilters() {
+          const query = (searchInput ? searchInput.value : "").trim().toLowerCase();
+          let visibleCount = 0;
+
+          cards.forEach((card) => {
+            const c = card.getAttribute("data-blog-category");
+            const hay = (card.getAttribute("data-search") || card.textContent || "").toLowerCase();
+            const catMatch = activeCat === "all" || c === activeCat;
+            const textMatch = !query || hay.includes(query);
+
+            if (catMatch && textMatch) {
+              card.classList.remove("hidden");
+              visibleCount++;
+            } else {
+              card.classList.add("hidden");
+            }
+          });
+
+          if (emptyState) {
+            emptyState.classList.toggle("hidden", visibleCount > 0);
+          }
+        }
 
         filterBtns.forEach((btn) => {
           btn.addEventListener("click", () => {
-            const cat = btn.getAttribute("data-blog-filter");
+            activeCat = btn.getAttribute("data-blog-filter") || "all";
 
             filterBtns.forEach((b) => {
-              b.classList.remove("bg-[#04a9ff]", "text-white", "font-bold", "shadow-xs");
-              b.classList.add("bg-white", "border", "border-slate-200", "text-slate-600", "font-semibold");
+              b.classList.remove("bg-[#04a9ff]", "text-white", "font-bold", "shadow-sm", "shadow-[#04a9ff]/25");
+              b.classList.add("bg-[#f8fbff]", "border", "border-slate-200/80", "text-slate-600", "font-semibold");
             });
 
-            btn.classList.remove("bg-white", "border", "border-slate-200", "text-slate-600", "font-semibold");
-            btn.classList.add("bg-[#04a9ff]", "text-white", "font-bold", "shadow-xs");
+            btn.classList.remove("bg-[#f8fbff]", "border", "border-slate-200/80", "text-slate-600", "font-semibold");
+            btn.classList.add("bg-[#04a9ff]", "text-white", "font-bold", "shadow-sm", "shadow-[#04a9ff]/25");
 
-            cards.forEach((card) => {
-              // Keep featured spotlight visible or filter grid cards
-              if (card.classList.contains("lg:grid-cols-12")) return;
-              const c = card.getAttribute("data-blog-category");
-              if (cat === "all" || c === cat) {
-                card.classList.remove("hidden");
-              } else {
-                card.classList.add("hidden");
-              }
-            });
+            applyFilters();
           });
         });
 
+        if (searchInput) {
+          searchInput.addEventListener("input", applyFilters);
+        }
+
+        const nlForm = document.getElementById("ptBlogNewsletter");
+        const nlMsg = document.getElementById("ptNewsletterMsg");
+        if (nlForm && nlMsg) {
+          nlForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            nlMsg.classList.remove("hidden");
+            nlForm.reset();
+          });
+        }
       })();
     </script>
   </body>

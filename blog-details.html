@@ -633,178 +633,396 @@
     </div>
 
     <!-- =====================================================
-         MAIN CONTENT: COMPREHENSIVE SERVICE DETAILS PAGE
+         MAIN CONTENT: EDITORIAL ARTICLE DETAILS PAGE
          ===================================================== -->
-    <main class="min-h-screen bg-[#f8fafc]">
-      <!-- 1. Article Hero Header -->
+    <main class="min-h-screen bg-[#f8fbff]">
+      <!-- Slim Top Reading Progress Bar -->
+      <div
+        id="readingProgressBar"
+        class="fixed top-0 left-0 z-50 h-[3px] w-0 bg-gradient-to-r from-[#04a9ff] to-[#38bdf8] transition-[width] duration-100 pointer-events-none"
+        aria-hidden="true"
+      ></div>
+
+      <!-- 1. Editorial Hero Header (2-Column Light SaaS) -->
       <section
-        class="relative py-12 sm:py-16 bg-gradient-to-br from-[#070e1b] via-[#0b1628] to-[#070e1b] text-white overflow-hidden border-b border-slate-800/70"
+        class="relative pt-10 pb-12 sm:pt-14 sm:pb-16 bg-gradient-to-b from-[#eaf6ff] via-[#f5faff] to-[#f8fafc] border-b border-slate-200/80 overflow-hidden"
       >
         <div
-          class="absolute -top-24 left-1/2 -translate-x-1/2 w-[540px] h-[220px] bg-[#04a9ff]/15 rounded-full blur-3xl pointer-events-none"
+          class="absolute inset-0 bg-[radial-gradient(#94a3b8_1px,transparent_1px)] [background-size:24px_24px] opacity-25 pointer-events-none"
+          aria-hidden="true"
+        ></div>
+        <div
+          class="absolute -top-24 right-1/4 w-[480px] h-[240px] bg-[#04a9ff]/12 rounded-full blur-3xl pointer-events-none"
           aria-hidden="true"
         ></div>
 
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <!-- Breadcrumb -->
-          <nav
-            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs font-semibold text-slate-300 mb-5"
-            aria-label="Breadcrumb"
-          >
-            <a
-              href="index.html"
-              class="hover:text-[#04a9ff] transition-colors flex items-center gap-1.5"
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <!-- Top Navigation Row -->
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-8">
+            <nav
+              class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-slate-200/90 text-xs font-semibold text-slate-600 shadow-2xs"
+              aria-label="Breadcrumb"
             >
-              <i class="bi bi-house-door text-[11px]"></i>
-              <span>Home</span>
-            </a>
-            <span class="text-white/30">/</span>
-            <a href="blog.html" class="hover:text-[#04a9ff] transition-colors"
-              >Blog</a
-            >
-            <span class="text-white/30">/</span>
-            <span id="articleBreadcrumb" class="text-[#04a9ff] font-bold"
-              >Article</span
-            >
-          </nav>
-
-          <!-- Category & Meta -->
-          <div class="flex flex-wrap items-center gap-3 mb-4">
-            <span
-              id="articleCategory"
-              class="px-3 py-1 rounded-md bg-[#04a9ff] text-white text-xs font-bold uppercase tracking-wider"
-            >
-              Engineering Leadership
-            </span>
-            <span
-              id="articleDate"
-              class="text-xs sm:text-sm font-medium text-slate-300"
-            >
-              December 2026 &bull; 6 min read
-            </span>
-          </div>
-
-          <!-- Title -->
-          <h1
-            id="articleTitle"
-            class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-white tracking-tight leading-tight mb-6"
-          >
-            How Dual-Continent Engineering Accelerates Enterprise Software
-            Delivery
-          </h1>
-
-          <!-- Author Strip -->
-          <div class="flex flex-wrap items-center justify-between gap-4">
-            <div class="flex items-center gap-3.5">
-              <img
-                id="articleAvatar"
-                src="assets/Image/Team/hanip.jpg"
-                alt="Author"
-                class="w-11 h-11 rounded-full object-cover border-2 border-[#04a9ff]/50"
-              />
-              <div>
-                <div
-                  id="articleAuthor"
-                  class="text-sm font-bold text-white"
-                >
-                  Engr. Abubokor Hanip
-                </div>
-                <div id="articleRole" class="text-xs text-slate-300">
-                  Founder &amp; CEO
-                </div>
-              </div>
-            </div>
+              <a
+                href="index.html"
+                class="hover:text-[#04a9ff] transition-colors flex items-center gap-1.5"
+              >
+                <i class="bi bi-house-door text-[11px]"></i>
+                <span>Home</span>
+              </a>
+              <span class="text-slate-300">/</span>
+              <a href="blog.html" class="hover:text-[#04a9ff] transition-colors"
+                >Blog</a
+              >
+              <span class="text-slate-300">/</span>
+              <span id="articleBreadcrumb" class="text-[#04a9ff] font-bold"
+                >Engineering Leadership</span
+              >
+            </nav>
 
             <a
               href="blog.html"
-              class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-xs font-semibold text-white transition-colors"
+              class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white hover:bg-[#f0f9ff] border border-slate-200/90 hover:border-[#04a9ff]/40 text-xs font-bold text-slate-700 hover:text-[#04a9ff] shadow-2xs transition-all"
             >
               <i class="bi bi-arrow-left"></i>
-              <span>Back to All Blogs</span>
+              <span>All Articles</span>
             </a>
           </div>
-        </div>
 
-        <div
-          class="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#04a9ff]/60 to-transparent pointer-events-none"
-          aria-hidden="true"
-        ></div>
+          <!-- 2-Column Hero Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <!-- Left Column -->
+            <div class="lg:col-span-7">
+              <!-- Meta Row -->
+              <div class="flex flex-wrap items-center gap-3 mb-4">
+                <span
+                  id="articleCategory"
+                  class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#04a9ff]/12 border border-[#04a9ff]/25 text-[#04a9ff] text-xs font-extrabold uppercase tracking-wider"
+                >
+                  Engineering Leadership
+                </span>
+                <span
+                  class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-500"
+                >
+                  <i class="bi bi-calendar3 text-[#04a9ff]"></i>
+                  <span id="articlePublishDate">December 2026</span>
+                </span>
+                <span class="text-slate-300">&bull;</span>
+                <span
+                  class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-500"
+                >
+                  <i class="bi bi-clock text-[#04a9ff]"></i>
+                  <span id="articleReadTime">6 min read</span>
+                </span>
+              </div>
+
+              <!-- Title -->
+              <h1
+                id="articleTitle"
+                class="text-2xl sm:text-4xl lg:text-[42px] font-extrabold text-[#0b1220] tracking-tight leading-[1.18] mb-4"
+              >
+                How Dual-Continent Engineering Accelerates Enterprise Software
+                Delivery
+              </h1>
+
+              <!-- Executive Summary Deck -->
+              <p
+                id="articleExcerpt"
+                class="text-slate-600 text-sm sm:text-base lg:text-[17px] leading-relaxed mb-7"
+              >
+                How pairing US executive architectural governance with dedicated
+                senior product squads in Dhaka cuts time-to-market by up to 40%
+                without compromising ISO 9001 quality.
+              </p>
+
+              <!-- Author & Share Bar -->
+              <div
+                class="pt-6 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-4"
+              >
+                <div class="flex items-center gap-3.5">
+                  <img
+                    id="articleAvatar"
+                    src="assets/Image/Team/hanip.jpg"
+                    alt="Engr. Abubokor Hanip"
+                    class="w-12 h-12 rounded-full object-cover object-top border-2 border-white ring-2 ring-[#04a9ff]/30 shadow-xs"
+                  />
+                  <div>
+                    <div
+                      id="articleAuthor"
+                      class="text-sm font-extrabold text-[#0b1220]"
+                    >
+                      Engr. Abubokor Hanip
+                    </div>
+                    <div
+                      id="articleRole"
+                      class="text-xs font-medium text-slate-500"
+                    >
+                      Founder &amp; CEO
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-bold text-slate-400 mr-1"
+                    >Share:</span
+                  >
+                  <button
+                    id="copyArticleLink"
+                    type="button"
+                    class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border border-slate-200/90 hover:border-[#04a9ff] text-slate-600 hover:text-[#04a9ff] text-xs font-bold shadow-2xs transition-all cursor-pointer"
+                  >
+                    <i id="copyLinkIcon" class="bi bi-link-45deg text-sm"></i>
+                    <span id="copyLinkText">Copy Link</span>
+                  </button>
+                  <a
+                    id="shareLinkedIn"
+                    href="https://www.linkedin.com/sharing/share-offsite/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Share on LinkedIn"
+                    title="Share on LinkedIn"
+                    class="w-9 h-9 rounded-xl bg-white border border-slate-200/90 hover:border-[#04a9ff] text-slate-600 hover:text-[#04a9ff] flex items-center justify-center text-xs shadow-2xs transition-all"
+                  >
+                    <i class="bi bi-linkedin"></i>
+                  </a>
+                  <a
+                    id="shareTwitter"
+                    href="https://twitter.com/intent/tweet"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Share on X"
+                    title="Share on X"
+                    class="w-9 h-9 rounded-xl bg-white border border-slate-200/90 hover:border-[#04a9ff] text-slate-600 hover:text-[#04a9ff] flex items-center justify-center text-xs shadow-2xs transition-all"
+                  >
+                    <i class="bi bi-twitter-x"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Framed Cover Showcase -->
+            <div class="lg:col-span-5">
+              <div
+                class="bg-white p-2.5 sm:p-3 rounded-3xl border border-slate-200/90 shadow-[0_20px_50px_rgba(11,18,32,0.08)]"
+              >
+                <div
+                  class="relative rounded-2xl overflow-hidden aspect-[16/11] bg-slate-900"
+                >
+                  <img
+                    id="articleCover"
+                    src="assets/Image/Abubokor-Hanip-work.jpg"
+                    alt="Article cover"
+                    class="w-full h-full object-cover object-center"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#071326]/65 via-transparent to-transparent pointer-events-none"
+                    aria-hidden="true"
+                  ></div>
+                  <div
+                    class="absolute bottom-3 left-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/95 backdrop-blur-md text-[11px] font-bold text-[#0b1220] shadow-sm"
+                  >
+                    <i class="bi bi-patch-check-fill text-[#04a9ff]"></i>
+                    <span>PeopleNTech Engineering Playbook</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <!-- 2. Article Body & Sidebar -->
-      <section class="py-12 sm:py-16">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <!-- Cover Image -->
-          <div
-            class="rounded-3xl overflow-hidden border border-slate-200 shadow-lg bg-slate-900 mb-10 h-[240px] sm:h-[380px]"
-          >
-            <img
-              id="articleCover"
-              src="assets/Image/Abubokor-Hanip-work.jpg"
-              alt="Article cover"
-              class="w-full h-full object-cover object-center"
-            />
-          </div>
+      <!-- 2. Article Body & Sticky Sidebar -->
+      <section class="py-12 sm:py-16 bg-[#f8fbff]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <!-- Main Editorial Column -->
+            <div class="lg:col-span-8 space-y-6">
+              <!-- Executive Impact Snapshot Bar -->
+              <div
+                id="articleMetrics"
+                class="grid grid-cols-1 sm:grid-cols-3 gap-4"
+              ></div>
 
-          <!-- Rich Article Content Card -->
-          <article
-            class="bg-white rounded-3xl border border-slate-200/90 p-7 sm:p-10 lg:p-12 shadow-xs"
-          >
-            <div
-              id="articleBody"
-              class="space-y-6 text-base sm:text-[17px] text-slate-700 leading-relaxed"
-            ></div>
-
-            <!-- Key Takeaways Box -->
-            <div
-              class="mt-8 p-6 rounded-2xl bg-[#f0f9ff] border border-sky-200/80"
-            >
-              <div class="flex items-center gap-2 text-[#04a9ff] font-extrabold text-sm uppercase tracking-wider mb-3">
-                <i class="bi bi-lightbulb-fill"></i>
-                <span>Key Takeaways</span>
-              </div>
-              <ul
-                id="articleTakeaways"
-                class="space-y-2 text-sm text-slate-700 list-none p-0 m-0"
-              ></ul>
-            </div>
-
-            <!-- Tags & CTA Footer -->
-            <div
-              class="mt-8 pt-6 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4"
-            >
-              <div id="articleTags" class="flex flex-wrap gap-2"></div>
-              <a
-                href="contact.html"
-                class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-pt-orange hover:bg-pt-orange-dark text-white text-xs sm:text-sm font-bold shadow-sm transition-colors"
+              <!-- Rich Article Content Card -->
+              <article
+                id="articleContentCard"
+                class="bg-white rounded-3xl border border-slate-200/85 p-6 sm:p-10 lg:p-11 shadow-[0_6px_28px_rgba(15,23,42,0.03)]"
               >
-                <span>Discuss This With Our Architects</span>
-                <i class="bi bi-arrow-right"></i>
-              </a>
+                <div
+                  id="articleBody"
+                  class="space-y-6 text-[15.5px] sm:text-[16.5px] text-slate-700 leading-[1.8]"
+                ></div>
+
+                <!-- Key Takeaways Box -->
+                <div
+                  id="sec-takeaways"
+                  class="scroll-mt-28 mt-9 p-6 sm:p-7 rounded-2xl bg-[#f0f9ff]/90 border border-[#04a9ff]/25"
+                >
+                  <div class="flex items-center gap-2.5">
+                    <span
+                      class="w-8 h-8 rounded-lg bg-[#04a9ff] text-white flex items-center justify-center text-sm shadow-xs shrink-0"
+                    >
+                      <i class="bi bi-lightbulb-fill"></i>
+                    </span>
+                    <span
+                      class="text-sm font-extrabold uppercase tracking-wider text-[#0b1220]"
+                      >Key Engineering Takeaways</span
+                    >
+                  </div>
+                  <ul
+                    id="articleTakeaways"
+                    class="mt-4 space-y-3 text-sm sm:text-[15px] text-slate-700 list-none p-0 m-0"
+                  ></ul>
+                </div>
+
+                <!-- Tags & CTA Footer -->
+                <div
+                  class="mt-9 pt-6 border-t border-slate-100 flex flex-wrap items-center justify-between gap-4"
+                >
+                  <div
+                    id="articleTags"
+                    class="flex flex-wrap items-center gap-2"
+                  ></div>
+                  <a
+                    href="contact.html"
+                    class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#04a9ff] hover:bg-[#0096e6] text-white text-xs sm:text-sm font-bold shadow-md shadow-[#04a9ff]/25 hover:-translate-y-0.5 transition-all"
+                  >
+                    <span>Discuss With Our Architects</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </article>
             </div>
-          </article>
+
+            <!-- Sticky Right Sidebar -->
+            <aside class="lg:col-span-4 lg:sticky lg:top-24 space-y-6">
+              <!-- On This Page — Table of Contents -->
+              <div
+                class="bg-white rounded-3xl border border-slate-200/85 p-6 shadow-[0_4px_20px_rgba(15,23,42,0.03)]"
+              >
+                <div class="flex items-center gap-2 text-sm font-extrabold text-[#0b1220]">
+                  <i class="bi bi-list-nested text-[#04a9ff]"></i>
+                  <span>On This Page</span>
+                </div>
+                <nav
+                  id="articleToc"
+                  aria-label="Table of contents"
+                  class="mt-4 flex flex-col gap-1.5"
+                ></nav>
+              </div>
+
+              <!-- Author Bio Card -->
+              <div
+                class="bg-white rounded-3xl border border-slate-200/85 p-6 shadow-[0_4px_20px_rgba(15,23,42,0.03)]"
+              >
+                <div
+                  class="text-[11px] font-bold uppercase tracking-wider text-[#04a9ff] mb-4"
+                >
+                  About the Author
+                </div>
+                <div class="flex items-center gap-3.5 mb-3.5">
+                  <img
+                    id="sidebarAvatar"
+                    src="assets/Image/Team/hanip.jpg"
+                    alt="Author portrait"
+                    class="w-12 h-12 rounded-full object-cover object-top border-2 border-white ring-2 ring-[#04a9ff]/25 shadow-xs shrink-0"
+                  />
+                  <div class="min-w-0">
+                    <div
+                      id="sidebarAuthor"
+                      class="text-sm font-extrabold text-[#0b1220] truncate"
+                    >
+                      Engr. Abubokor Hanip
+                    </div>
+                    <div
+                      id="sidebarRole"
+                      class="text-xs font-medium text-slate-500 truncate"
+                    >
+                      Founder &amp; CEO
+                    </div>
+                  </div>
+                </div>
+                <p
+                  id="sidebarBio"
+                  class="text-xs sm:text-[13px] text-slate-600 leading-relaxed mb-4"
+                ></p>
+                <a
+                  href="team.html"
+                  class="inline-flex items-center gap-1.5 text-xs font-bold text-[#04a9ff] hover:text-[#0096e6] transition-colors group"
+                >
+                  <span>Meet Our Engineering Team</span>
+                  <i
+                    class="bi bi-arrow-right transition-transform group-hover:translate-x-0.5"
+                  ></i>
+                </a>
+              </div>
+
+              <!-- Sidebar Technical Consultation Card -->
+              <div
+                class="relative rounded-3xl bg-gradient-to-br from-[#071224] via-[#0b1d36] to-[#071224] text-white p-6 border border-slate-800 overflow-hidden shadow-lg"
+              >
+                <div
+                  class="absolute -top-12 -right-12 w-36 h-36 bg-[#04a9ff]/20 rounded-full blur-2xl pointer-events-none"
+                  aria-hidden="true"
+                ></div>
+                <div class="relative z-10">
+                  <span
+                    class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#04a9ff]/20 border border-[#04a9ff]/35 text-[#38bdf8] text-[10px] font-extrabold uppercase tracking-wider mb-3"
+                  >
+                    <i class="bi bi-stars"></i>
+                    <span>Architecture Review</span>
+                  </span>
+                  <h3 class="text-lg font-extrabold text-white leading-snug mb-2">
+                    Planning a similar initiative?
+                  </h3>
+                  <p class="text-xs sm:text-[13px] text-slate-300 leading-relaxed mb-5">
+                    Book a focused technical session with our USA &amp; Dhaka
+                    principal architects to review scope and stack choices.
+                  </p>
+                  <a
+                    href="contact.html"
+                    class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#04a9ff] hover:bg-[#0096e6] text-white text-xs sm:text-sm font-bold shadow-lg shadow-[#04a9ff]/30 hover:-translate-y-0.5 transition-all"
+                  >
+                    <span>Schedule Free Call</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </aside>
+          </div>
         </div>
       </section>
 
       <!-- 3. Related Articles -->
-      <section class="pb-16 sm:pb-20">
+      <section class="py-14 sm:py-16 bg-white border-t border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="flex items-center justify-between mb-8">
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-pt-navy">
-              More <span class="pt-text-gradient">Articles</span>
-            </h2>
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-9">
+            <div>
+              <div
+                class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#04a9ff] mb-1.5"
+              >
+                <span class="w-2 h-2 rounded-full bg-[#04a9ff]"></span>
+                <span>Continue Reading</span>
+              </div>
+              <h2
+                class="text-2xl sm:text-3xl font-extrabold text-[#0b1220] tracking-tight"
+              >
+                Related <span class="pt-text-gradient">Articles &amp; Guides</span>
+              </h2>
+            </div>
+
             <a
               href="blog.html"
-              class="text-xs sm:text-sm font-bold text-[#04a9ff] hover:text-pt-orange transition-colors inline-flex items-center gap-1"
+              class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#f0f9ff] hover:bg-[#04a9ff] border border-[#04a9ff]/25 text-xs sm:text-sm font-bold text-[#04a9ff] hover:text-white transition-all"
             >
-              <span>View All Blogs</span>
+              <span>View All Articles</span>
               <i class="bi bi-arrow-right"></i>
             </a>
           </div>
 
           <div
             id="relatedGrid"
-            class="grid grid-cols-1 md:grid-cols-3 gap-6"
+            class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7"
           ></div>
         </div>
       </section>
@@ -1102,56 +1320,110 @@
         const posts = {
           "dual-continent-engineering": {
             category: "Engineering Leadership",
-            date: "December 2026 • 6 min read",
+            categoryColor: "text-[#04a9ff]",
+            publishDate: "December 2026",
+            readTime: "6 min read",
             title:
               "How Dual-Continent Engineering Accelerates Enterprise Software Delivery",
+            excerpt:
+              "How pairing US executive architectural governance with dedicated senior product squads in Dhaka cuts time-to-market by up to 40% without compromising ISO 9001 quality.",
             author: "Engr. Abubokor Hanip",
             role: "Founder & CEO",
+            shortRole: "Founder & CEO",
+            bio: "Founder & CEO of PeopleNTech Software with 20+ years leading enterprise engineering, IT workforce transformation, and global US-Bangladesh delivery.",
             avatar: "assets/Image/Team/hanip.jpg",
             image: "assets/Image/Abubokor-Hanip-work.jpg",
+            metrics: [
+              { icon: "bi-speedometer2", value: "40% Faster", label: "Release Velocity" },
+              { icon: "bi-shield-check", value: "ISO 9001", label: "Quality Governance" },
+              { icon: "bi-globe2", value: "USA + Dhaka", label: "Synchronized Delivery" },
+            ],
+            quote: {
+              text: "Distributed teams only outpace single-office squads when architecture decisions, automated quality gates, and domain ownership live in one shared engineering cadence.",
+              attribution: "Engr. Abubokor Hanip, Founder & CEO",
+            },
             sections: [
               {
-                heading: "Bridging Strategy and Execution",
+                heading: "Bridging Strategy and Execution Across Time Zones",
                 paragraphs: [
                   "Modern enterprises rarely struggle from a lack of ideas — they struggle with predictable execution. Over two decades of operating across the United States and Bangladesh, PeopleNTech Software refined a dual-continent delivery model that pairs US-based architectural governance and client alignment with dedicated senior engineering squads in Dhaka.",
-                  "By organizing squads around clear domain ownership, automated CI/CD quality gates, and overlapping sprint rituals, organizations cut time-to-market by up to 40% without sacrificing ISO 9001 quality or security compliance.",
+                  "Instead of handing off vague tickets over email, overlapping morning-evening collaboration windows allow US solution architects and Dhaka tech leads to resolve domain edge cases in real time before a single sprint commitment locks.",
+                ],
+                bullets: [
+                  "Shared Architecture Decision Records (ADRs) approved prior to Sprint 1.",
+                  "Daily 2-hour live overlap between Virginia stakeholders and Dhaka leads.",
+                  "Asynchronous demo recordings and automated staging previews every Friday.",
                 ],
               },
               {
-                heading: "Why Governance + Velocity Matters",
+                heading: "Why Governance + Velocity Matters for Enterprise Systems",
                 paragraphs: [
                   "When business stakeholders and engineering teams operate in silos, requirements drift and rework multiplies. Our model keeps principal architects embedded with US leadership during discovery while empowering full-stack squads to ship tested increments every two weeks.",
+                  "Automated CI/CD pipelines enforce unit coverage, static security checks, and schema migration safety so high shipping velocity never translates into production instability.",
+                ],
+              },
+              {
+                heading: "Scaling Dedicated Squads Without Onboarding Friction",
+                paragraphs: [
+                  "Enterprise roadmaps shift quickly after an initial MVP proves value. Because our Dhaka engineering hubs maintain cross-trained specialists in backend APIs, frontend systems, QA automation, and DevOps, teams can scale from one core pod to multi-stream delivery without restarting recruitment.",
                 ],
               },
             ],
             takeaways: [
-              "Establish Architecture Decision Records (ADRs) before Sprint 1.",
-              "Automate regression and security checks inside every pull request.",
-              "Run overlapping US-Dhaka standups and weekly live stakeholder demos.",
+              "Establish Architecture Decision Records (ADRs) before Sprint 1 kicks off.",
+              "Automate regression, linting, and security checks inside every pull request.",
+              "Run overlapping US-Dhaka standups paired with weekly live stakeholder demos.",
+              "Organize squads around end-to-end business domains rather than horizontal silos.",
             ],
             tags: ["Enterprise Delivery", "Global Teams", "Agile Governance"],
           },
           "multi-tenant-saas": {
             category: "Engineering",
-            date: "November 2026 • 5 min read",
+            categoryColor: "text-[#04a9ff]",
+            publishDate: "November 2026",
+            readTime: "5 min read",
             title:
               "Architecting Multi-Tenant SaaS Platforms for High Concurrency",
+            excerpt:
+              "Practical patterns for PostgreSQL tenant isolation, Redis caching, and zero-downtime migrations at enterprise scale.",
             author: "Md. Hafizur Rahman",
             role: "Principal Software Architect",
+            shortRole: "Principal Architect",
+            bio: "Principal Software Architect designing high-throughput multi-tenant SaaS platforms, distributed databases, and cloud-native enterprise systems.",
             avatar: "assets/Image/Team/hafizur.jpeg",
             image: "assets/Image/Services/custom-software.jpg",
+            metrics: [
+              { icon: "bi-layers", value: "99.99%", label: "Tenant Uptime SLA" },
+              { icon: "bi-lightning-charge", value: "< 85ms", label: "P95 API Latency" },
+              { icon: "bi-database-lock", value: "RLS Enforced", label: "Database Isolation" },
+            ],
+            quote: {
+              text: "Application-level WHERE clauses eventually get missed; true multi-tenant safety belongs inside PostgreSQL Row-Level Security policies and pooled connection contexts.",
+              attribution: "Md. Hafizur Rahman, Principal Architect",
+            },
             sections: [
               {
                 heading: "Choosing the Right Tenant Isolation Model",
                 paragraphs: [
                   "Scaling a SaaS platform from its first ten enterprise tenants to several thousand requires deliberate database partitioning, stateless API layers, and predictable caching boundaries.",
-                  "Shared-schema row-level security (RLS) in PostgreSQL maximizes resource density, while schema-per-tenant or dedicated instances satisfy strict regulatory clients.",
+                  "Shared-schema Row-Level Security (RLS) in PostgreSQL maximizes resource density and simplifies fleet-wide upgrades, while schema-per-tenant or dedicated database instances satisfy healthcare and fintech clients with strict compliance mandates.",
+                ],
+                bullets: [
+                  "Bind session tenant_id on every transaction before executing queries.",
+                  "Use composite B-tree indexes led by tenant_id to avoid cross-tenant table scans.",
+                  "Provide an abstraction layer so VIP tenants can graduate to dedicated shards.",
                 ],
               },
               {
-                heading: "Eliminating Noisy-Neighbor Latency",
+                heading: "Eliminating Noisy-Neighbor Latency Spikes",
                 paragraphs: [
-                  "By combining Redis key-prefixing, per-tenant rate limiting, and connection pooling via PgBouncer, high-volume tenants never degrade response times for smaller workspaces.",
+                  "A single tenant running a 50,000-row report export must never slow down checkout or dashboard queries for neighboring organizations. By combining Redis key-prefixing, per-tenant token-bucket rate limiting, and transaction pooling via PgBouncer, high-volume tenants stay cleanly isolated.",
+                ],
+              },
+              {
+                heading: "Zero-Downtime Schema Evolution Across Live Tenants",
+                paragraphs: [
+                  "Running blocking DDL locks during business hours breaks enterprise SLAs. We standardize on expand-and-contract migrations: adding nullable columns, dual-writing during rollout, backfilling in throttled batches, and dropping legacy fields only after application pods converge.",
                 ],
               },
             ],
@@ -1159,171 +1431,420 @@
               "Enforce tenant_id isolation at the database policy layer, not just in app code.",
               "Use backward-compatible expand-and-contract migrations for zero downtime.",
               "Isolate background job queues per tier so bulk exports never block live APIs.",
+              "Namespace every Redis cache key with tenant and schema version prefixes.",
             ],
             tags: ["SaaS Architecture", "PostgreSQL", "Redis", "Scalability"],
           },
           "zero-trust-security": {
             category: "Cybersecurity",
-            date: "November 2026 • 7 min read",
+            categoryColor: "text-[#ff6b35]",
+            publishDate: "November 2026",
+            readTime: "7 min read",
             title:
               "Zero-Trust Security Audits: Preparing Apps for ISO 9001 & SOC2",
+            excerpt:
+              "How to embed OWASP checks, VAPT testing, and least-privilege IAM directly into your CI/CD pipeline before enterprise procurement audits.",
             author: "Sajjad Hossain",
             role: "Lead Security & Backend Engineer",
+            shortRole: "Lead Security Engineer",
+            bio: "Lead Security & Backend Engineer specializing in zero-trust architectures, automated VAPT pipelines, and ISO 9001 / SOC2 readiness.",
             avatar: "assets/Image/Team/sajjad.jpeg",
             image: "assets/Image/Services/cybersecurity.jpg",
+            metrics: [
+              { icon: "bi-shield-lock", value: "OWASP ASVS", label: "Baseline Verification" },
+              { icon: "bi-bug", value: "0 Critical", label: "Release Gate Policy" },
+              { icon: "bi-key", value: "15 min", label: "Token TTL Rotation" },
+            ],
+            quote: {
+              text: "Security cannot be bolted on two weeks before launch — enterprise buyers expect verifiable audit evidence built into every pull request.",
+              attribution: "Sajjad Hossain, Lead Security Engineer",
+            },
             sections: [
               {
                 heading: "Shift-Left Security in Every Sprint",
                 paragraphs: [
-                  "Security cannot be bolted on right before launch. Enterprise buyers increasingly demand verifiable VAPT reports, least-privilege IAM policies, and immutable audit trails before signing contracts.",
-                  "Embedding OWASP ASVS checks directly into CI/CD pipelines catches misconfigurations and vulnerable dependencies long before code reaches staging.",
+                  "Enterprise buyers increasingly demand verifiable VAPT reports, least-privilege IAM policies, and immutable audit trails before signing contracts. Treating compliance as a last-minute checklist slows down deals and forces costly architectural rewrites.",
+                  "Embedding OWASP ASVS checks, secret scanning, and dependency vulnerability gates directly into CI/CD pipelines catches misconfigurations long before code reaches staging.",
+                ],
+                bullets: [
+                  "Block merges with high-severity CVEs or exposed API credentials.",
+                  "Run automated DAST probes against ephemeral preview environments.",
+                  "Export signed SBOM artifacts for every production release.",
                 ],
               },
               {
                 heading: "Hardening Cloud & Identity Boundaries",
                 paragraphs: [
-                  "Short-lived OAuth tokens, automated secret rotation, and network micro-segmentation ensure that even if a single service is probed, lateral movement is blocked.",
+                  "Perimeter firewalls alone fail against compromised credentials. Short-lived OAuth tokens, automated secret rotation, mutual TLS between microservices, and network micro-segmentation ensure that even if a single service is probed, lateral movement is blocked.",
+                ],
+              },
+              {
+                heading: "Producing Audit-Ready Telemetry & Access Logs",
+                paragraphs: [
+                  "During ISO or SOC2 audits, proving who accessed sensitive records matters as much as preventing breaches. Write append-only audit logs capturing actor identity, source IP, timestamp, and before/after diffs to immutable cloud storage.",
                 ],
               },
             ],
             takeaways: [
-              "Run automated SAST, DAST, and dependency scans on every merge.",
+              "Run automated SAST, DAST, and dependency scans on every pull request.",
               "Enforce MFA and least-privilege IAM roles across staging and production.",
-              "Maintain tamper-evident audit logs for all administrative actions.",
+              "Maintain tamper-evident audit logs for all administrative and financial actions.",
+              "Schedule quarterly gray-box VAPT exercises alongside automated scanners.",
             ],
             tags: ["Zero Trust", "VAPT", "ISO 9001", "Cloud Security"],
           },
           "university-cloud-erp": {
             category: "EdTech & Product",
-            date: "October 2026 • 4 min read",
+            categoryColor: "text-emerald-600",
+            publishDate: "October 2026",
+            readTime: "4 min read",
             title:
-              "Modernizing University Campuses with Cloud ERP & Automated Grading",
+              "Modernizing University Campuses with Cloud ERP & Grading",
+            excerpt:
+              "Lessons from deploying digital admissions, notice boards, automated GPA calculation, and academic portals across major universities.",
             author: "Farhana Hanip",
             role: "Co-Founder & Managing Director",
+            shortRole: "Managing Director",
+            bio: "Co-Founder & Managing Director steering PeopleNTech's education technology platforms and large-scale university digital transformations.",
             avatar: "assets/Image/Team/farhana.jpg",
-            image: "assets/Image/Services/education-erp.jpg",
+            image: "assets/Image/Products/school.webp",
+            metrics: [
+              { icon: "bi-mortarboard", value: "50,000+", label: "Active Campus Users" },
+              { icon: "bi-clock-history", value: "65% Faster", label: "Result Publication" },
+              { icon: "bi-phone", value: "Web + App", label: "Unified Portal Access" },
+            ],
+            quote: {
+              text: "When admissions, attendance, grading, and fee ledgers share one verified source of truth, registrars gain clarity and students never wait in paperwork queues.",
+              attribution: "Farhana Hanip, Managing Director",
+            },
             sections: [
               {
                 heading: "Unifying Admissions, Academics, and Finance",
                 paragraphs: [
-                  "Universities across the US and South Asia are replacing fragmented spreadsheets with unified cloud campus portals. From online admissions and course scheduling to automated GPA calculation and parent alerts, integrated EdTech platforms save thousands of administrative hours every semester.",
+                  "Universities and colleges across the US and South Asia are replacing fragmented spreadsheets with unified cloud campus portals. From online admissions and automated seat allocation to fee reconciliation and parent SMS alerts, integrated EdTech platforms save thousands of administrative hours every semester.",
+                ],
+                bullets: [
+                  "Single student ID lifecycle from applicant inquiry through alumni transcript verification.",
+                  "Automated GPA/CGPA rules configurable per department and credit policy.",
+                  "Instant digital fee receipts synced with bank and mobile-wallet gateways.",
                 ],
               },
               {
-                heading: "Rolling Out Without Disrupting Live Terms",
+                heading: "Rolling Out Without Disrupting Live Semesters",
                 paragraphs: [
-                  "Drawing from our deployments at WUST and JKKNIU, phased module rollouts paired with role-based faculty training ensure smooth adoption across registrars, departments, and students.",
+                  "Drawing from our deployments at WUST, JKKNIU, and partner institutions, phased module rollouts paired with role-based faculty training ensure smooth adoption across registrars, exam controllers, and students.",
+                ],
+              },
+              {
+                heading: "Designing Self-Service Portals Students Actually Use",
+                paragraphs: [
+                  "Campuses run on mobile phones. Lightweight, responsive portals let students download admit cards, check live attendance percentages, and track tuition balances in seconds — dramatically cutting counter congestion at the registrar office.",
                 ],
               },
             ],
             takeaways: [
               "Connect admissions, attendance, grading, and fee ledgers in one database.",
-              "Provide mobile-friendly self-service portals for students and faculty.",
-              "Deploy new modules between semesters with parallel data validation.",
+              "Provide mobile-friendly self-service portals for students, faculty, and parents.",
+              "Deploy new modules between terms with parallel legacy data validation.",
             ],
             tags: ["EdTech", "Campus ERP", "Higher Education"],
           },
           "offline-resilient-pos": {
             category: "Engineering",
-            date: "October 2026 • 5 min read",
+            categoryColor: "text-[#04a9ff]",
+            publishDate: "October 2026",
+            readTime: "5 min read",
             title:
               "Sub-Second Checkout: Engineering Offline-Resilient Retail POS",
+            excerpt:
+              "How local-first caching and background sync keep multi-branch retail counters running smoothly even during internet drops.",
             author: "Bikrom Roy",
             role: "Senior Frontend & Product Engineer",
+            shortRole: "Senior Product Engineer",
+            bio: "Senior Frontend & Product Engineer focused on high-speed retail interfaces, local-first web architectures, and modular B2B design systems.",
             avatar: "assets/Image/Team/bikrom.jpeg",
             image: "assets/Image/Products/pos-software.jpg",
+            metrics: [
+              { icon: "bi-upc-scan", value: "< 350ms", label: "Barcode Lookup Speed" },
+              { icon: "bi-wifi-off", value: "100% Offline", label: "Billing Continuity" },
+              { icon: "bi-arrow-repeat", value: "Zero Loss", label: "Idempotent Sync Queue" },
+            ],
+            quote: {
+              text: "At a busy retail counter, a two-second network spinner feels broken. Local-first state makes the browser respond like dedicated desktop hardware.",
+              attribution: "Bikrom Roy, Senior Product Engineer",
+            },
             sections: [
               {
                 heading: "Why Local-First Matters at the Counter",
                 paragraphs: [
-                  "In high-volume retail stores, even a two-second checkout delay creates long queues. Worse, a brief internet drop can halt billing completely if the POS relies solely on cloud round-trips.",
+                  "In high-volume retail stores and pharmacies, even a two-second checkout delay creates long queues. Worse, a brief ISP outage can halt billing completely if the POS relies solely on synchronous cloud round-trips for every barcode scan.",
+                ],
+                bullets: [
+                  "Pre-index active SKUs, barcode aliases, and tax rules in IndexedDB / SQLite.",
+                  "Pre-calculate cart totals and split-tender discounts client-side in < 10ms.",
+                  "Print thermal receipts immediately without waiting for remote server ACKs.",
                 ],
               },
               {
                 heading: "Syncing Inventory Safely When Back Online",
                 paragraphs: [
-                  "Our local-first IndexedDB/SQLite caching strategy keeps barcode scans under 400ms and uses idempotent transaction queues to reconcile invoices with central ERP inventory the moment connectivity returns.",
+                  "Our local-first caching strategy assigns deterministic UUIDs to every offline invoice and pushes transactions through an idempotent background sync worker the moment connectivity returns, guaranteeing zero duplicate charges or lost stock updates.",
+                ],
+              },
+              {
+                heading: "Giving Store Managers Clear Sync Visibility",
+                paragraphs: [
+                  "Operators should never guess whether receipts have reached headquarters. A subtle top-bar sync indicator shows pending queue counts, last cloud reconciliation timestamp, and one-click conflict resolution for price overrides.",
                 ],
               },
             ],
             takeaways: [
-              "Keep catalog lookups and tax calculations 100% local on the terminal.",
+              "Keep catalog lookups, promotions, and tax calculations 100% local on the terminal.",
               "Assign deterministic UUIDs to offline receipts to prevent duplicate syncs.",
-              "Surface clear sync status indicators for store managers.",
+              "Surface clear live sync status indicators for store managers and cashiers.",
             ],
             tags: ["Retail POS", "Local-First", "Performance"],
           },
           "cloud-modernization-checklist": {
             category: "Cloud & DevOps",
-            date: "September 2026 • 6 min read",
+            categoryColor: "text-pt-navy",
+            publishDate: "September 2026",
+            readTime: "6 min read",
             title:
-              "Cloud Modernization Checklist: Cutting Infrastructure Spend by 30%",
-            author: "Mashrul Hossain Khan Leon",
+              "Cloud Modernization Checklist: Cutting Spend by 30%",
+            excerpt:
+              "Right-sizing compute, container autoscaling, and CDN caching strategies from our enterprise FinOps audits.",
+            author: "Mashrul H. Leon",
             role: "Director of Operations & Delivery",
+            shortRole: "Director of Operations",
+            bio: "Director of Operations & Delivery overseeing cloud infrastructure reliability, FinOps governance, and cross-functional project execution.",
             avatar: "assets/Image/Team/Leon.jpg",
-            image: "assets/Image/Services/web-development.jpg",
+            image: "assets/Image/ai-enterprise-visual.jpg",
+            metrics: [
+              { icon: "bi-piggy-bank", value: "25–35%", label: "Monthly Cloud Savings" },
+              { icon: "bi-cpu", value: "Auto-Scaled", label: "Container Workloads" },
+              { icon: "bi-globe", value: "Edge CDN", label: "Static Asset Offload" },
+            ],
+            quote: {
+              text: "Most cloud waste hides in quiet staging clusters running 24/7 and oversized database instances sized for a single annual traffic spike.",
+              attribution: "Mashrul H. Leon, Director of Operations",
+            },
             sections: [
               {
-                heading: "Spotting Hidden Cloud Waste",
+                heading: "Spotting Hidden Cloud Waste Before Scaling",
                 paragraphs: [
-                  "Over-provisioned virtual machines and unmonitored database IOPS quietly inflate cloud bills every month. Before migrating or scaling workloads on AWS or Azure, engineering leaders should baseline actual CPU and memory utilization.",
+                  "Over-provisioned virtual machines, orphaned block volumes, and unmonitored database IOPS quietly inflate cloud bills every month. Before migrating or scaling workloads on AWS or Azure, engineering leaders should baseline actual 30-day CPU, RAM, and disk throughput.",
+                ],
+                bullets: [
+                  "Tag every resource by environment, product line, and cost owner.",
+                  "Hibernate non-production QA/staging environments outside working hours.",
+                  "Identify unattached EBS snapshots and idle load balancers weekly.",
                 ],
               },
               {
                 heading: "Our 30% FinOps Optimization Playbook",
                 paragraphs: [
-                  "Right-sizing compute pools, adopting container autoscaling, moving static assets behind edge CDNs, and archiving cold logs routinely trim monthly spend by 25–35% while improving response times.",
+                  "Right-sizing compute pools, adopting container autoscaling, moving static media behind edge CDNs, and archiving cold logs into tiered object storage routinely trim monthly spend by 25–35% while actually improving end-user response times.",
+                ],
+              },
+              {
+                heading: "Tying Autoscaling to Real Latency Signals",
+                paragraphs: [
+                  "CPU percentage alone is a lagging indicator for I/O-heavy APIs. Configure horizontal pod autoscalers around request queue depth and P95 response latency so clusters scale out smoothly ahead of traffic surges and scale down cleanly overnight.",
                 ],
               },
             ],
             takeaways: [
-              "Audit idle staging environments and schedule off-hours shutdowns.",
-              "Offload media and static bundles to edge CDNs.",
-              "Use autoscaling policies tied to real request latency metrics.",
+              "Audit idle staging environments and schedule automated off-hours shutdowns.",
+              "Offload media, PDFs, and static frontend bundles to edge CDNs.",
+              "Use autoscaling policies tied to real request latency and queue metrics.",
             ],
             tags: ["FinOps", "AWS", "Azure", "DevOps"],
           },
           "human-centered-dashboards": {
             category: "Product Design",
-            date: "September 2026 • 4 min read",
+            categoryColor: "text-emerald-600",
+            publishDate: "September 2026",
+            readTime: "4 min read",
             title:
-              "Designing Human-Centered B2B Dashboards That Teams Actually Love",
+              "Designing Human-Centered B2B Dashboards Teams Love",
+            excerpt:
+              "Reducing cognitive overload in complex ERP and CRM interfaces with modular design systems and clear visual hierarchy.",
             author: "Bikrom Roy",
             role: "Senior Frontend & Product Engineer",
+            shortRole: "Senior Product Engineer",
+            bio: "Senior Frontend & Product Engineer focused on high-speed retail interfaces, local-first web architectures, and modular B2B design systems.",
             avatar: "assets/Image/Team/bikrom.jpeg",
-            image: "assets/Image/Services/services-2.jpg",
+            image: "assets/Image/Products/crm-sy.jpg",
+            metrics: [
+              { icon: "bi-grid-1x2", value: "3x Faster", label: "Operator Task Speed" },
+              { icon: "bi-palette2", value: "Tokenized", label: "Unified Design System" },
+              { icon: "bi-emoji-smile", value: "Higher Adoption", label: "Lower Training Time" },
+            ],
+            quote: {
+              text: "Enterprise software rarely fails because features are missing — it fails when everyday operators drown in noisy tables and resort back to spreadsheets.",
+              attribution: "Bikrom Roy, Senior Product Engineer",
+            },
             sections: [
               {
                 heading: "Eliminating Cognitive Overload in Enterprise UI",
                 paragraphs: [
-                  "Enterprise software often fails not because of missing features, but because of cognitive overload. When operators face cluttered tables and inconsistent navigation, adoption drops and shadow spreadsheets return.",
+                  "Enterprise software often struggles not because of missing capabilities, but because of cognitive overload. When operators face 24-column tables, competing modal dialogs, and inconsistent navigation, adoption drops and shadow spreadsheets return.",
+                ],
+                bullets: [
+                  "Surface the top 3 primary actions on each view; move secondary settings into drawers.",
+                  "Use tabular numerals and left-aligned labels so financial figures scan effortlessly.",
+                  "Preserve filters and sort states in URL parameters for shareable team views.",
                 ],
               },
               {
                 heading: "Modular Design Tokens & Clear Hierarchy",
                 paragraphs: [
-                  "By pairing modular design tokens, keyboard-first workflows, and progressive disclosure, complex ERP and CRM tools become intuitive products that teams enjoy using every day.",
+                  "By pairing modular design tokens, keyboard-first shortcuts, and progressive disclosure, complex ERP and CRM tools become intuitive products that teams enjoy using every single day.",
+                ],
+              },
+              {
+                heading: "Validating Prototypes With Real Daily Operators",
+                paragraphs: [
+                  "Before writing production frontend code, observe five real staff members completing their most frequent workflow on an interactive prototype. Watching where users hesitate reveals more clarity improvements than months of internal debate.",
                 ],
               },
             ],
             takeaways: [
-              "Prioritize the 3 primary actions on every screen; tuck edge cases into drawers.",
-              "Use consistent status colors and scannable typography across tables.",
-              "Test prototypes with real daily operators before locking UI specs.",
+              "Prioritize the 3 primary actions on every screen; tuck edge cases into slide-over drawers.",
+              "Use consistent semantic status colors and scannable typography across data tables.",
+              "Test interactive prototypes with real daily operators before locking UI specs.",
             ],
             tags: ["UI/UX Design", "Design Systems", "B2B SaaS"],
           },
+          "enterprise-ai-rag": {
+            category: "AI Engineering",
+            categoryColor: "text-[#ff6b35]",
+            publishDate: "August 2026",
+            readTime: "5 min read",
+            title:
+              "Deploying Private RAG Copilots Without Exposing Enterprise Data",
+            excerpt:
+              "Architecture blueprints for vector indexing, role-scoped retrieval, and automated hallucination guardrails inside private VPCs.",
+            author: "Md. Hafizur Rahman",
+            role: "Principal Software Architect",
+            shortRole: "Principal Architect",
+            bio: "Principal Software Architect designing high-throughput multi-tenant SaaS platforms, distributed databases, and private enterprise AI copilots.",
+            avatar: "assets/Image/Team/hafizur.jpeg",
+            image: "assets/Image/Services/web-development.jpg",
+            metrics: [
+              { icon: "bi-lock", value: "Private VPC", label: "Zero Public Training" },
+              { icon: "bi-file-earmark-check", value: "100% Cited", label: "Grounded Responses" },
+              { icon: "bi-person-badge", value: "RBAC Scoped", label: "Document Permissions" },
+            ],
+            quote: {
+              text: "An enterprise AI copilot is only trustworthy when every answer respects document permissions at retrieval time and cites its exact source paragraph.",
+              attribution: "Md. Hafizur Rahman, Principal Architect",
+            },
+            sections: [
+              {
+                heading: "Why Private VPC Retrieval Matters",
+                paragraphs: [
+                  "Organizations want the productivity boost of generative AI without sending confidential contracts, financial ledgers, or clinical notes to public model training pipelines. Private Retrieval-Augmented Generation (RAG) keeps proprietary knowledge locked inside isolated cloud VPCs.",
+                ],
+                bullets: [
+                  "Keep embeddings, vector indexes, and inference endpoints inside your private network.",
+                  "Scrub PII tokens automatically before telemetry logs leave secure zones.",
+                  "Enforce strict zero-data-retention agreements on hosted inference APIs.",
+                ],
+              },
+              {
+                heading: "Role-Scoped Vector Indexing & Guardrails",
+                paragraphs: [
+                  "By pairing document-level RBAC metadata inside vector databases with strict citation verification and automated prompt-injection filters, teams receive grounded answers with complete auditability.",
+                ],
+              },
+              {
+                heading: "Continuous Evaluation Before Model Rollouts",
+                paragraphs: [
+                  "Treating prompts and chunking strategies like versioned code prevents silent quality regressions. Run automated golden-dataset faithfulness and latency benchmarks before promoting any model or prompt update to production.",
+                ],
+              },
+            ],
+            takeaways: [
+              "Enforce user permission filters at vector retrieval time, not just in system prompts.",
+              "Ground every response with verifiable document citations to prevent hallucinations.",
+              "Run automated evaluation suites before promoting new prompt or model versions.",
+            ],
+            tags: ["Enterprise AI", "RAG", "LLM Security", "VPC"],
+          },
+          "mobile-app-scaling": {
+            category: "Mobile Apps",
+            categoryColor: "text-emerald-600",
+            publishDate: "August 2026",
+            readTime: "5 min read",
+            title:
+              "Scaling Flutter Enterprise Apps to 100k+ Daily Active Users",
+            excerpt:
+              "State management patterns, biometric authentication, and smooth 60fps list rendering for high-traffic iOS and Android apps.",
+            author: "Sajjad Hossain",
+            role: "Lead Security & Mobile Engineer",
+            shortRole: "Lead Engineer",
+            bio: "Lead Security & Mobile Engineer building resilient cross-platform Flutter apps, biometric security layers, and high-concurrency backend APIs.",
+            avatar: "assets/Image/Team/sajjad.jpeg",
+            image: "assets/Image/Services/mobile-app.jpg",
+            metrics: [
+              { icon: "bi-phone-vibrate", value: "60fps", label: "Frame Render Target" },
+              { icon: "bi-people", value: "100k+ DAU", label: "Production Scale" },
+              { icon: "bi-fingerprint", value: "Biometric", label: "Hardware Keystore Auth" },
+            ],
+            quote: {
+              text: "Smooth 60fps mobile UX comes from keeping the UI isolate clean: parse heavy payloads in background isolates and sync optimistic updates silently.",
+              attribution: "Sajjad Hossain, Lead Engineer",
+            },
+            sections: [
+              {
+                heading: "Single Codebase, Native-Grade Speed",
+                paragraphs: [
+                  "Cross-platform Flutter architectures allow enterprise product teams to ship unified iOS and Android releases twice as fast while keeping frame times consistently under 16ms across mid-range devices.",
+                ],
+                bullets: [
+                  "Offload large JSON deserialization and image compression to background isolates.",
+                  "Use granular state selectors so list rows never trigger whole-screen rebuilds.",
+                  "Pre-cache critical dashboard icons and fonts on cold start.",
+                ],
+              },
+              {
+                heading: "Offline Sync & Biometric Security",
+                paragraphs: [
+                  "Combining encrypted local storage, optimistic background queues, and hardware-backed biometric login ensures field staff and end customers stay productive even on unstable mobile networks.",
+                ],
+              },
+              {
+                heading: "Automated Telemetry & Staged Rollouts",
+                paragraphs: [
+                  "Shipping to 100,000+ users demands disciplined release observability. Integrate crash-free session alerts, API latency traces, and staged 10% -> 50% -> 100% store rollouts on every release candidate.",
+                ],
+              },
+            ],
+            takeaways: [
+              "Isolate heavy JSON parsing and image decoding off the main UI thread.",
+              "Use encrypted local caching with conflict-safe background sync queues.",
+              "Automate crash telemetry and frame-drop profiling on every release candidate.",
+            ],
+            tags: ["Flutter", "Mobile Architecture", "iOS", "Android"],
+          },
         };
 
+        const keys = Object.keys(posts);
         const params = new URLSearchParams(window.location.search);
-        const slug = params.get("post") || "dual-continent-engineering";
-        const post = posts[slug] || posts["dual-continent-engineering"];
+        const rawSlug = params.get("post") || "dual-continent-engineering";
+        const slug = posts[rawSlug] ? rawSlug : "dual-continent-engineering";
+        const post = posts[slug];
 
+        // 1. Update Document & Hero Elements
         document.title = post.title + " - PeopleNTech Software Blog";
         document.getElementById("articleBreadcrumb").textContent = post.category;
         document.getElementById("articleCategory").textContent = post.category;
-        document.getElementById("articleDate").textContent = post.date;
+        document.getElementById("articlePublishDate").textContent = post.publishDate;
+        document.getElementById("articleReadTime").textContent = post.readTime;
         document.getElementById("articleTitle").textContent = post.title;
+        document.getElementById("articleExcerpt").textContent = post.excerpt;
         document.getElementById("articleAvatar").src = post.avatar;
         document.getElementById("articleAvatar").alt = post.author;
         document.getElementById("articleAuthor").textContent = post.author;
@@ -1331,21 +1852,127 @@
         document.getElementById("articleCover").src = post.image;
         document.getElementById("articleCover").alt = post.title;
 
+        // Sidebar Author Bio
+        document.getElementById("sidebarAvatar").src = post.avatar;
+        document.getElementById("sidebarAvatar").alt = post.author;
+        document.getElementById("sidebarAuthor").textContent = post.author;
+        document.getElementById("sidebarRole").textContent = post.role;
+        document.getElementById("sidebarBio").textContent = post.bio;
+
+        // 2. Render Executive Impact Metrics Bar
+        const metricsEl = document.getElementById("articleMetrics");
+        metricsEl.innerHTML = "";
+        post.metrics.forEach((m) => {
+          const card = document.createElement("div");
+          card.className =
+            "bg-white rounded-2xl border border-slate-200/85 p-4 sm:p-5 shadow-[0_4px_20px_rgba(15,23,42,0.03)] flex items-center gap-3.5";
+          card.innerHTML = `
+            <div class="w-10 h-10 rounded-xl bg-[#f0f9ff] border border-[#04a9ff]/20 text-[#04a9ff] flex items-center justify-center text-lg shrink-0">
+              <i class="bi ${m.icon}"></i>
+            </div>
+            <div class="min-w-0">
+              <div class="text-base sm:text-lg font-extrabold text-[#0b1220] leading-tight truncate">${m.value}</div>
+              <div class="text-xs font-semibold text-slate-500 mt-0.5 truncate">${m.label}</div>
+            </div>
+          `;
+          metricsEl.appendChild(card);
+        });
+
+        // 3. Render Article Body + Pull Quote + Table of Contents
         const bodyEl = document.getElementById("articleBody");
+        const tocEl = document.getElementById("articleToc");
         bodyEl.innerHTML = "";
-        post.sections.forEach((sec) => {
+        tocEl.innerHTML = "";
+
+        const tocTargets = [];
+
+        post.sections.forEach((sec, idx) => {
+          const secId = "sec-" + idx;
+          tocTargets.push({ id: secId, label: sec.heading, num: "0" + (idx + 1) });
+
           const h2 = document.createElement("h2");
-          h2.className = "text-xl sm:text-2xl font-extrabold text-pt-navy pt-2";
-          h2.textContent = sec.heading;
+          h2.id = secId;
+          h2.className =
+            "scroll-mt-28 text-xl sm:text-2xl font-extrabold text-[#0b1220] pt-3 flex items-center gap-2.5";
+
+          const badge = document.createElement("span");
+          badge.className =
+            "inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[#f0f9ff] border border-[#04a9ff]/25 text-[#04a9ff] text-xs font-extrabold shrink-0";
+          badge.textContent = "0" + (idx + 1);
+
+          const headingText = document.createElement("span");
+          headingText.textContent = sec.heading;
+
+          h2.appendChild(badge);
+          h2.appendChild(headingText);
           bodyEl.appendChild(h2);
 
           sec.paragraphs.forEach((txt) => {
             const p = document.createElement("p");
+            p.className = "text-slate-700";
             p.textContent = txt;
             bodyEl.appendChild(p);
           });
+
+          if (Array.isArray(sec.bullets) && sec.bullets.length > 0) {
+            const ul = document.createElement("ul");
+            ul.className =
+              "space-y-2.5 pl-1 list-none m-0 bg-slate-50/80 border border-slate-200/70 rounded-2xl p-4 sm:p-5";
+            sec.bullets.forEach((b) => {
+              const li = document.createElement("li");
+              li.className =
+                "flex items-start gap-2.5 text-sm sm:text-[15.5px] text-slate-700 leading-relaxed";
+              li.innerHTML =
+                '<i class="bi bi-check2-circle text-[#04a9ff] text-base mt-0.5 shrink-0"></i><span></span>';
+              li.querySelector("span").textContent = b;
+              ul.appendChild(li);
+            });
+            bodyEl.appendChild(ul);
+          }
+
+          // Render Architectural Principle Pull-Quote after first section
+          if (idx === 0 && post.quote) {
+            const quote = document.createElement("blockquote");
+            quote.className =
+              "my-7 p-6 rounded-2xl bg-gradient-to-r from-[#f0f9ff] to-[#f8fbff] border-l-4 border-[#04a9ff]";
+            quote.innerHTML = `
+              <div class="flex items-start gap-3">
+                <i class="bi bi-quote text-2xl text-[#04a9ff] leading-none shrink-0 mt-0.5"></i>
+                <div>
+                  <p class="text-[15.5px] sm:text-[16.5px] font-semibold italic text-[#0b1220] leading-relaxed m-0"></p>
+                  <footer class="mt-2.5 text-xs font-bold uppercase tracking-wider text-[#04a9ff]"></footer>
+                </div>
+              </div>
+            `;
+            quote.querySelector("p").textContent = post.quote.text;
+            quote.querySelector("footer").textContent = post.quote.attribution;
+            bodyEl.appendChild(quote);
+          }
         });
 
+        tocTargets.push({
+          id: "sec-takeaways",
+          label: "Key Engineering Takeaways",
+          num: "0" + (post.sections.length + 1),
+        });
+
+        // Populate Sticky TOC links
+        tocTargets.forEach((t, i) => {
+          const link = document.createElement("a");
+          link.href = "#" + t.id;
+          link.dataset.tocTarget = t.id;
+          link.className =
+            "pt-toc-link flex items-start gap-2.5 px-3 py-2 rounded-xl border-l-2 border-transparent text-xs sm:text-[13px] font-medium text-slate-600 hover:text-[#04a9ff] hover:bg-[#f0f9ff]/60 transition-all";
+          if (i === 0) {
+            link.className =
+              "pt-toc-link flex items-start gap-2.5 px-3 py-2 rounded-xl border-l-2 border-[#04a9ff] bg-[#f0f9ff] text-xs sm:text-[13px] font-bold text-[#04a9ff] transition-all";
+          }
+          link.innerHTML = `<span class="text-[11px] font-extrabold opacity-70 mt-0.5 shrink-0">${t.num}</span><span class="leading-snug"></span>`;
+          link.querySelector("span:last-child").textContent = t.label;
+          tocEl.appendChild(link);
+        });
+
+        // 4. Takeaways & Tags
         const takeEl = document.getElementById("articleTakeaways");
         takeEl.innerHTML = "";
         post.takeaways.forEach((item) => {
@@ -1362,34 +1989,132 @@
         post.tags.forEach((t) => {
           const span = document.createElement("span");
           span.className =
-            "px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold";
+            "px-3.5 py-1.5 rounded-full bg-slate-100 hover:bg-[#eff6ff] text-slate-700 hover:text-[#04a9ff] text-xs font-bold transition-colors";
           span.textContent = "#" + t;
           tagsEl.appendChild(span);
         });
 
-        // Populate 3 related articles
+        // 5. Related Articles Grid (Exact .pt-blog-card Design Matching blog.html)
         const relatedGrid = document.getElementById("relatedGrid");
         relatedGrid.innerHTML = "";
-        Object.entries(posts)
-          .filter(([key]) => key !== slug)
-          .slice(0, 3)
-          .forEach(([key, item]) => {
-            const card = document.createElement("a");
-            card.href = "blog-details.html?post=" + encodeURIComponent(key);
-            card.className =
-              "group bg-white rounded-2xl border border-slate-200/90 overflow-hidden shadow-xs hover:shadow-lg hover:border-[#04a9ff]/50 hover:-translate-y-1 transition-all duration-300 flex flex-col";
-            card.innerHTML = `
-              <div class="relative h-40 overflow-hidden bg-slate-900">
-                <img src="${item.image}" alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
-                <span class="absolute bottom-2.5 left-2.5 px-2 py-0.5 rounded bg-[#0b1220]/85 text-[#38bdf8] text-[10px] font-bold uppercase tracking-wider">${item.category}</span>
+        const sameCategory = keys.filter(
+          (k) => k !== slug && posts[k].category === post.category
+        );
+        const others = keys.filter(
+          (k) => k !== slug && posts[k].category !== post.category
+        );
+        const relatedKeys = [...sameCategory, ...others].slice(0, 3);
+
+        relatedKeys.forEach((key) => {
+          const item = posts[key];
+          const postUrl = "blog-details.html?post=" + encodeURIComponent(key);
+          const card = document.createElement("article");
+          card.className =
+            "pt-blog-card group bg-white rounded-3xl border border-slate-200/80 hover:border-[#04a9ff]/45 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_18px_40px_rgba(4,169,255,0.10)] hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden";
+          card.innerHTML = `
+            <div class="p-3 pb-0">
+              <a href="${postUrl}" class="block relative h-52 rounded-2xl overflow-hidden bg-slate-900">
+                <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#071e3d]/55 via-transparent to-transparent"></div>
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-white/95 backdrop-blur-md ${item.categoryColor} text-[10px] font-extrabold uppercase tracking-wider shadow-xs">${item.category}</span>
+                <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-[#071e3d]/80 backdrop-blur-md text-white text-[10px] font-semibold">${item.readTime}</span>
+              </a>
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <div class="text-[11px] font-semibold text-slate-400 mb-2">${item.publishDate}</div>
+              <a href="${postUrl}">
+                <h3 class="text-lg font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug line-clamp-2">${item.title}</h3>
+              </a>
+              <p class="text-xs sm:text-[13.5px] text-slate-600 leading-relaxed mt-2.5 flex-1 line-clamp-3">${item.excerpt}</p>
+              <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <img src="${item.avatar}" alt="${item.author}" class="w-8 h-8 rounded-full object-cover object-top border border-slate-200 shrink-0" />
+                  <div class="min-w-0">
+                    <div class="text-xs font-bold text-pt-navy truncate">${item.author}</div>
+                    <div class="text-[10px] text-slate-400 truncate">${item.shortRole}</div>
+                  </div>
+                </div>
+                <a href="${postUrl}" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#eff6ff] hover:bg-[#04a9ff] text-[#04a9ff] hover:text-white text-xs font-bold transition-colors shrink-0">
+                  <span>Read</span>
+                  <i class="bi bi-arrow-right text-[11px]"></i>
+                </a>
               </div>
-              <div class="p-5 flex flex-col flex-1">
-                <div class="text-[11px] font-semibold text-slate-400 mb-1.5">${item.date}</div>
-                <h3 class="text-base font-extrabold text-pt-navy group-hover:text-[#04a9ff] transition-colors leading-snug line-clamp-2">${item.title}</h3>
-              </div>
-            `;
-            relatedGrid.appendChild(card);
+            </div>
+          `;
+          relatedGrid.appendChild(card);
+        });
+
+        // 7. Social Share & Copy Link Actions
+        const pageUrl = encodeURIComponent(window.location.href);
+        const encodedTitle = encodeURIComponent(post.title);
+        document.getElementById("shareLinkedIn").href =
+          "https://www.linkedin.com/sharing/share-offsite/?url=" + pageUrl;
+        document.getElementById("shareTwitter").href =
+          "https://twitter.com/intent/tweet?url=" + pageUrl + "&text=" + encodedTitle;
+
+        const copyBtn = document.getElementById("copyArticleLink");
+        const copyIcon = document.getElementById("copyLinkIcon");
+        const copyText = document.getElementById("copyLinkText");
+        let copyTimer = null;
+
+        copyBtn.addEventListener("click", function () {
+          const copyValue = window.location.href;
+          const markCopied = () => {
+            copyIcon.className = "bi bi-check2 text-sm text-emerald-500";
+            copyText.textContent = "Copied!";
+            clearTimeout(copyTimer);
+            copyTimer = setTimeout(() => {
+              copyIcon.className = "bi bi-link-45deg text-sm";
+              copyText.textContent = "Copy Link";
+            }, 2000);
+          };
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(copyValue).then(markCopied).catch(markCopied);
+          } else {
+            markCopied();
+          }
+        });
+
+        // 8. Reading Progress Bar & TOC Scroll Spy
+        const progressBar = document.getElementById("readingProgressBar");
+        const articleCard = document.getElementById("articleContentCard");
+        const tocLinks = Array.from(document.querySelectorAll(".pt-toc-link"));
+
+        function updateScrollState() {
+          if (articleCard && progressBar) {
+            const rect = articleCard.getBoundingClientRect();
+            const cardTop = window.scrollY + rect.top;
+            const totalScrollable = Math.max(
+              articleCard.offsetHeight - window.innerHeight * 0.45,
+              1
+            );
+            const scrolled = Math.min(
+              Math.max(window.scrollY - cardTop + 120, 0),
+              totalScrollable
+            );
+            const pct = Math.round((scrolled / totalScrollable) * 100);
+            progressBar.style.width = pct + "%";
+          }
+
+          let activeId = tocTargets[0] ? tocTargets[0].id : "";
+          for (let i = 0; i < tocTargets.length; i++) {
+            const el = document.getElementById(tocTargets[i].id);
+            if (el && el.getBoundingClientRect().top <= 160) {
+              activeId = tocTargets[i].id;
+            }
+          }
+
+          tocLinks.forEach((lnk) => {
+            const isActive = lnk.dataset.tocTarget === activeId;
+            lnk.className = isActive
+              ? "pt-toc-link flex items-start gap-2.5 px-3 py-2 rounded-xl border-l-2 border-[#04a9ff] bg-[#f0f9ff] text-xs sm:text-[13px] font-bold text-[#04a9ff] transition-all"
+              : "pt-toc-link flex items-start gap-2.5 px-3 py-2 rounded-xl border-l-2 border-transparent text-xs sm:text-[13px] font-medium text-slate-600 hover:text-[#04a9ff] hover:bg-[#f0f9ff]/60 transition-all";
           });
+        }
+
+        window.addEventListener("scroll", updateScrollState, { passive: true });
+        updateScrollState();
       })();
     </script>
   </body>
